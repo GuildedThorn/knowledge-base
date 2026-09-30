@@ -41,6 +41,6 @@ Cloudflare's July 2, 2019 outage is a high-value incident study in global rollou
 
 ## Related
 
-- [Observability and SRE - Index](kb://06-reference-engineering-observability-sre-observability-sre-index)
-- [Incident Management and Postmortems](kb://06-reference-engineering-observability-sre-incident-management-and-postmortems)
-- [Adaptive Concurrency Limits](kb://06-reference-engineering-observability-sre-adaptive-concurrency-limits)
+- [[06 Reference/engineering/observability-sre/observability-sre-index|Observability and SRE - Index]]
+- [[06 Reference/engineering/observability-sre/incident-management-and-postmortems|Incident Management and Postmortems]]
+- [[06 Reference/engineering/observability-sre/adaptive-concurrency-limits|Adaptive Concurrency Limits]]

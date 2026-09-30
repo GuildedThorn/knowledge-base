@@ -7,14 +7,14 @@ private: false
 
 ## Purpose
 
-Defensive counterpart to the offensive [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index) — the methodology layer for building and validating detections, complementing ThornCloud's live [SIEM/SOC](kb://09-observability-siem-and-soc-architecture) (Loki + Prometheus + Grafana, auditd, Suricata, CrowdSec). Compiled 2026-07-24.
+Defensive counterpart to the offensive [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]] — the methodology layer for building and validating detections, complementing ThornCloud's live [[09 Observability/SIEM and SOC - Architecture|SIEM/SOC]] (Loki + Prometheus + Grafana, auditd, Suricata, CrowdSec). Compiled 2026-07-24.
 
 ## Detection Engineering Lifecycle (Detection-as-Code)
 
 **hypothesis → data source mapping → author → test → deploy → monitor → tune → retire.** Hypotheses come from threat intel, ATT&CK coverage-gap analysis, or purple-team findings.
 
 - **Author**: rules in structured, version-controlled formats (Sigma YAML, or a platform DSL) committed to Git — not clicked together in a SIEM UI.
-- **Test**: CI/CD validates rule syntax/schema and replays known-good and known-malicious log samples before merge (the detection analog of [Atomic Red Team](kb://11-security-tools-atomic-red-team)).
+- **Test**: CI/CD validates rule syntax/schema and replays known-good and known-malicious log samples before merge (the detection analog of [[11 Security/tools/atomic-red-team]]).
 - **Deploy**: phased/shadow rollout before full enforcement, to catch false-positive storms early.
 - **Tune**: track hit rate, alert fidelity, and suppression rate as first-class metrics feeding back into revision.
 - **Retire**: rules carry a lifecycle status and get formally deprecated — stale rules are maintenance debt, not free coverage.
@@ -56,7 +56,7 @@ The defensive counterpart to ATT&CK — countermeasures mapped to techniques via
 
 ## Log Source Prioritization
 
-Ranked by detection value per ingest cost: **authentication logs** (highest value) → **process creation/execve** (Windows 4688 with command-line logging, or Linux auditd/execve — ThornCloud already runs this fleet-wide via [SIEM-SOC Rollout](kb://08-improvements-siem-soc-rollout)'s `services-audit`) → **DNS query logs** (cheap, reveals C2 beaconing/tunneling/known-bad domains) → cloud/app audit logs → firewall/proxy/EDR. NetFlow gives pattern/volume visibility (beaconing intervals, volume spikes) as a corroborating signal, not a primary source. Common blind spots: missing AD/cloud audit logs, command-line auditing disabled, DNS logs excluded for volume.
+Ranked by detection value per ingest cost: **authentication logs** (highest value) → **process creation/execve** (Windows 4688 with command-line logging, or Linux auditd/execve — ThornCloud already runs this fleet-wide via [[08 Improvements/SIEM-SOC Rollout|SIEM-SOC Rollout]]'s `services-audit`) → **DNS query logs** (cheap, reveals C2 beaconing/tunneling/known-bad domains) → cloud/app audit logs → firewall/proxy/EDR. NetFlow gives pattern/volume visibility (beaconing intervals, volume spikes) as a corroborating signal, not a primary source. Common blind spots: missing AD/cloud audit logs, command-line auditing disabled, DNS logs excluded for volume.
 
 ## Alert Tuning / False-Positive Reduction
 
@@ -64,7 +64,7 @@ Ranked by detection value per ingest cost: **authentication logs** (highest valu
 
 ## Purple Teaming Loop
 
-**Attack → Observe → Fix → Validate.** Red team executes a specific ATT&CK technique, blue team checks in real time whether the detection fired, gaps get patched (new Sigma rule or D3FEND-mapped control), same technique re-run to confirm closure. [Atomic Red Team](kb://11-security-tools-atomic-red-team) is the standard tool — each atomic scoped to one technique, self-contained, scoreable 0–5 for detection effectiveness. This is the integration test that proves hypothesis-driven detections actually fire against real behavior before being trusted in production — directly the loop ThornCloud's own SIEM-SOC rollout tracker calls out as not yet fire-drilled end-to-end.
+**Attack → Observe → Fix → Validate.** Red team executes a specific ATT&CK technique, blue team checks in real time whether the detection fired, gaps get patched (new Sigma rule or D3FEND-mapped control), same technique re-run to confirm closure. [[11 Security/tools/atomic-red-team]] is the standard tool — each atomic scoped to one technique, self-contained, scoreable 0–5 for detection effectiveness. This is the integration test that proves hypothesis-driven detections actually fire against real behavior before being trusted in production — directly the loop ThornCloud's own SIEM-SOC rollout tracker calls out as not yet fire-drilled end-to-end.
 
 ## Detection Maturity Model
 
@@ -78,9 +78,9 @@ Elastic's **Detection Engineering Behavior Maturity Model (DEBMM, 2025)**: five 
 
 ## Related
 
-- [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index)
-- [Atomic Red Team](kb://11-security-tools-atomic-red-team)
-- [SIEM and SOC - Architecture](kb://09-observability-siem-and-soc-architecture)
-- [SIEM-SOC Rollout](kb://08-improvements-siem-soc-rollout)
-- [SIEM Review Log](kb://09-observability-siem-review-log)
-- [Security Map](kb://01-maps-security-map)
+- [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]]
+- [[11 Security/tools/atomic-red-team]]
+- [[09 Observability/SIEM and SOC - Architecture|SIEM and SOC - Architecture]]
+- [[08 Improvements/SIEM-SOC Rollout|SIEM-SOC Rollout]]
+- [[09 Observability/SIEM Review Log]]
+- [[01 Maps/Security Map]]

@@ -63,6 +63,6 @@ Eagleview is a geospatial/property-intelligence provider rather than a generic w
 
 ## Related
 
-- [3D Mapping Platforms - Index](kb://06-reference-3d-mapping-platforms-3d-mapping-platforms-index)
-- [Globe Data Source APIs](kb://06-reference-globe-data-source-apis)
-- [Esri ArcGIS Pro 3D GIS](kb://06-reference-3d-mapping-platforms-esri-arcgis-pro-3d-gis)
+- [[06 Reference/3d-mapping-platforms/3d-mapping-platforms-index|3D Mapping Platforms - Index]]
+- [[06 Reference/Globe Data Source APIs|Globe Data Source APIs]]
+- [[06 Reference/3d-mapping-platforms/esri-arcgis-pro-3d-gis|Esri ArcGIS Pro 3D GIS]]

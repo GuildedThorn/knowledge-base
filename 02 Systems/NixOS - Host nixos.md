@@ -23,7 +23,7 @@ Main AMD workstation with a broad desktop, gaming, virtualization, creative, XR,
 
 ## Notable Host Behavior
 
-- Uses external DNS `1.1.1.1` with NetworkManager enabled (kept for Wi-Fi/VPN use); local `extraHosts` entries resolve `pfsense.guildedthorn.arpa`, `proxmox.guildedthorn.arpa`, and `truenas.guildedthorn.arpa`. There is no local DNS resolver service on this host — the previous note's claim of Technitium DNS at `127.0.0.1` no longer matches the repo.
+- Uses external DNS `1.1.1.1` with NetworkManager enabled (kept for Wi-Fi/VPN use); local `extraHosts` entries resolve `firewall.guildedthorn.arpa`, `proxmox.guildedthorn.arpa`, and `truenas.guildedthorn.arpa`. There is no local DNS resolver service on this host — the previous note's claim of Technitium DNS at `127.0.0.1` no longer matches the repo.
 - Enables Docker (via `virtualisation.docker`), printing (CUPS + Canon UFR2), OpenRGB, CoreCtrl, Thunar, AppImage binfmt, direnv, starship, gnupg agent, flatpak (incl. Sober/Vinegar Roblox compatibility layers, QRookie, MongoDB Compass).
 - U2F (`security.pam.u2f`) required for `sddm` and `sudo`; YubiKey smartcard support enabled.
 - `zramSwap` at 25%, `ananicy`, `earlyoom`, `systemd.oomd`. (`system.autoUpgrade` was dropped — `comin` owns deploys.)

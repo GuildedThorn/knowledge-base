@@ -16,7 +16,7 @@ Use this note as the index for things that still need work, cleanup, or completi
 
 ## Device and Infra Follow-Up
 
-- [[08 Improvements/pfSense Follow-Up]]
+- [[08 Improvements/Firewall Follow-Up]]
 - [[08 Improvements/Main PC Follow-Up]]
 - [[08 Improvements/ThinkPad T15 Follow-Up]]
 

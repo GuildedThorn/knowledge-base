@@ -31,7 +31,7 @@ Speech systems convert audio to text and text to speech using acoustic features,
 
 ## Related
 
-- [AI, ML, and Agent Systems - Index](kb://06-reference-engineering-ai-ml-systems-ai-ml-systems-index)
-- [Engineering Research Library](kb://06-reference-engineering-research-library)
-- [Reference Map](kb://01-maps-reference-map)
-- [06-reference](kb://hub-06-reference)
+- [[06 Reference/engineering/ai-ml-systems/ai-ml-systems-index|AI, ML, and Agent Systems - Index]]
+- [[06 Reference/Engineering Research Library|Engineering Research Library]]
+- [[01 Maps/Reference Map]]
+- [[01 Maps/Reference Map|06-reference]]

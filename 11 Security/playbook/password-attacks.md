@@ -1,7 +1,11 @@
 ---
 summary: Password attacks & hash cracking — hydra online brute, hashcat/john offline, wordlist + rules.
 status: active
-tags: [security, playbook, passwords, cracking]
+tags:
+  - security
+  - playbook
+  - passwords
+  - cracking
 private: false
 ---
 
@@ -56,6 +60,6 @@ Cracked one password → **spray it everywhere** (SSH, SMB, web, sudo). Credenti
 
 ## Related
 
-- [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index)
-- [Active Directory](kb://11-security-playbook-active-directory)
-- [Linux Privilege Escalation](kb://11-security-playbook-linux-privesc)
+- [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]]
+- [[11 Security/playbook/active-directory|Active Directory]]
+- [[11 Security/playbook/linux-privesc|Linux Privilege Escalation]]

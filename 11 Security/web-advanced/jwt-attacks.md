@@ -34,8 +34,8 @@ Explicitly pin and validate the expected `alg`; reject `none`. Use 64+ char rand
 - RFC 7519 JSON Web Token (IETF) — https://datatracker.ietf.org/doc/html/rfc7519
 
 ## Related
-- [Web-Advanced — Index](kb://11-security-web-advanced-web-advanced-index)
-- [Web App Testing](kb://11-security-playbook-web-app-testing)
-- [Payload Cheat Sheets — Index](kb://11-security-payloads-payloads-index)
-- [Security Map](kb://01-maps-security-map)
-- [11-security](kb://hub-11-security)
+- [[11 Security/web-advanced/web-advanced-index|Web-Advanced — Index]]
+- [[11 Security/playbook/web-app-testing|Web App Testing]]
+- [[11 Security/payloads/payloads-index|Payload Cheat Sheets — Index]]
+- [[01 Maps/Security Map]]
+- [[01 Maps/Security Map|11-security]]

@@ -41,6 +41,6 @@ Each edge's **Help → Abuse Info** tab gives the exact commands.
 
 ## Related
 
-- [BloodHound tool index](kb://11-security-tools-tools-index)
-- [Active Directory](kb://11-security-playbook-active-directory)
-- [impacket & netexec](kb://11-security-tools-impacket-netexec)
+- [[11 Security/tools/tools-index|BloodHound tool index]]
+- [[11 Security/playbook/active-directory|Active Directory]]
+- [[11 Security/tools/impacket-netexec|impacket & netexec]]

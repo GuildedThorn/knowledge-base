@@ -31,7 +31,7 @@ Compute shaders run general-purpose parallel work on the GPU, useful for simulat
 
 ## Related
 
-- [Graphics, VR, and GPU Compute - Index](kb://06-reference-engineering-graphics-vr-compute-graphics-vr-compute-index)
-- [Engineering Research Library](kb://06-reference-engineering-research-library)
-- [Reference Map](kb://01-maps-reference-map)
-- [06-reference](kb://hub-06-reference)
+- [[06 Reference/engineering/graphics-vr-compute/graphics-vr-compute-index|Graphics, VR, and GPU Compute - Index]]
+- [[06 Reference/Engineering Research Library|Engineering Research Library]]
+- [[01 Maps/Reference Map]]
+- [[01 Maps/Reference Map|06-reference]]

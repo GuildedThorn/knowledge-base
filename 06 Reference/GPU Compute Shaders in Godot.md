@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-Godot 4's compute-shader capability as an unexplored lever for offloading vr-brain's CPU-side procedural generation (nebula FBM noise, asteroid belt transforms, terrain DEM filtering) to the GPU. Complements [GPU and Rendering Optimization](kb://06-reference-gpu-and-rendering-optimization) and [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling). Compiled 2026-07-24.
+Godot 4's compute-shader capability as an unexplored lever for offloading vr-brain's CPU-side procedural generation (nebula FBM noise, asteroid belt transforms, terrain DEM filtering) to the GPU. Complements [[06 Reference/GPU and Rendering Optimization|GPU and Rendering Optimization]] and [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]]. Compiled 2026-07-24.
 
 ## What Compute Shaders Are
 
@@ -50,7 +50,7 @@ GPU and CPU run asynchronously; a dispatch is *submitted*, not instant. Calling 
 
 ## Debugging
 
-No inherent "look at it on screen" workflow — write intermediate results to a `Texture2Drd`-backed image and display it in a `TextureRect` as the standard debug trick. **RenderDoc supports Vulkan compute shader capture and step-through debugging** (see [AMD GPU Profiling and Debugging Tools](kb://06-reference-amd-gpu-profiling-and-debugging-tools)) — can inspect dispatch parameters, bound buffers/images, and step through invocations; source-level GLSL debugging needs debug info in the SPIR-V (`glslang -gVS`), which Godot's compile pipeline may not emit by default. `debugPrintfEXT()` via `GL_EXT_debug_printf` is another option RenderDoc can surface.
+No inherent "look at it on screen" workflow — write intermediate results to a `Texture2Drd`-backed image and display it in a `TextureRect` as the standard debug trick. **RenderDoc supports Vulkan compute shader capture and step-through debugging** (see [[06 Reference/AMD GPU Profiling and Debugging Tools|AMD GPU Profiling and Debugging Tools]]) — can inspect dispatch parameters, bound buffers/images, and step through invocations; source-level GLSL debugging needs debug info in the SPIR-V (`glslang -gVS`), which Godot's compile pipeline may not emit by default. `debugPrintfEXT()` via `GL_EXT_debug_printf` is another option RenderDoc can surface.
 
 ## Honest Tradeoffs
 
@@ -62,9 +62,9 @@ No inherent "look at it on screen" workflow — write intermediate results to a 
 
 ## Related
 
-- [GPU and Rendering Optimization](kb://06-reference-gpu-and-rendering-optimization)
-- [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling)
-- [AMD GPU Profiling and Debugging Tools](kb://06-reference-amd-gpu-profiling-and-debugging-tools)
-- [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization)
-- [vr-brain - Architecture](kb://07-projects-vr-brain-vr-brain-architecture)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/GPU and Rendering Optimization|GPU and Rendering Optimization]]
+- [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]]
+- [[06 Reference/AMD GPU Profiling and Debugging Tools|AMD GPU Profiling and Debugging Tools]]
+- [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]]
+- [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
+- [[01 Maps/Reference Map]]

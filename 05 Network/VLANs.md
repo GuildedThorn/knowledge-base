@@ -6,11 +6,11 @@ tags: [network]
 
 ## Purpose
 
-Document how the network is segmented in ThornCloud. Short version: **there are no VLANs.** Segmentation is done with physically separate interfaces on the pfSense router, each carrying its own flat network — not 802.1Q tagging, trunks, or access ports.
+Document how the network is segmented in ThornCloud. Short version: **there are no VLANs.** Segmentation is done with physically separate interfaces on the NixOS Edge Firewall, each carrying its own flat network — not 802.1Q tagging, trunks, or access ports.
 
 ## Segments
 
-Two internal Ethernet segments, each on its own physical port of the Netgate XG-2758 (see [[03 Devices/pfSense Router|pfSense Router]]):
+Two internal Ethernet segments, each on its own physical port of the dedicated hardware (NixOS) (see [[03 Devices/NixOS Edge Firewall|NixOS Edge Firewall]]):
 
 | Interface | Physical NIC | Distribution | Purpose |
 |---|---|---|---|
@@ -22,7 +22,7 @@ Two internal Ethernet segments, each on its own physical port of the Netgate XG-
 ## Why there are no VLANs
 
 - Each subnet lands on its own physical Ethernet port. Nothing is tagged, so there are no trunk/access ports and no inter-VLAN routing.
-- Traffic between LAN and OPT1 is plain **inter-subnet routing** through pfSense, controlled by per-interface firewall rules — see [[Firewall - pfSense|Firewall - pfSense]] and [[Routing|Routing]].
+- Traffic between LAN and OPT1 is plain **inter-subnet routing** through NixOS Edge Firewall, controlled by per-interface firewall rules — see [[05 Network/NixOS Edge Firewall|NixOS Edge Firewall]] and [[Routing|Routing]].
 - If VLANs are ever introduced (e.g. to carve out an isolated segment without adding physical ports — the isolation the [[08 Improvements/SIEM-SOC Rollout|SIEM-SOC Rollout]] wants), record the VLAN IDs, trunk ports, and tagging here at that point.
 
 ## Proxmox Bridge Names
@@ -37,5 +37,5 @@ Two internal Ethernet segments, each on its own physical port of the Netgate XG-
 - [[05 Network/Physical Topology|Physical Topology]]
 - [[05 Network/Host & IP Inventory|Host & IP Inventory]]
 - [[Routing|Routing]]
-- [[03 Devices/pfSense Router|pfSense Router]]
-- [[Firewall - pfSense|Firewall - pfSense]]
+- [[03 Devices/NixOS Edge Firewall|NixOS Edge Firewall]]
+- [[05 Network/NixOS Edge Firewall|NixOS Edge Firewall]]

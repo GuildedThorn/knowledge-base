@@ -55,6 +55,6 @@ Google Maps Platform Photorealistic 3D Tiles is the official documented way to a
 
 ## Related
 
-- [3D Mapping Platforms - Index](kb://06-reference-3d-mapping-platforms-3d-mapping-platforms-index)
-- [Google Earth 3D Photogrammetry API (kh.google.com)](kb://06-reference-google-earth-3d-photogrammetry-api-kh-google-com)
-- [CesiumJS 3D Geospatial Visualization](kb://06-reference-3d-mapping-platforms-cesiumjs-3d-geospatial-visualization)
+- [[06 Reference/3d-mapping-platforms/3d-mapping-platforms-index|3D Mapping Platforms - Index]]
+- [[06 Reference/Google Earth 3D Photogrammetry API (kh.google.com)]]
+- [[06 Reference/3d-mapping-platforms/cesiumjs-3d-geospatial-visualization|CesiumJS 3D Geospatial Visualization]]

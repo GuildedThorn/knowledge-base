@@ -41,10 +41,10 @@ tcp.stream eq 3
 
 ## Malware / C2 triage
 
-Pair with INetSim/FakeNet (see [Malware Analysis Workflow](kb://11-security-malware-analysis-malware-analysis-workflow)) — capture beacons, C2 domains, and exfil while the sample runs sandboxed.
+Pair with INetSim/FakeNet (see [[11 Security/malware-analysis/malware-analysis-workflow|Malware Analysis Workflow]]) — capture beacons, C2 domains, and exfil while the sample runs sandboxed.
 
 ## Related
 
-- [Wireshark tool index](kb://11-security-tools-tools-index)
-- [Malware Analysis Workflow](kb://11-security-malware-analysis-malware-analysis-workflow)
-- [Pivoting & Tunneling](kb://11-security-playbook-pivoting-tunneling)
+- [[11 Security/tools/tools-index|Wireshark tool index]]
+- [[11 Security/malware-analysis/malware-analysis-workflow|Malware Analysis Workflow]]
+- [[11 Security/playbook/pivoting-tunneling|Pivoting & Tunneling]]

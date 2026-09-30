@@ -50,6 +50,6 @@ evil-winrm -i $IP -u user -p pass            # or -H <NTLM>
 
 ## Related
 
-- [impacket tool index](kb://11-security-tools-tools-index)
-- [Active Directory](kb://11-security-playbook-active-directory)
-- [BloodHound](kb://11-security-tools-bloodhound)
+- [[11 Security/tools/tools-index|impacket tool index]]
+- [[11 Security/playbook/active-directory|Active Directory]]
+- [[11 Security/tools/bloodhound|BloodHound]]

@@ -6,13 +6,13 @@ updated: 2026-07-23T20:06Z
 
 ## Purpose
 
-The in-world anchor for ThornCloud's SOC — a persistent orb you fly to instead of a floating Grafana tab. It holds the **last live snapshot** pulled straight from the real Loki + Prometheus APIs on the `soc` VM (`172.16.25.51`), plus how to refresh it and where to dig deeper. Design lives in [SIEM and SOC - Architecture](kb://09-observability-siem-and-soc-architecture); status of the buildout in [SIEM-SOC Rollout](kb://08-improvements-siem-soc-rollout).
+The in-world anchor for ThornCloud's SOC — a persistent orb you fly to instead of a floating Grafana tab. It holds the **last live snapshot** pulled straight from the real Loki + Prometheus APIs on the `soc` VM (`172.16.25.51`), plus how to refresh it and where to dig deeper. Design lives in [[09 Observability/SIEM and SOC - Architecture|SIEM and SOC - Architecture]]; status of the buildout in [[08 Improvements/SIEM-SOC Rollout|SIEM-SOC Rollout]].
 
 ## Live snapshot — 2026-07-23 20:06 UTC
 
 > ● **OPERATIONAL** — all clear, pipeline alive, no real detections.
 
-- **Fleet:** node 3/3 · comin 3/3 · loki 1/1 · pfsense 1/1 — every scrape target up.
+- **Fleet:** node 3/3 · comin 3/3 · loki 1/1 · firewall 1/1 — every scrape target up.
 - **Down:** none.
 - **Detections:**
   - sshd brute-force (10m): **none** (real sshd `Failed password` = 0).
@@ -46,8 +46,8 @@ Grafana at `https://soc.guildedthorn.arpa:3000` — SOC Overview, Fleet Health, 
 
 ## Related
 
-- [SIEM and SOC - Architecture](kb://09-observability-siem-and-soc-architecture)
-- [SIEM-SOC Rollout](kb://08-improvements-siem-soc-rollout)
-- [NixOS - Host soc](kb://02-systems-nixos-host-soc)
-- [Grafana](kb://09-observability-grafana)
-- [Observability Map](kb://01-maps-observability-map)
+- [[09 Observability/SIEM and SOC - Architecture|SIEM and SOC - Architecture]]
+- [[08 Improvements/SIEM-SOC Rollout|SIEM-SOC Rollout]]
+- [[02 Systems/NixOS - Host soc|NixOS - Host soc]]
+- [[09 Observability/Grafana|Grafana]]
+- [[01 Maps/Observability Map|Observability Map]]

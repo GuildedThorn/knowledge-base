@@ -32,6 +32,6 @@ Pod Security Standards give Kubernetes operators a common language for pod harde
 
 ## Related
 
-- [Linux, Nix, and Systems - Index](kb://06-reference-engineering-linux-nix-systems-linux-nix-systems-index)
-- [Containers, Namespaces, and cgroups](kb://06-reference-engineering-linux-nix-systems-containers-namespaces-and-cgroups)
-- [Container Escape and Runtime Hardening](kb://11-security-cloud-container-container-escape-and-runtime-hardening)
+- [[06 Reference/engineering/linux-nix-systems/linux-nix-systems-index|Linux, Nix, and Systems - Index]]
+- [[06 Reference/engineering/linux-nix-systems/containers-namespaces-and-cgroups|Containers, Namespaces, and cgroups]]
+- [[11 Security/cloud-container/container-escape-and-runtime-hardening|Container Escape and Runtime Hardening]]

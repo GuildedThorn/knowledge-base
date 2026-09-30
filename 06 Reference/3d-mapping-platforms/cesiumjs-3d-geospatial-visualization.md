@@ -56,6 +56,6 @@ CesiumJS is the open web-globe stack for streaming large 3D geospatial datasets 
 
 ## Related
 
-- [3D Mapping Platforms - Index](kb://06-reference-3d-mapping-platforms-3d-mapping-platforms-index)
-- [Google Maps Platform Photorealistic 3D Tiles](kb://06-reference-3d-mapping-platforms-google-maps-platform-photorealistic-3d-tiles)
-- [Terrain LOD and Clipmaps](kb://06-reference-engineering-graphics-vr-compute-terrain-lod-and-clipmaps)
+- [[06 Reference/3d-mapping-platforms/3d-mapping-platforms-index|3D Mapping Platforms - Index]]
+- [[06 Reference/3d-mapping-platforms/google-maps-platform-photorealistic-3d-tiles|Google Maps Platform Photorealistic 3D Tiles]]
+- [[06 Reference/engineering/graphics-vr-compute/terrain-lod-and-clipmaps|Terrain LOD and Clipmaps]]

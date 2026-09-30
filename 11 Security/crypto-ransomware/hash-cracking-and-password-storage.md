@@ -30,7 +30,7 @@ Password security depends on slow, salted password hashing, strong user choices,
 
 ## Related
 
-- [Crypto & Ransomware - Index](kb://11-security-crypto-ransomware-crypto-ransomware-index)
-- [Research Library](kb://11-security-research-library)
-- [Security Map](kb://01-maps-security-map)
-- [11-security](kb://hub-11-security)
+- [[11 Security/crypto-ransomware/crypto-ransomware-index|Crypto & Ransomware - Index]]
+- [[11 Security/Research Library|Research Library]]
+- [[01 Maps/Security Map]]
+- [[01 Maps/Security Map|11-security]]

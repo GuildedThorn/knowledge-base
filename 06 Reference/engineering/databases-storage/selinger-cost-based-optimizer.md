@@ -40,7 +40,7 @@ The System R approach to access-path selection using statistics, cost estimation
 
 ## Related
 
-- [Databases and Storage - Index](kb://06-reference-engineering-databases-storage-databases-storage-index)
-- [Engineering Research Library](kb://06-reference-engineering-research-library)
-- [Reference Map](kb://01-maps-reference-map)
-- [06-reference](kb://hub-06-reference)
+- [[06 Reference/engineering/databases-storage/databases-storage-index|Databases and Storage - Index]]
+- [[06 Reference/Engineering Research Library|Engineering Research Library]]
+- [[01 Maps/Reference Map]]
+- [[01 Maps/Reference Map|06-reference]]

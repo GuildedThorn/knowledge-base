@@ -30,7 +30,7 @@ Kerberos and DCSync abuse turns identity-control weaknesses into credential repl
 
 ## Related
 
-- [C2 & Post-Ex - Index](kb://11-security-c2-postex-c2-postex-index)
-- [Research Library](kb://11-security-research-library)
-- [Security Map](kb://01-maps-security-map)
-- [11-security](kb://hub-11-security)
+- [[11 Security/c2-postex/c2-postex-index|C2 & Post-Ex - Index]]
+- [[11 Security/Research Library|Research Library]]
+- [[01 Maps/Security Map]]
+- [[01 Maps/Security Map|11-security]]

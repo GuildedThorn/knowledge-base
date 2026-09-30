@@ -1,7 +1,9 @@
 ---
-summary: "Document the `mitm` host, composed in `modules/computers/mitm.nix`."
-status: active
-tags: [systems, host]
+summary: Document the `mitm` host, composed in `modules/computers/mitm.nix`.
+status: unactive
+tags:
+  - systems
+  - host
 ---
 
 ## Purpose

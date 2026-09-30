@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-vr-brain's `SemanticIndex` is TF-IDF + cosine similarity, explicitly flagged in [vr-brain Improvement Areas](kb://00-inbox-vr-brain-improvement-areas) as "a drop-in for real embeddings later" and the single highest-value relevance upgrade. This note is that research — how to actually run a local embedding model from C#/.NET with no cloud dependency. Compiled 2026-07-24.
+vr-brain's `SemanticIndex` is TF-IDF + cosine similarity, explicitly flagged in [[00 Inbox/vr-brain Improvement Areas]] as "a drop-in for real embeddings later" and the single highest-value relevance upgrade. This note is that research — how to actually run a local embedding model from C#/.NET with no cloud dependency. Compiled 2026-07-24.
 
 ## Why Embeddings Beat TF-IDF
 
@@ -57,8 +57,8 @@ Sub-1B embedding models are small enough that CPU inference is typically fast en
 
 ## Related
 
-- [vr-brain Improvement Areas](kb://00-inbox-vr-brain-improvement-areas)
-- [vr-brain - Architecture](kb://07-projects-vr-brain-vr-brain-architecture)
-- [Data Structures and Algorithms](kb://06-reference-data-structures-and-algorithms) — bloom filters/consistent hashing, adjacent data-structure reasoning
-- [AI Coding Tools](kb://04-software-ai-coding-tools)
-- [Reference Map](kb://01-maps-reference-map)
+- [[00 Inbox/vr-brain Improvement Areas]]
+- [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
+- [[06 Reference/Data Structures and Algorithms|Data Structures and Algorithms]] — bloom filters/consistent hashing, adjacent data-structure reasoning
+- [[03 Devices/04 Software/AI Coding Tools|AI Coding Tools]]
+- [[01 Maps/Reference Map]]

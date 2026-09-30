@@ -30,7 +30,7 @@ TrickBot and QakBot are modular banking-trojan loader ecosystems that evolved in
 
 ## Related
 
-- [Threat Intel - Index](kb://11-security-threat-intel-threat-intel-index)
-- [Research Library](kb://11-security-research-library)
-- [Security Map](kb://01-maps-security-map)
-- [11-security](kb://hub-11-security)
+- [[11 Security/threat-intel/threat-intel-index|Threat Intel - Index]]
+- [[11 Security/Research Library|Research Library]]
+- [[01 Maps/Security Map]]
+- [[01 Maps/Security Map|11-security]]

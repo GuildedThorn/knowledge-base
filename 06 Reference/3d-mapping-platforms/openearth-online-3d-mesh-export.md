@@ -48,7 +48,7 @@ OpenEarth.Online is a commercial workflow for downloading and exporting 3D Earth
 
 ## Related
 
-- [3D Mapping Platforms - Index](kb://06-reference-3d-mapping-platforms-3d-mapping-platforms-index)
-- [Google Maps Platform Photorealistic 3D Tiles](kb://06-reference-3d-mapping-platforms-google-maps-platform-photorealistic-3d-tiles)
-- [Google Earth 3D Photogrammetry API (kh.google.com)](kb://06-reference-google-earth-3d-photogrammetry-api-kh-google-com)
-- [Earth - Geo Engine Rewrite](kb://07-projects-vr-brain-earth-geo-engine-rewrite)
+- [[06 Reference/3d-mapping-platforms/3d-mapping-platforms-index|3D Mapping Platforms - Index]]
+- [[06 Reference/3d-mapping-platforms/google-maps-platform-photorealistic-3d-tiles|Google Maps Platform Photorealistic 3D Tiles]]
+- [[06 Reference/Google Earth 3D Photogrammetry API (kh.google.com)]]
+- [[07 Projects/vr-brain/Earth - Geo Engine Rewrite]]

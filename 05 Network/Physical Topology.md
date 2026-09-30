@@ -1,5 +1,5 @@
 ---
-summary: Physical ThornCloud network layout from the pfSense edge through the LAN and OPT1 switches to hosts and Proxmox guests.
+summary: Physical ThornCloud network layout from the NixOS edge firewall through the LAN and OPT1 switches to hosts and Proxmox guests.
 status: active
 tags: [network, topology]
 ---
@@ -12,31 +12,31 @@ Document the physical and virtualization topology of ThornCloud. Addresses and e
 
 ```mermaid
 flowchart TD
-    WAN[WAN] --> PF[pfSense]
+    WAN[WAN] --> PF[firewall]
 
     PF -- "LAN · igb0" --> LAN_SW[Netgear GS308E]
     LAN_SW --> NIXOS[nixos]
 
     PF -- "OPT1 · igb1" --> OPT1_SW[Cisco Catalyst 3560G]
     OPT1_SW --> MAC[mac · Proxmox]
-    OPT1_SW --> TRUENAS[TrueNAS]
+    OPT1_SW --> GRANITE[granite]
 
     MAC --> WEBSITES[websites VM]
     MAC --> SOC[soc VM]
 ```
 
-- `WAN` terminates on the physical pfSense router.
-- pfSense `igb0` feeds the flat LAN through the Netgear GS308E.
-- pfSense `igb1` feeds the flat OPT1 services network through the Cisco Catalyst 3560G.
+- `WAN` terminates on the physical NixOS Edge Firewall.
+- firewall `igb0` feeds the flat LAN through the Netgear GS308E.
+- firewall `igb1` feeds the flat OPT1 services network through the Cisco Catalyst 3560G.
 - `nixos` is a confirmed LAN host.
-- Mac/Proxmox and TrueNAS are confirmed OPT1 hosts.
+- `granite` is a confirmed OPT1 host.
 - `websites` and `soc` are virtual machines hosted by Mac/Proxmox and addressed on OPT1.
 
 ## Layer 2 Boundaries
 
 - There are no VLANs, tagged trunks, or access-port VLAN assignments.
-- LAN and OPT1 are separate physical Ethernet segments joined only by routing through pfSense.
-- Hosts on the same segment communicate through their switch without traversing pfSense.
+- LAN and OPT1 are separate physical Ethernet segments joined only by routing through firewall.
+- Hosts on the same segment communicate through their switch without traversing firewall.
 - Traffic between `websites` and `soc` may remain inside the Proxmox Linux bridge.
 
 ## Proxmox Networking
@@ -65,6 +65,6 @@ flowchart TD
 - [[05 Network/Host & IP Inventory|Host & IP Inventory]]
 - [[05 Network/Routing|Routing]]
 - [[05 Network/VLANs|VLANs]]
-- [[03 Devices/pfSense Router|pfSense Router]]
+- [[03 Devices/NixOS Edge Firewall|NixOS Edge Firewall]]
 - [[03 Devices/Mac Pro 5,1|Mac Pro 5,1]]
 

@@ -10,10 +10,10 @@ Track unfinished network work across routing, firewalling, DNS, remote access, a
 
 ## Current State
 
-- `pfSense Router` and `Firewall - pfSense` exist as baseline notes.
+- `NixOS Edge Firewall` and `Firewall - firewall` exist as baseline notes.
 - [[05 Network/Physical Topology|Physical Topology]] now records the known physical links, switches, hosts, and Proxmox guests.
 - [[05 Network/Host & IP Inventory|Host & IP Inventory]] is the canonical address inventory.
-- The pfSense documentation is currently based on a status snapshot, not interface/rule exports.
+- The firewall documentation is currently based on a status snapshot, not interface/rule exports.
 
 ## Tasks
 
@@ -24,10 +24,10 @@ Track unfinished network work across routing, firewalling, DNS, remote access, a
 - [x] Create `05 Network/Routing.md` or remove the placeholder link from `Network Map`
 - [x] Create `05 Network/SSH Access.md` or remove the placeholder link from `Network Map`
 - [x] Create `05 Network/Remote Recovery.md` or remove the placeholder link from `Network Map`
-- [ ] Record the exact Netgear and Cisco switch port numbers; pfSense `igb0`/`igb1` to switch-model mapping is documented
-- [ ] Document pfSense firewall rule intent for `WAN`, `LAN`, `OPT1`, `MGMT`, and `OPT3`
-- [ ] Document pfSense NAT and port forward inventory
-- [ ] Document pfSense DHCP scopes and static leases
+- [ ] Record the exact Netgear and Cisco switch port numbers; firewall `igb0`/`igb1` to switch-model mapping is documented
+- [ ] Document NixOS Edge Firewall rule intent for `WAN`, `LAN`, `OPT1`, `MGMT`, and `OPT3`
+- [ ] Document firewall NAT and port forward inventory
+- [ ] Document firewall DHCP scopes and static leases
 - [x] Document whether `OPT1` and `OPT3` correspond to VLAN-backed segments or physically separate interfaces — resolved: no VLANs. `LAN` and `OPT1` are physically separate `1000baseT` ports, `OPT3` is the OpenVPN tunnel. See [[05 Network/VLANs|VLANs]].
 - [ ] Host technitium-dns on mitm (use 127.0.0.1 as the local dns reciever), set `mitm`
   as the main technitium node, and cluster `nixos` to it, and adjust Documentation
@@ -36,7 +36,7 @@ Track unfinished network work across routing, firewalling, DNS, remote access, a
 
 - [[08 Improvements/Improvements Tracker|Improvements Tracker]]
 - [[01 Maps/Network Map|Network Map]]
-- [[Firewall - pfSense|Firewall - pfSense]]
+- [[Firewall - firewall|Firewall - firewall]]
 - [[05 Network/DNS|DNS]]
 - [[02 Systems/NixOS - Host mitm|Host mitm]]
 - [[02 Systems/NixOS - Host nixos|Host nixos]]

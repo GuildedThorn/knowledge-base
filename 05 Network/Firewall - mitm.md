@@ -1,12 +1,12 @@
 ---
-summary: "Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud pfSense edge router."
+summary: "Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud NixOS edge firewall router."
 status: active
 tags: [network]
 ---
 
 ## Purpose
 
-Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud pfSense edge router.
+Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud NixOS edge firewall router.
 
 ## Scope
 
@@ -14,7 +14,7 @@ This note applies to [[HP Mini PC]] at `mitm.guildedthorn.arpa`.
 
 ## Current Interface Inventory
 
-- `LAN`: sits in internal network on [[pfSense Router]] at `172.16.25.2`
+- `LAN`: sits in internal network on [[NixOS Edge Firewall]] at `172.16.25.2`
 
 ## Firewall Intent
 

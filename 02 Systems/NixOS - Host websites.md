@@ -27,7 +27,7 @@ Proxmox VM that serves the live GuildedThorn.com site plus its live-stream and g
 - `services.rabbitmq` runs locally for the guestbook publisher; `epmd` is pinned to listen on `127.0.0.1` only since IPv6 is disabled on this host.
 - A `cloudflared` systemd unit runs the Cloudflare Tunnel outbound-only — only SSH is exposed on the public interface; the firewall additionally opens the Owncast/RTMP ports to RFC1918 ranges only (not the public internet).
 - BIOS boot via GRUB (forced to a single device to avoid a disko/GRUB duplicate-entry assert), predictable interface naming disabled so the NIC stays `eth0`.
-- Static networking: private IP off `172.16.25.0/24`, with a local `/etc/hosts`-style override so the internal `.arpa` name for the TrueNAS host resolves without depending on internal DNS (needed for S3-endpoint TLS to match its cert).
+- Static networking: private IP off `172.16.25.0/24`, with a local `/etc/hosts`-style override so the internal `.arpa` name for the `granite` host resolves without depending on internal DNS (needed for S3-endpoint TLS to match its cert).
 
 ## Deploying Updates
 

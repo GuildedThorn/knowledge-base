@@ -13,16 +13,16 @@ Broad source-cited engineering corpus for turning the vault into a working techn
 
 ## Collections
 
-- [C# and .NET - Index](kb://06-reference-engineering-csharp-dotnet-csharp-dotnet-index) - C#/.NET language, runtime, libraries, diagnostics, web, data, and deployment reference notes.
-- [Algorithms and CS - Index](kb://06-reference-engineering-algorithms-cs-algorithms-cs-index) - Algorithmic foundations, data structures, complexity, graph algorithms, dynamic programming, and computability notes.
-- [Systems and Distributed Computing - Index](kb://06-reference-engineering-systems-distributed-systems-distributed-index) - Distributed systems papers and design notes: consensus, clocks, replication, logs, storage systems, and failure handling.
-- [Databases and Storage - Index](kb://06-reference-engineering-databases-storage-databases-storage-index) - Database internals, storage engines, indexing, transactions, SQL, schema design, and recovery notes.
-- [Linux, Nix, and Systems - Index](kb://06-reference-engineering-linux-nix-systems-linux-nix-systems-index) - Linux operating-system concepts, systemd, containers, Nix language, NixOS modules, flakes, and reproducibility notes.
-- [Networking and Protocols - Index](kb://06-reference-engineering-networking-protocols-networking-protocols-index) - Internet protocols, HTTP, TLS, QUIC, DNS, routing, load balancing, gRPC, and service connectivity notes.
-- [Software Architecture - Index](kb://06-reference-engineering-software-architecture-software-architecture-index) - Architecture patterns, API design, DDD, event-driven systems, testing strategy, ADRs, and legacy-system evolution notes.
-- [Observability and SRE - Index](kb://06-reference-engineering-observability-sre-observability-sre-index) - SRE, observability, alerting, traces, metrics, logs, incident management, capacity, and operations notes.
-- [Graphics, VR, and GPU Compute - Index](kb://06-reference-engineering-graphics-vr-compute-graphics-vr-compute-index) - Rendering, GPU architecture, shaders, VR latency, OpenXR, spatial audio, terrain LOD, and profiling notes.
-- [AI, ML, and Agent Systems - Index](kb://06-reference-engineering-ai-ml-systems-ai-ml-systems-index) - ML foundations, transformers, embeddings, RAG, inference, evaluation, MLOps, speech, vision, and agent-system notes.
+- [[06 Reference/engineering/csharp-dotnet/csharp-dotnet-index|C# and .NET - Index]] - C#/.NET language, runtime, libraries, diagnostics, web, data, and deployment reference notes.
+- [[06 Reference/engineering/algorithms-cs/algorithms-cs-index|Algorithms and CS - Index]] - Algorithmic foundations, data structures, complexity, graph algorithms, dynamic programming, and computability notes.
+- [[06 Reference/engineering/systems-distributed/systems-distributed-index|Systems and Distributed Computing - Index]] - Distributed systems papers and design notes: consensus, clocks, replication, logs, storage systems, and failure handling.
+- [[06 Reference/engineering/databases-storage/databases-storage-index|Databases and Storage - Index]] - Database internals, storage engines, indexing, transactions, SQL, schema design, and recovery notes.
+- [[06 Reference/engineering/linux-nix-systems/linux-nix-systems-index|Linux, Nix, and Systems - Index]] - Linux operating-system concepts, systemd, containers, Nix language, NixOS modules, flakes, and reproducibility notes.
+- [[06 Reference/engineering/networking-protocols/networking-protocols-index|Networking and Protocols - Index]] - Internet protocols, HTTP, TLS, QUIC, DNS, routing, load balancing, gRPC, and service connectivity notes.
+- [[06 Reference/engineering/software-architecture/software-architecture-index|Software Architecture - Index]] - Architecture patterns, API design, DDD, event-driven systems, testing strategy, ADRs, and legacy-system evolution notes.
+- [[06 Reference/engineering/observability-sre/observability-sre-index|Observability and SRE - Index]] - SRE, observability, alerting, traces, metrics, logs, incident management, capacity, and operations notes.
+- [[06 Reference/engineering/graphics-vr-compute/graphics-vr-compute-index|Graphics, VR, and GPU Compute - Index]] - Rendering, GPU architecture, shaders, VR latency, OpenXR, spatial audio, terrain LOD, and profiling notes.
+- [[06 Reference/engineering/ai-ml-systems/ai-ml-systems-index|AI, ML, and Agent Systems - Index]] - ML foundations, transformers, embeddings, RAG, inference, evaluation, MLOps, speech, vision, and agent-system notes.
 
 ## Conventions
 
@@ -34,8 +34,8 @@ Broad source-cited engineering corpus for turning the vault into a working techn
 
 ## Related
 
-- [Engineering Source Corpus](kb://06-reference-engineering-engineering-source-corpus)
-- [Reference Map](kb://01-maps-reference-map)
-- [Data Structures and Algorithms](kb://06-reference-data-structures-and-algorithms)
-- [Advanced Networking Concepts](kb://06-reference-advanced-networking-concepts)
-- [Codex Generation Standard](kb://06-reference-codex-generation-standard)
+- [[06 Reference/engineering/engineering-source-corpus|Engineering Source Corpus]]
+- [[01 Maps/Reference Map]]
+- [[06 Reference/Data Structures and Algorithms|Data Structures and Algorithms]]
+- [[06 Reference/Advanced Networking Concepts|Advanced Networking Concepts]]
+- [[06 Reference/Codex Generation Standard|Codex Generation Standard]]

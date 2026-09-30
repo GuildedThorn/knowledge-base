@@ -55,6 +55,6 @@ Now Ctrl-C, arrows, `su`, and `sudo` prompts work.
 
 ## Related
 
-- [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index)
-- [File Transfer](kb://11-security-playbook-file-transfer)
-- [Linux Privilege Escalation](kb://11-security-playbook-linux-privesc)
+- [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]]
+- [[11 Security/playbook/file-transfer|File Transfer]]
+- [[11 Security/playbook/linux-privesc|Linux Privilege Escalation]]

@@ -66,6 +66,6 @@ The product page describes 70+ weather layers, 360-degree globe view, 10+ render
 
 ## Related
 
-- [3D Mapping Platforms - Index](kb://06-reference-3d-mapping-platforms-3d-mapping-platforms-index)
-- [Globe Data Source APIs](kb://06-reference-globe-data-source-apis)
-- [Mapbox GL JS 3D Terrain and Buildings](kb://06-reference-3d-mapping-platforms-mapbox-gl-js-3d-terrain-and-buildings)
+- [[06 Reference/3d-mapping-platforms/3d-mapping-platforms-index|3D Mapping Platforms - Index]]
+- [[06 Reference/Globe Data Source APIs|Globe Data Source APIs]]
+- [[06 Reference/3d-mapping-platforms/mapbox-gl-js-3d-terrain-and-buildings|Mapbox GL JS 3D Terrain and Buildings]]

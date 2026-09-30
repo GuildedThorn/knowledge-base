@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-vr-brain's desktop keyboard handling is 100% raw hardcoded key checks (`Input.IsPhysicalKeyPressed(Key.W)` polling in `DesktopRig.cs`, a `switch (key.PhysicalKeycode)` in `Pointer.cs`) — Godot's InputMap/Action system is used nowhere on the desktop side, unlike the VR-controller side which already does the idiomatic named-action thing (see [VR Controller Input and OpenXR Action Maps](kb://06-reference-vr-controller-input-and-openxr-action-maps)). This note covers what InputMap actually buys, how to retrofit it, and keybind UX conventions for a reading/terminal/search-heavy spatial tool rather than a twitch action game. Compiled 2026-07-24.
+vr-brain's desktop keyboard handling is 100% raw hardcoded key checks (`Input.IsPhysicalKeyPressed(Key.W)` polling in `DesktopRig.cs`, a `switch (key.PhysicalKeycode)` in `Pointer.cs`) — Godot's InputMap/Action system is used nowhere on the desktop side, unlike the VR-controller side which already does the idiomatic named-action thing (see [[06 Reference/VR Controller Input and OpenXR Action Maps|VR Controller Input and OpenXR Action Maps]]). This note covers what InputMap actually buys, how to retrofit it, and keybind UX conventions for a reading/terminal/search-heavy spatial tool rather than a twitch action game. Compiled 2026-07-24.
 
 ## What InputMap Is and Why It's Idiomatic
 
@@ -47,8 +47,8 @@ vr-brain's existing pattern — bare keys for high-frequency actions, Shift+key 
 
 ## Related
 
-- [VR Controller Input and OpenXR Action Maps](kb://06-reference-vr-controller-input-and-openxr-action-maps)
-- [Godot UI Architecture and Control Nodes](kb://06-reference-godot-ui-architecture-and-control-nodes)
-- [Godot Engine Architecture and Patterns](kb://06-reference-godot-engine-architecture-and-patterns)
-- [vr-brain - Architecture](kb://07-projects-vr-brain-vr-brain-architecture)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/VR Controller Input and OpenXR Action Maps|VR Controller Input and OpenXR Action Maps]]
+- [[06 Reference/Godot UI Architecture and Control Nodes|Godot UI Architecture and Control Nodes]]
+- [[06 Reference/Godot Engine Architecture and Patterns|Godot Engine Architecture and Patterns]]
+- [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
+- [[01 Maps/Reference Map]]

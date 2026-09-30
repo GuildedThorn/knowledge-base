@@ -55,6 +55,6 @@ evil-winrm -i $IP -u user -H <NTLM>                     # if WinRM 5985
 
 ## Related
 
-- [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index)
-- [Windows Privilege Escalation](kb://11-security-playbook-windows-privesc)
-- [Pivoting & Tunneling](kb://11-security-playbook-pivoting-tunneling)
+- [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]]
+- [[11 Security/playbook/windows-privesc|Windows Privilege Escalation]]
+- [[11 Security/playbook/pivoting-tunneling|Pivoting & Tunneling]]

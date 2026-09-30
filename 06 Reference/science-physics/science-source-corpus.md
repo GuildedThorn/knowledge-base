@@ -27,5 +27,5 @@ Bibliography for science and physics notes. Individual notes carry narrower sour
 
 ## Related
 
-- [Science and Physics - Index](kb://06-reference-science-physics-science-physics-index)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/science-physics/science-physics-index|Science and Physics - Index]]
+- [[01 Maps/Reference Map]]

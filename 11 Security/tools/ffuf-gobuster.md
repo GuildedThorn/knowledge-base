@@ -43,6 +43,6 @@ gobuster dns -d $DOMAIN -w subdomains.txt
 
 ## Related
 
-- [ffuf tool index](kb://11-security-tools-tools-index)
-- [Recon & Enumeration](kb://11-security-playbook-recon-enumeration)
-- [Web Application Testing](kb://11-security-playbook-web-app-testing)
+- [[11 Security/tools/tools-index|ffuf tool index]]
+- [[11 Security/playbook/recon-enumeration|Recon & Enumeration]]
+- [[11 Security/playbook/web-app-testing|Web Application Testing]]

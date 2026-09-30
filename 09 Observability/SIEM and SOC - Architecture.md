@@ -11,13 +11,13 @@ Architecture of ThornCloud's SIEM/SOC. The whole capability runs **natively in t
 ## Placement
 
 - A dedicated headless **`soc` VM** (`hosts/soc/` + `modules/computers/soc.nix`) on the `proxmox` hypervisor ([[03 Devices/Mac Pro 5,1|Mac Pro 5,1]]), defended like the rest of the fleet (key-only SSH, CrowdSec, its own detection canary).
-- Evidence lives off-box: Loki chunks/index and Prometheus backups land in SeaweedFS S3 buckets on [[03 Devices/TrueNAS|TrueNAS]], so the VM is rebuildable without log loss.
+- Evidence lives off-box: Loki chunks/index and Prometheus backups land in SeaweedFS S3 buckets on [[03 Devices/granite|granite]], so the VM is rebuildable without log loss.
 
 ## Data flow
 
 1. **Host telemetry (every host, via `thorn-core`)** — Grafana **Alloy** ships each host's journal to Loki (buffering when `soc` is unreachable); **node_exporter** exposes metrics on `:9100`; **auditd** watches identity files, `/etc/ssh`, kernel-module syscalls, clock changes, and priv-exec, plus execve behind `thorn.audit.execScope` (`all` on headless hosts). The roaming `scout` laptop remote-writes metrics over WireGuard.
-2. **Aggregation on `soc`** — **Loki** (`:3100`, 90-day retention) for logs and **Prometheus** (`:9090`, 90-day + daily restic backup to the NAS) for metrics. **rsyslog** on UDP 5514 fronts pfSense's non-standard FreeBSD syslog and Alloy tails it into Loki as `job="syslog"`.
-3. **Detection** — **Suricata** af-packet IDS on `websites` (EVE JSON → Loki) and a second Suricata instance on pfSense at the perimeter; **CrowdSec** detect-only on `nixos`/`websites`/`soc`; **ClamAV** on most hosts; and a **detection canary** on `soc`/`websites` that continuously proves the auditd → journal → Alloy → Loki → query chain is alive.
+2. **Aggregation on `soc`** — **Loki** (`:3100`, 90-day retention) for logs and **Prometheus** (`:9090`, 90-day + daily restic backup to the NAS) for metrics. **rsyslog** on UDP 5514 fronts firewall's non-standard FreeBSD syslog and Alloy tails it into Loki as `job="syslog"`.
+3. **Detection** — **Suricata** af-packet IDS on `websites` (EVE JSON → Loki) and a second Suricata instance on firewall at the perimeter; **CrowdSec** detect-only on `nixos`/`websites`/`soc`; **ClamAV** on most hosts; and a **detection canary** on `soc`/`websites` that continuously proves the auditd → journal → Alloy → Loki → query chain is alive.
 4. **Presentation & alerting** — **Grafana** (`https://soc.guildedthorn.arpa:3000`, ThornCloud_CA TLS), fully provisioned from the repo: Loki + Prometheus datasources, five SIEM dashboards, and a `siem` alert group (1-minute eval). Alerts fan out to **Discord** via a sops-held webhook, split on a `severity` label (critical pages fast and re-notifies; warnings batch).
 
 ## Secrets
@@ -42,4 +42,4 @@ Every piece is a `modules/services/*.nix` in the dendritic pattern: reproducible
 - [[02 Systems/NixOS - Secrets Strategy|Secrets Strategy]]
 - [[05 Network/VLANs|VLANs]]
 - [[03 Devices/Mac Pro 5,1|Mac Pro 5,1]]
-- [[03 Devices/pfSense Router|pfSense Router]]
+- [[03 Devices/NixOS Edge Firewall|NixOS Edge Firewall]]

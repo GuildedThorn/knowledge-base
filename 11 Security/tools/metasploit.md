@@ -47,5 +47,5 @@ set payload <matching payload>; set LHOST tun0; set LPORT 443; run
 
 ## Related
 
-- [Metasploit tool index](kb://11-security-tools-tools-index)
-- [Reverse Shells & Payloads](kb://11-security-playbook-reverse-shells)
+- [[11 Security/tools/tools-index|Metasploit tool index]]
+- [[11 Security/playbook/reverse-shells|Reverse Shells & Payloads]]

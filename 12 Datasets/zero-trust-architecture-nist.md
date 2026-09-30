@@ -42,6 +42,6 @@ Zero Trust Architecture is a security model where access is continuously evaluat
 
 ## Related
 
-- [Security Map](kb://01-maps-security-map)
-- [Cloud Detection and Logging](kb://11-security-cloud-container-cloud-detection-logging)
-- [SIEM and SOC - Architecture](kb://09-observability-siem-and-soc-architecture)
+- [[01 Maps/Security Map]]
+- [[11 Security/cloud-container/cloud-detection-logging|Cloud Detection and Logging]]
+- [[09 Observability/SIEM and SOC - Architecture|SIEM and SOC - Architecture]]

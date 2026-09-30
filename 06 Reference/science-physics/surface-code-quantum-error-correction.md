@@ -40,6 +40,6 @@ Surface codes are a leading architecture for fault-tolerant quantum computing be
 
 ## Related
 
-- [Science and Physics - Index](kb://06-reference-science-physics-science-physics-index)
-- [Science Source Corpus](kb://06-reference-science-physics-science-source-corpus)
-- [AI, ML, and Agent Systems - Index](kb://06-reference-engineering-ai-ml-systems-ai-ml-systems-index)
+- [[06 Reference/science-physics/science-physics-index|Science and Physics - Index]]
+- [[06 Reference/science-physics/science-source-corpus|Science Source Corpus]]
+- [[06 Reference/engineering/ai-ml-systems/ai-ml-systems-index|AI, ML, and Agent Systems - Index]]

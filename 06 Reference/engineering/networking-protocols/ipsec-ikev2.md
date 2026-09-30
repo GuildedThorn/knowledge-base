@@ -36,7 +36,7 @@ The IP-layer security suite providing authenticated, encrypted tunnels via ESP/A
 
 ## Related
 
-- [Networking and Protocols - Index](kb://06-reference-engineering-networking-protocols-networking-protocols-index)
-- [Engineering Research Library](kb://06-reference-engineering-research-library)
-- [Reference Map](kb://01-maps-reference-map)
-- [06-reference](kb://hub-06-reference)
+- [[06 Reference/engineering/networking-protocols/networking-protocols-index|Networking and Protocols - Index]]
+- [[06 Reference/Engineering Research Library|Engineering Research Library]]
+- [[01 Maps/Reference Map]]
+- [[01 Maps/Reference Map|06-reference]]

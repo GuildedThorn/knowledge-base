@@ -19,7 +19,7 @@ nmap -sU --top-ports 50 -oN udp.txt $IP         # UDP (slow; 53,161,69,123)
 ```
 
 - `filtered` ≠ closed — note it and revisit after a foothold (often reachable on `127.0.0.1` later; see the Bedsides :3000 pivot).
-- Grep versions straight into CVE lookups (`searchsploit`, [crossview](kb://hub-11-security)).
+- Grep versions straight into CVE lookups (`searchsploit`, [[01 Maps/Security Map|crossview]]).
 
 ## Web enum (the usual first target)
 
@@ -56,6 +56,6 @@ Add discovered vhosts to `/etc/hosts`. This is exactly how `research.bedside.htb
 
 ## Related
 
-- [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index)
-- [Web Application Testing](kb://11-security-playbook-web-app-testing)
-- [Password Attacks & Hash Cracking](kb://11-security-playbook-password-attacks)
+- [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]]
+- [[11 Security/playbook/web-app-testing|Web Application Testing]]
+- [[11 Security/playbook/password-attacks|Password Attacks & Hash Cracking]]

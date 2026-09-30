@@ -31,7 +31,7 @@ Microservices optimize independent deployment and ownership at the cost of distr
 
 ## Related
 
-- [Software Architecture - Index](kb://06-reference-engineering-software-architecture-software-architecture-index)
-- [Engineering Research Library](kb://06-reference-engineering-research-library)
-- [Reference Map](kb://01-maps-reference-map)
-- [06-reference](kb://hub-06-reference)
+- [[06 Reference/engineering/software-architecture/software-architecture-index|Software Architecture - Index]]
+- [[06 Reference/Engineering Research Library|Engineering Research Library]]
+- [[01 Maps/Reference Map]]
+- [[01 Maps/Reference Map|06-reference]]

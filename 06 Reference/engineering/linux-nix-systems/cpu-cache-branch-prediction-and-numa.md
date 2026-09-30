@@ -34,6 +34,6 @@ CPU performance work requires understanding the memory hierarchy and front-end e
 
 ## Related
 
-- [Linux, Nix, and Systems - Index](kb://06-reference-engineering-linux-nix-systems-linux-nix-systems-index)
-- [Linux Scheduler, cgroups, and Priority](kb://06-reference-engineering-linux-nix-systems-linux-scheduler-cgroups-and-priority)
-- [GPU Architecture: SIMT, Memory, and Tensor Cores](kb://06-reference-engineering-graphics-vr-compute-gpu-architecture-simt-memory-and-tensor-cores)
+- [[06 Reference/engineering/linux-nix-systems/linux-nix-systems-index|Linux, Nix, and Systems - Index]]
+- [[06 Reference/engineering/linux-nix-systems/linux-scheduler-cgroups-and-priority|Linux Scheduler, cgroups, and Priority]]
+- [[06 Reference/engineering/graphics-vr-compute/gpu-architecture-simt-memory-and-tensor-cores|GPU Architecture: SIMT, Memory, and Tensor Cores]]

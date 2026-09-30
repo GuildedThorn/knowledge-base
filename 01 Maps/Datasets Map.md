@@ -1,17 +1,15 @@
----
-summary: "Use this note as the index for external datasets ingested into the vault as a documented knowledge layer (data dictionaries, provenance, load recipes)."
-status: active
-tags: [maps]
----
+# Datasets Map
 
-Use this note as the index for external datasets ingested into the vault. Raw data files live outside the vault (typically under `~/Downloads/`); each dataset gets a documented knowledge layer here — provenance, per-file data dictionaries, caveats, and how to load it.
+Use this note as the index for curated datasets, data dictionaries, and analysis entry points.
 
 ## Datasets
 
-- [[12 Datasets/AI Agent Cybersecurity 2026/Dataset Index|AI Agent Cybersecurity Dataset 2026]] — Kaggle `chuneeb/…`; 22 CSVs on AI-agent / LLM / MCP / autonomous-system security (attack taxonomies, defenses, OTX/NVD/KEV/HF feeds)
+- [[12 Datasets/Datasets Index|Datasets Index]] — parent hub for all datasets below.
+- [[12 Datasets/AI Agent Cybersecurity 2026/Dataset Index|AI Agent Cybersecurity 2026]] — LLM/MCP/autonomous-system attack/defense corpus (data dictionaries + provenance).
+- [[12 Datasets/zero-trust-architecture-nist.md|Zero Trust Architecture - NIST]] — NIST SP 800-207 resource-centered access control architecture.
+- [[12 Datasets/TrueNAS Storage Capture 2026-08-01.md|TrueNAS Storage Capture]] — ZFS pool snapshots, dataset properties, and capacity baseline.
 
 ## Related
 
-- [[01 Maps/Security Map|Security Map]]
-- [[01 Maps/Observability Map|Observability Map]]
 - [[01 Maps/Reference Map|Reference Map]]
+- [[01 Maps/Security Map|Security Map]]

@@ -40,7 +40,7 @@ nix search nixpkgs <term>
 nix shell nixpkgs#<pkg>
 ```
 
-See [Rebuild and Host Selection](kb://02-systems-nixos-rebuild-and-host-selection).
+See [[02 Systems/NixOS - Rebuild and Host Selection|Rebuild and Host Selection]].
 
 ## Git
 
@@ -82,7 +82,7 @@ ip route
 mtr <host>                           # traceroute + ping combined
 ```
 
-See [SSH Access](kb://05-network-ssh-access) and [Remote Recovery](kb://05-network-remote-recovery).
+See [[05 Network/SSH Access|SSH Access]] and [[05 Network/Remote Recovery|Remote Recovery]].
 
 ## WireGuard
 
@@ -93,9 +93,9 @@ sudo wg-quick down wg0
 wg genkey | tee priv | wg pubkey > pub
 ```
 
-See [WireGuard - Road Warrior](kb://05-network-wireguard-road-warrior).
+See [[05 Network/WireGuard - Road Warrior|WireGuard - Road Warrior]].
 
-## ZFS / TrueNAS
+## ZFS / `granite` (platter pool)
 
 ```bash
 zpool status -v
@@ -106,7 +106,7 @@ zpool scrub <pool>
 zfs get compressratio <dataset>
 ```
 
-See [TrueNAS](kb://03-devices-truenas).
+See [[03 Devices/granite|granite]].
 
 ## RTL-SDR / radio
 
@@ -116,11 +116,11 @@ rtl_fm -f 162.55M -M fm -s 22050 | play -r 22050 -t raw -e s -b 16 -c 1 -
 SoapySDRUtil --find                  # enumerate SDR devices
 ```
 
-See [Amateur Radio and SDR](kb://10-hobbies-amateur-radio-and-sdr).
+See [[10 Hobbies/Amateur Radio and SDR|Amateur Radio and SDR]].
 
 ## Related
 
-- [Software Map](kb://01-maps-software-map)
-- [NixOS Map](kb://01-maps-nixos-map)
-- [Network Map](kb://01-maps-network-map)
-- [Reference Map](kb://01-maps-reference-map)
+- [[01 Maps/Software Map|Software Map]]
+- [[01 Maps/NixOS Map|NixOS Map]]
+- [[01 Maps/Network Map|Network Map]]
+- [[01 Maps/Reference Map]]

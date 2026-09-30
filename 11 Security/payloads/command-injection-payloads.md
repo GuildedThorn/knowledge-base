@@ -59,6 +59,6 @@ echo -e "\x2f\x62\x69\x6e\x2f\x73\x68"   # hex-build a path
 
 ## Related
 
-- [Payload Cheat Sheets — Index](kb://11-security-payloads-payloads-index)
-- [Web Application Testing](kb://11-security-playbook-web-app-testing)
-- [Reverse Shells & Payloads](kb://11-security-playbook-reverse-shells)
+- [[11 Security/payloads/payloads-index|Payload Cheat Sheets — Index]]
+- [[11 Security/playbook/web-app-testing|Web Application Testing]]
+- [[11 Security/playbook/reverse-shells|Reverse Shells & Payloads]]

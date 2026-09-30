@@ -42,6 +42,6 @@ Timeouts, retries, backoff, and jitter are basic client-side resilience controls
 
 ## Related
 
-- [Observability and SRE - Index](kb://06-reference-engineering-observability-sre-observability-sre-index)
-- [SLIs, SLOs, and Error Budgets](kb://06-reference-engineering-observability-sre-sli-slo-error-budgets)
-- [Timeouts, Retries, and Idempotency](kb://06-reference-engineering-systems-distributed-timeouts-retries-and-idempotency)
+- [[06 Reference/engineering/observability-sre/observability-sre-index|Observability and SRE - Index]]
+- [[06 Reference/engineering/observability-sre/sli-slo-error-budgets|SLIs, SLOs, and Error Budgets]]
+- [[06 Reference/engineering/systems-distributed/timeouts-retries-and-idempotency|Timeouts, Retries, and Idempotency]]

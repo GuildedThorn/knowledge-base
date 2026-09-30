@@ -50,6 +50,6 @@ cp /bin/bash /tmp/rootbash; chmod +s /tmp/rootbash   # /tmp/rootbash -p → euid
 
 ## Related
 
-- [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index)
-- [Windows Privilege Escalation](kb://11-security-playbook-windows-privesc)
-- [Password Attacks & Hash Cracking](kb://11-security-playbook-password-attacks)
+- [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]]
+- [[11 Security/playbook/windows-privesc|Windows Privilege Escalation]]
+- [[11 Security/playbook/password-attacks|Password Attacks & Hash Cracking]]

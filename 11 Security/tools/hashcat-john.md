@@ -40,5 +40,5 @@ unshadow /etc/passwd /etc/shadow > h        # combine for cracking
 
 ## Related
 
-- [hashcat tool index](kb://11-security-tools-tools-index)
-- [Password Attacks & Hash Cracking](kb://11-security-playbook-password-attacks)
+- [[11 Security/tools/tools-index|hashcat tool index]]
+- [[11 Security/playbook/password-attacks|Password Attacks & Hash Cracking]]

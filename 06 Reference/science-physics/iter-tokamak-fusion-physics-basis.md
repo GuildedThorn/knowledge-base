@@ -42,6 +42,6 @@ ITER is a tokamak fusion experiment whose design depends on extrapolating plasma
 
 ## Related
 
-- [Science and Physics - Index](kb://06-reference-science-physics-science-physics-index)
-- [Science Source Corpus](kb://06-reference-science-physics-science-source-corpus)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/science-physics/science-physics-index|Science and Physics - Index]]
+- [[06 Reference/science-physics/science-source-corpus|Science Source Corpus]]
+- [[01 Maps/Reference Map]]

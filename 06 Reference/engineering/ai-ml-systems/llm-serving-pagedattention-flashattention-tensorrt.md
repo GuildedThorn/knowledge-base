@@ -41,6 +41,6 @@ LLM serving performance is dominated by memory movement, KV-cache growth, batchi
 
 ## Related
 
-- [AI, ML, and Agent Systems - Index](kb://06-reference-engineering-ai-ml-systems-ai-ml-systems-index)
-- [LLM Inference, KV Cache, and Quantization](kb://06-reference-engineering-ai-ml-systems-llm-inference-kv-cache-and-quantization)
-- [Evals and Benchmarks](kb://06-reference-engineering-ai-ml-systems-evals-and-benchmarks)
+- [[06 Reference/engineering/ai-ml-systems/ai-ml-systems-index|AI, ML, and Agent Systems - Index]]
+- [[06 Reference/engineering/ai-ml-systems/llm-inference-kv-cache-and-quantization|LLM Inference, KV Cache, and Quantization]]
+- [[06 Reference/engineering/ai-ml-systems/evals-and-benchmarks|Evals and Benchmarks]]

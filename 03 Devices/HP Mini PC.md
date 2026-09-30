@@ -55,6 +55,6 @@ Note: Technitium DNS and a locally-proxied Grafana instance were part of an earl
 - [[01 Maps/Devices Map|Devices Map]]
 - [[02 Systems/NixOS - Host mitm|NixOS - Host mitm]]
 - [[DNS|DNS]]
-- [[Firewall - pfSense|Firewall - pfSense]]
+- [[Firewall - firewall|Firewall - firewall]]
 - [[Grafana]]
 - [[90 Templates/Setup Note Template|Setup Note Template]]

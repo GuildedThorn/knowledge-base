@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-Performance discipline for Control/SubViewport-based UI, directly relevant to running multiple simultaneous world-space panels (ReaderPanel, TerminalPanel(s), BrowserPanel(s), SearchPanel, SettingsPanel) in a VR app. Complements [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling) and [GPU and Rendering Optimization](kb://06-reference-gpu-and-rendering-optimization) rather than repeating them. Compiled 2026-07-24.
+Performance discipline for Control/SubViewport-based UI, directly relevant to running multiple simultaneous world-space panels (ReaderPanel, TerminalPanel(s), BrowserPanel(s), SearchPanel, SettingsPanel) in a VR app. Complements [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]] and [[06 Reference/GPU and Rendering Optimization|GPU and Rendering Optimization]] rather than repeating them. Compiled 2026-07-24.
 
 ## SubViewport Rendering Cost Fundamentals
 
@@ -23,7 +23,7 @@ Each `SubViewport` is a fully separate render target — Godot re-renders its en
 
 ## Resolution vs Fill-Rate
 
-SubViewport pixel resolution (not the quad's world-space size) drives fragment shading cost — text shaping, glyph rendering, and any shader work inside the viewport all execute per SubViewport-pixel. A panel with a large quad but a small/distant apparent VR footprint should use a correspondingly modest SubViewport resolution; oversizing burns fill-rate for zero visible legibility gain (see [VR and World-Space UI Design](kb://06-reference-vr-and-world-space-ui-design) for the pixel-density-vs-legibility side of this tradeoff), compounding the stereo-doubling cost above.
+SubViewport pixel resolution (not the quad's world-space size) drives fragment shading cost — text shaping, glyph rendering, and any shader work inside the viewport all execute per SubViewport-pixel. A panel with a large quad but a small/distant apparent VR footprint should use a correspondingly modest SubViewport resolution; oversizing burns fill-rate for zero visible legibility gain (see [[06 Reference/VR and World-Space UI Design|VR and World-Space UI Design]] for the pixel-density-vs-legibility side of this tradeoff), compounding the stereo-doubling cost above.
 
 ## Control Layout and Redraw Cost
 
@@ -53,10 +53,10 @@ For world-space UI in OpenXR specifically, sampling a SubViewport onto a 3D quad
 
 ## Related
 
-- [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling)
-- [GPU and Rendering Optimization](kb://06-reference-gpu-and-rendering-optimization)
-- [VR Performance Optimization](kb://06-reference-vr-performance-optimization)
-- [Godot UI Architecture and Control Nodes](kb://06-reference-godot-ui-architecture-and-control-nodes)
-- [VR and World-Space UI Design](kb://06-reference-vr-and-world-space-ui-design)
-- [vr-brain - Architecture](kb://07-projects-vr-brain-vr-brain-architecture)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]]
+- [[06 Reference/GPU and Rendering Optimization|GPU and Rendering Optimization]]
+- [[06 Reference/VR Performance Optimization|VR Performance Optimization]]
+- [[06 Reference/Godot UI Architecture and Control Nodes|Godot UI Architecture and Control Nodes]]
+- [[06 Reference/VR and World-Space UI Design|VR and World-Space UI Design]]
+- [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
+- [[01 Maps/Reference Map]]

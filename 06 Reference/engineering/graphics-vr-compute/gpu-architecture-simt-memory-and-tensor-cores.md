@@ -34,6 +34,6 @@ GPU architecture knowledge explains why rendering, compute shaders, and AI infer
 
 ## Related
 
-- [Graphics, VR, and GPU Compute - Index](kb://06-reference-engineering-graphics-vr-compute-graphics-vr-compute-index)
-- [Rendering Pipeline and GPU Model](kb://06-reference-engineering-graphics-vr-compute-rendering-pipeline-gpu-model)
-- [Compute Shaders and GPGPU](kb://06-reference-engineering-graphics-vr-compute-compute-shaders-and-gpgpu)
+- [[06 Reference/engineering/graphics-vr-compute/graphics-vr-compute-index|Graphics, VR, and GPU Compute - Index]]
+- [[06 Reference/engineering/graphics-vr-compute/rendering-pipeline-gpu-model|Rendering Pipeline and GPU Model]]
+- [[06 Reference/engineering/graphics-vr-compute/compute-shaders-and-gpgpu|Compute Shaders and GPGPU]]

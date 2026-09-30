@@ -70,7 +70,7 @@ The National Map viewer/help surfaces a useful product pattern:
 
 ## Related
 
-- [Earth - Geo Engine Rewrite](kb://07-projects-vr-brain-earth-geo-engine-rewrite)
-- [USGS EarthExplorer and The National Map Data](kb://06-reference-geospatial-usgs-earthexplorer-and-national-map-data)
-- [Globe Data Source APIs](kb://06-reference-globe-data-source-apis)
-- [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization)
+- [[07 Projects/vr-brain/Earth - Geo Engine Rewrite]]
+- [[06 Reference/geospatial/usgs-earthexplorer-and-national-map-data|USGS EarthExplorer and The National Map Data]]
+- [[06 Reference/Globe Data Source APIs|Globe Data Source APIs]]
+- [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]]

@@ -36,5 +36,5 @@ The intercepting proxy for web testing. Everything web-facing should route throu
 
 ## Related
 
-- [Burp tool index](kb://11-security-tools-tools-index)
-- [Web Application Testing](kb://11-security-playbook-web-app-testing)
+- [[11 Security/tools/tools-index|Burp tool index]]
+- [[11 Security/playbook/web-app-testing|Web Application Testing]]

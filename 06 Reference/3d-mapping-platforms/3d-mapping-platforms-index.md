@@ -13,14 +13,14 @@ Comparison hub for the major 3D mapping platforms relevant to globe, city, terra
 
 ## Platform Notes
 
-- [Esri ArcGIS Pro 3D GIS](kb://06-reference-3d-mapping-platforms-esri-arcgis-pro-3d-gis) - Enterprise GIS system of record with local/global scenes, scene layers, I3S, editing, analysis, and ArcGIS Online/Enterprise publishing.
-- [Google Maps Platform Photorealistic 3D Tiles](kb://06-reference-3d-mapping-platforms-google-maps-platform-photorealistic-3d-tiles) - Official Google 3D mesh access through Map Tiles API and OGC 3D Tiles-compatible renderers.
-- [Mapbox GL JS 3D Terrain and Buildings](kb://06-reference-3d-mapping-platforms-mapbox-gl-js-3d-terrain-and-buildings) - Client-side web maps with vector styling, raster DEM terrain, hillshade, and fill-extrusion buildings.
-- [CesiumJS 3D Geospatial Visualization](kb://06-reference-3d-mapping-platforms-cesiumjs-3d-geospatial-visualization) - Open web globe built around 3D Tiles, terrain, imagery, time-dynamic visualization, and massive geospatial streaming.
-- [Xweather MapsGL Weather Visualization](kb://06-reference-3d-mapping-platforms-xweather-mapsgl-weather-visualization) - WebGL weather mapping SDK for animated weather layers, particles, contours, timelines, and third-party map integration.
-- [Eagleview Aerial Imagery and Property Intelligence](kb://06-reference-3d-mapping-platforms-eagleview-aerial-imagery-and-property-intelligence) - High-resolution aerial imagery, property measurements, AI-derived attributes, reports, APIs, and property intelligence workflows.
-- [OpenEarth.Online 3D Mesh Export](kb://06-reference-3d-mapping-platforms-openearth-online-3d-mesh-export) - Commercial Earth/Pano Studio service for searching, fetching, and exporting 3D earth tiles and panoramas for AI, CG, BIM, simulation, and digital-twin workflows.
-- [3D Mapping Platform Selection Matrix](kb://06-reference-3d-mapping-platforms-3d-mapping-platform-selection-matrix) - Quick technical comparison for choosing between the four platforms.
+- [[06 Reference/3d-mapping-platforms/esri-arcgis-pro-3d-gis|Esri ArcGIS Pro 3D GIS]] - Enterprise GIS system of record with local/global scenes, scene layers, I3S, editing, analysis, and ArcGIS Online/Enterprise publishing.
+- [[06 Reference/3d-mapping-platforms/google-maps-platform-photorealistic-3d-tiles|Google Maps Platform Photorealistic 3D Tiles]] - Official Google 3D mesh access through Map Tiles API and OGC 3D Tiles-compatible renderers.
+- [[06 Reference/3d-mapping-platforms/mapbox-gl-js-3d-terrain-and-buildings|Mapbox GL JS 3D Terrain and Buildings]] - Client-side web maps with vector styling, raster DEM terrain, hillshade, and fill-extrusion buildings.
+- [[06 Reference/3d-mapping-platforms/cesiumjs-3d-geospatial-visualization|CesiumJS 3D Geospatial Visualization]] - Open web globe built around 3D Tiles, terrain, imagery, time-dynamic visualization, and massive geospatial streaming.
+- [[06 Reference/3d-mapping-platforms/xweather-mapsgl-weather-visualization|Xweather MapsGL Weather Visualization]] - WebGL weather mapping SDK for animated weather layers, particles, contours, timelines, and third-party map integration.
+- [[06 Reference/3d-mapping-platforms/eagleview-aerial-imagery-and-property-intelligence|Eagleview Aerial Imagery and Property Intelligence]] - High-resolution aerial imagery, property measurements, AI-derived attributes, reports, APIs, and property intelligence workflows.
+- [[06 Reference/3d-mapping-platforms/openearth-online-3d-mesh-export|OpenEarth.Online 3D Mesh Export]] - Commercial Earth/Pano Studio service for searching, fetching, and exporting 3D earth tiles and panoramas for AI, CG, BIM, simulation, and digital-twin workflows.
+- [[06 Reference/3d-mapping-platforms/3d-mapping-platform-selection-matrix|3D Mapping Platform Selection Matrix]] - Quick technical comparison for choosing between the four platforms.
 
 ## Quick Selection
 
@@ -34,9 +34,9 @@ Comparison hub for the major 3D mapping platforms relevant to globe, city, terra
 
 ## Related
 
-- [Globe Data Source APIs](kb://06-reference-globe-data-source-apis)
-- [USGS EarthExplorer and The National Map Data](kb://06-reference-geospatial-usgs-earthexplorer-and-national-map-data)
-- [Google Earth 3D Photogrammetry API (kh.google.com)](kb://06-reference-google-earth-3d-photogrammetry-api-kh-google-com)
-- [High-Fidelity Planet Rendering (Godot)](kb://06-reference-high-fidelity-planet-rendering-godot)
-- [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/Globe Data Source APIs|Globe Data Source APIs]]
+- [[06 Reference/geospatial/usgs-earthexplorer-and-national-map-data|USGS EarthExplorer and The National Map Data]]
+- [[06 Reference/Google Earth 3D Photogrammetry API (kh.google.com)]]
+- [[06 Reference/High-Fidelity Planet Rendering (Godot)|High-Fidelity Planet Rendering (Godot)]]
+- [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]]
+- [[01 Maps/Reference Map]]

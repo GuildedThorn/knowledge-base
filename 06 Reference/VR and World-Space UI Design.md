@@ -51,8 +51,8 @@ Concrete numbers converge across sources: primary UI at **~0.75m minimum** (avoi
 
 ## Related
 
-- [Godot UI Architecture and Control Nodes](kb://06-reference-godot-ui-architecture-and-control-nodes)
-- [UI Rendering Performance in Godot](kb://06-reference-ui-rendering-performance-in-godot)
-- [VR Performance Optimization](kb://06-reference-vr-performance-optimization)
-- [vr-brain - Architecture](kb://07-projects-vr-brain-vr-brain-architecture)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/Godot UI Architecture and Control Nodes|Godot UI Architecture and Control Nodes]]
+- [[06 Reference/UI Rendering Performance in Godot|UI Rendering Performance in Godot]]
+- [[06 Reference/VR Performance Optimization|VR Performance Optimization]]
+- [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
+- [[01 Maps/Reference Map]]

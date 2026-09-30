@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-Positional/spatial audio reference for VR — no spatial audio is currently documented or implemented anywhere in vr-brain despite its voice agent (TTS output), ambient soundscape, and the separate [surround-panner](kb://07-projects-surround-panner-surround-panner-overview) VBAP interest. Compiled 2026-07-24.
+Positional/spatial audio reference for VR — no spatial audio is currently documented or implemented anywhere in vr-brain despite its voice agent (TTS output), ambient soundscape, and the separate [[07 Projects/surround-panner/surround-panner - Overview|surround-panner]] VBAP interest. Compiled 2026-07-24.
 
 ## HRTF Fundamentals
 
@@ -61,9 +61,9 @@ The voice agent's TTS currently outputs flat, non-positional stereo — in a hea
 
 ## Related
 
-- [surround-panner - Overview](kb://07-projects-surround-panner-surround-panner-overview)
-- [Music Production and Surround Sound](kb://10-hobbies-music-production-and-surround-sound)
-- [vr-brain - Architecture](kb://07-projects-vr-brain-vr-brain-architecture)
-- [VR Performance Optimization](kb://06-reference-vr-performance-optimization)
-- [Godot Engine Architecture and Patterns](kb://06-reference-godot-engine-architecture-and-patterns)
-- [Reference Map](kb://01-maps-reference-map)
+- [[07 Projects/surround-panner/surround-panner - Overview|surround-panner - Overview]]
+- [[10 Hobbies/Music Production and Surround Sound|Music Production and Surround Sound]]
+- [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
+- [[06 Reference/VR Performance Optimization|VR Performance Optimization]]
+- [[06 Reference/Godot Engine Architecture and Patterns|Godot Engine Architecture and Patterns]]
+- [[01 Maps/Reference Map]]

@@ -19,7 +19,7 @@ Track unfinished device and host documentation for the ThinkPad T15.
 - [ ] Add docking and external display notes
 - [ ] Add battery and power-behavior observations
 - [ ] Add notes for fan behavior and thermals under load
-- [ ] Add notes for `howdy` and IR emitter reliability in real use
+- [x] Add notes for `howdy` and IR emitter reliability in real use
 - [ ] Add notes for Wi-Fi power-saving behavior and any tradeoffs
 - [ ] Add recovery and travel-kit notes
 - [ ] Add known hardware quirks or maintenance history

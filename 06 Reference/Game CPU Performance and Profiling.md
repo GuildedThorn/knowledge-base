@@ -7,12 +7,12 @@ private: false
 
 ## Purpose
 
-CPU-side performance discipline for Godot 4 (C#/.NET): profiling methodology, allocation/GC behavior, multithreading, and common bottleneck patterns. Complements [Godot Engine Architecture and Patterns](kb://06-reference-godot-engine-architecture-and-patterns); rendering/GPU cost is a separate note. Compiled 2026-07-24.
+CPU-side performance discipline for Godot 4 (C#/.NET): profiling methodology, allocation/GC behavior, multithreading, and common bottleneck patterns. Complements [[06 Reference/Godot Engine Architecture and Patterns|Godot Engine Architecture and Patterns]]; rendering/GPU cost is a separate note. Compiled 2026-07-24.
 
 ## Profiling Methodology — Measure, Don't Guess
 
 - **Sampling vs instrumenting profilers**: sampling interrupts at intervals and records the call stack (low overhead, can miss short spikes — Tracy, `dotnet-trace`). Instrumenting inserts timing probes at function entry/exit (exact counts and self/total time, but overhead scales with call frequency) — Godot's built-in Profiler is instrumenting. Use instrumenting to find *which system* is slow, then a sampling profiler or targeted `Stopwatch` calls to find the exact hot line.
-- **Frame budgets**: 60fps = 16.6ms/frame; 90fps (VR floor) = 11.1ms — VR is unforgiving because dropped frames cause reprojection artifacts/nausea, not just judder (see [VR Performance Optimization](kb://06-reference-vr-performance-optimization)).
+- **Frame budgets**: 60fps = 16.6ms/frame; 90fps (VR floor) = 11.1ms — VR is unforgiving because dropped frames cause reprojection artifacts/nausea, not just judder (see [[06 Reference/VR Performance Optimization|VR Performance Optimization]]).
 - **CPU-bound vs GPU-bound**: (1) halve render resolution/shader complexity while keeping logic identical — frame time drops proportionally = GPU-bound, barely moves = CPU-bound; (2) disable vsync and uncap fps — if fps rockets up, GPU/vsync was the ceiling, if it stays flat, CPU is. Godot's Monitors tab often makes this unnecessary — compare CPU "Process/Physics Process Time" against `RenderingServer`'s reported GPU frame time directly.
 
 ## Godot 4 Built-in Profiling Tools
@@ -59,7 +59,7 @@ Main thread owns rendering submission and most Node/SceneTree state. `WorkerThre
 
 ## Related
 
-- [Godot Engine Architecture and Patterns](kb://06-reference-godot-engine-architecture-and-patterns)
-- [GPU and Rendering Optimization](kb://06-reference-gpu-and-rendering-optimization)
-- [VR Performance Optimization](kb://06-reference-vr-performance-optimization)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/Godot Engine Architecture and Patterns|Godot Engine Architecture and Patterns]]
+- [[06 Reference/GPU and Rendering Optimization|GPU and Rendering Optimization]]
+- [[06 Reference/VR Performance Optimization|VR Performance Optimization]]
+- [[01 Maps/Reference Map]]

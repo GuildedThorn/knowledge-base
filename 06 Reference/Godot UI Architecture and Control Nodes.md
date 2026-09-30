@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-Professional-level 2D/canvas UI development in Godot 4 — Control layout, theming, focus navigation, and architecture patterns for decoupling UI from application state. Complements [Godot Engine Architecture and Patterns](kb://06-reference-godot-engine-architecture-and-patterns). Compiled 2026-07-24.
+Professional-level 2D/canvas UI development in Godot 4 — Control layout, theming, focus navigation, and architecture patterns for decoupling UI from application state. Complements [[06 Reference/Godot Engine Architecture and Patterns|Godot Engine Architecture and Patterns]]. Compiled 2026-07-24.
 
 ## Control Node Fundamentals
 
@@ -74,7 +74,7 @@ Stretch settings decide how the canvas maps to the window; anchors/containers do
 
 ## Related
 
-- [Godot Engine Architecture and Patterns](kb://06-reference-godot-engine-architecture-and-patterns)
-- [VR and World-Space UI Design](kb://06-reference-vr-and-world-space-ui-design)
-- [UI Rendering Performance in Godot](kb://06-reference-ui-rendering-performance-in-godot)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/Godot Engine Architecture and Patterns|Godot Engine Architecture and Patterns]]
+- [[06 Reference/VR and World-Space UI Design|VR and World-Space UI Design]]
+- [[06 Reference/UI Rendering Performance in Godot|UI Rendering Performance in Godot]]
+- [[01 Maps/Reference Map]]

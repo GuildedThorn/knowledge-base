@@ -41,6 +41,6 @@ The Einstein-Podolsky-Rosen paper is a foundational argument about whether quant
 
 ## Related
 
-- [Science and Physics - Index](kb://06-reference-science-physics-science-physics-index)
-- [Science Source Corpus](kb://06-reference-science-physics-science-source-corpus)
-- [Surface-Code Quantum Error Correction](kb://06-reference-science-physics-surface-code-quantum-error-correction)
+- [[06 Reference/science-physics/science-physics-index|Science and Physics - Index]]
+- [[06 Reference/science-physics/science-source-corpus|Science Source Corpus]]
+- [[06 Reference/science-physics/surface-code-quantum-error-correction|Surface-Code Quantum Error Correction]]

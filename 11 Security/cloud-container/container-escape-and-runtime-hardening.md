@@ -30,7 +30,7 @@ Container escape risk rises when workloads run privileged, mount host resources,
 
 ## Related
 
-- [Cloud & Container - Index](kb://11-security-cloud-container-cloud-container-index)
-- [Research Library](kb://11-security-research-library)
-- [Security Map](kb://01-maps-security-map)
-- [11-security](kb://hub-11-security)
+- [[11 Security/cloud-container/cloud-container-index|Cloud & Container - Index]]
+- [[11 Security/Research Library|Research Library]]
+- [[01 Maps/Security Map]]
+- [[01 Maps/Security Map|11-security]]

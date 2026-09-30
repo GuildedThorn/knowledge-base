@@ -36,7 +36,7 @@ The practical asset-creation pipeline for Blender (installed and in active use) 
 
 - **Decimation**: Blender's Decimate modifier (Collapse/ratio mode — 0.5/0.25/0.1 for successive tiers) or Limited Dissolve for hard-surface objects. Mark important edges Sharp and enable Lock Boundaries before decimating, to prevent UV seams and silhouette creases from collapsing.
 - **Typical tier count**: 3–4 LOD levels — LOD0 full → LOD1 ~50% → LOD2 ~25% → LOD3/billboard at far distance.
-- **Screen-size-based switching**: engines swap LOD meshes by the asset's projected screen-space size (same underlying concept as the terrain screen-space-error LOD already documented in [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization), applied per-object instead of to a continuous heightfield). Godot exposes this via `MeshInstance3D`'s `visibility_range_begin/end`.
+- **Screen-size-based switching**: engines swap LOD meshes by the asset's projected screen-space size (same underlying concept as the terrain screen-space-error LOD already documented in [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]], applied per-object instead of to a continuous heightfield). Godot exposes this via `MeshInstance3D`'s `visibility_range_begin/end`.
 - **Automation**: Blender add-ons like LODGen and Game Asset Optimizer now semi-automate multi-tier LOD generation with export presets for Godot/Unity/Unreal.
 
 ## Blender → Godot 4 Export
@@ -58,7 +58,7 @@ The practical asset-creation pipeline for Blender (installed and in active use) 
 
 ## Related
 
-- [Godot Engine Architecture and Patterns](kb://06-reference-godot-engine-architecture-and-patterns)
-- [Character and Object Animation Development](kb://06-reference-character-and-object-animation-development)
-- [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/Godot Engine Architecture and Patterns|Godot Engine Architecture and Patterns]]
+- [[06 Reference/Character and Object Animation Development|Character and Object Animation Development]]
+- [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]]
+- [[01 Maps/Reference Map]]

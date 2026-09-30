@@ -37,6 +37,6 @@ Reusable research map for hardening and operating a homelab like a small product
 
 ## Related
 
-- [Network Map](kb://01-maps-network-map)
-- [Observability Map](kb://01-maps-observability-map)
-- [Homelab Roadmap](kb://08-improvements-homelab-roadmap)
+- [[01 Maps/Network Map|Network Map]]
+- [[01 Maps/Observability Map|Observability Map]]
+- [[08 Improvements/Homelab Roadmap|Homelab Roadmap]]

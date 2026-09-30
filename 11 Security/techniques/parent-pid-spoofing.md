@@ -37,7 +37,7 @@ Forging a process's parent so malicious children appear to descend from a benign
 
 ## Related
 
-- [Techniques - Index](kb://11-security-techniques-techniques-index)
-- [Research Library](kb://11-security-research-library)
-- [Security Map](kb://01-maps-security-map)
-- [11-security](kb://hub-11-security)
+- [[11 Security/techniques/techniques-index|Techniques - Index]]
+- [[11 Security/Research Library|Research Library]]
+- [[01 Maps/Security Map]]
+- [[01 Maps/Security Map|11-security]]

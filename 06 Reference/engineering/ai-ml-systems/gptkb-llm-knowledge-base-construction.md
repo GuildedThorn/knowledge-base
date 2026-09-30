@@ -64,7 +64,7 @@ The paper proposes and demonstrates a pipeline that materializes named-entity-ce
 
 ## Related
 
-- [AI, ML, and Agent Systems - Index](kb://06-reference-engineering-ai-ml-systems-ai-ml-systems-index)
-- [Retrieval-Augmented Generation](kb://06-reference-engineering-ai-ml-systems-rag-systems)
-- [Embeddings and Vector Search](kb://06-reference-engineering-ai-ml-systems-embeddings-and-vector-search)
-- [Engineering Research Library](kb://06-reference-engineering-research-library)
+- [[06 Reference/engineering/ai-ml-systems/ai-ml-systems-index|AI, ML, and Agent Systems - Index]]
+- [[06 Reference/engineering/ai-ml-systems/rag-systems|Retrieval-Augmented Generation]]
+- [[06 Reference/engineering/ai-ml-systems/embeddings-and-vector-search|Embeddings and Vector Search]]
+- [[06 Reference/Engineering Research Library|Engineering Research Library]]

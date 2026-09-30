@@ -46,6 +46,6 @@ sqlmap -r req.txt --passwords           # dump + attempt crack DB user hashes
 
 ## Related
 
-- [sqlmap tool index](kb://11-security-tools-tools-index)
-- [SQL Injection payloads](kb://11-security-payloads-sqli-payloads)
-- [Web Application Testing](kb://11-security-playbook-web-app-testing)
+- [[11 Security/tools/tools-index|sqlmap tool index]]
+- [[11 Security/payloads/sqli-payloads|SQL Injection payloads]]
+- [[11 Security/playbook/web-app-testing|Web Application Testing]]

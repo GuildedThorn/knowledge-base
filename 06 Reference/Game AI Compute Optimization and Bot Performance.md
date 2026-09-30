@@ -1,8 +1,8 @@
 ## Purpose
 
-Compute-saving techniques for game/bot AI (pathfinding, decision-making, per-tick updates) applicable to a dedicated server ticking many simultaneous agents. Compiled 2026-07-24 for direct application to [SkyDestroyer - Overview](kb://07-projects-skydestroyer-skydestroyer-overview), whose bot AI (`NavGraph.cs`, `BotObject.cs`, `MasterAI.cs`, `CtfMasterAI.cs`, `CnhMasterAI.cs`, `BotManager.cs`, `PathKeeper.cs`) is ported byte-faithfully from the original C++ and ticks every game-mode bot every server frame. Complements [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling) (general CPU/GC discipline) — this note is specific to AI decision/pathing cost.
+Compute-saving techniques for game/bot AI (pathfinding, decision-making, per-tick updates) applicable to a dedicated server ticking many simultaneous agents. Compiled 2026-07-24 for direct application to [[07 Projects/SkyDestroyer/SkyDestroyer - Overview|SkyDestroyer - Overview]], whose bot AI (`NavGraph.cs`, `BotObject.cs`, `MasterAI.cs`, `CtfMasterAI.cs`, `CnhMasterAI.cs`, `BotManager.cs`, `PathKeeper.cs`) is ported byte-faithfully from the original C++ and ticks every game-mode bot every server frame. Complements [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]] (general CPU/GC discipline) — this note is specific to AI decision/pathing cost.
 
-**Porting-ledger caveat**: SkyDestroyer's stated policy is byte-faithful port fidelity, verified live-rig before anything is marked done ([SkyDestroyer - Overview](kb://07-projects-skydestroyer-skydestroyer-overview)). None of the techniques below should be applied *inside* the ported fidelity-tracked bot AI files without checking `docs/PORTING.md` first — changing `MasterAI.cs`/`NavGraph.cs` behavior risks diverging from the original and breaking rig-tested parity. The techniques marked "safe to add" below sit *around* the ported code (caching, scheduling, spatial indexing) rather than changing its logic, so they preserve behavioral fidelity while cutting CPU cost.
+**Porting-ledger caveat**: SkyDestroyer's stated policy is byte-faithful port fidelity, verified live-rig before anything is marked done ([[07 Projects/SkyDestroyer/SkyDestroyer - Overview|SkyDestroyer - Overview]]). None of the techniques below should be applied *inside* the ported fidelity-tracked bot AI files without checking `docs/PORTING.md` first — changing `MasterAI.cs`/`NavGraph.cs` behavior risks diverging from the original and breaking rig-tested parity. The techniques marked "safe to add" below sit *around* the ported code (caching, scheduling, spatial indexing) rather than changing its logic, so they preserve behavioral fidelity while cutting CPU cost.
 
 ## Time-Slicing / Update Throttling (safe to add — highest ROI, lowest risk)
 
@@ -29,12 +29,12 @@ SkyDestroyer's bot brains (`MasterAI`/`CtfMasterAI`/`CnhMasterAI`) are already p
 
 - Splitting one thread per subsystem (pathfinding thread, sensor/perception thread, decision thread) is the classic AI-multithreading split, but the real difficulty is synchronization: agents reading world state written by other agents mid-tick. The two-stage pattern — a **collection stage** where each bot computes its intended change against a read-only snapshot of world state, followed by an **apply stage** that commits all changes serially — avoids race conditions without locking every access, and maps cleanly onto a tick-based server loop (`PacketShipLoop`/`LifecycleLoop` in `SkyDestroyer.cs` already has a natural tick boundary to slot an apply stage into).
 - In .NET terms: `Parallel.ForEach` (or manually partitioned `Task.Run` batches) over the bot list for the read-only "decide" stage, since each bot's decision can be computed independently against the previous tick's snapshot; the "apply" stage (writing positions, firing weapons, damaging players) stays single-threaded to avoid touching shared mutable state (connection manager, player list) from multiple threads at once.
-- Server GC (as opposed to Godot's client-default Workstation GC — see [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling)) is a clearer win here since SkyDestroyer *is* the dedicated server case that note flags as worth testing — per-core heaps suit a multi-threaded bot-decide stage better than a single client-side render thread.
+- Server GC (as opposed to Godot's client-default Workstation GC — see [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]]) is a clearer win here since SkyDestroyer *is* the dedicated server case that note flags as worth testing — per-core heaps suit a multi-threaded bot-decide stage better than a single client-side render thread.
 - This is additive infrastructure (a scheduler around the existing per-bot decide/apply calls), not a change to bot logic, so it's lower fidelity-risk than touching pathfinding/decision internals — the main engineering cost is proving the collect/apply split doesn't change bot behavior versus the current sequential tick, which the existing `Tests/SkyDestroyer.Tests.csproj` round-trip suite is well-positioned to verify.
 
 ## Practical Priority Order for SkyDestroyer
 
-1. Profile first (per [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling)) — confirm bot AI is actually the hot path per-tick before optimizing it; with full gameplay simulation already live and rig-tested, the bottleneck may be elsewhere (physics, networking serialization).
+1. Profile first (per [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]]) — confirm bot AI is actually the hot path per-tick before optimizing it; with full gameplay simulation already live and rig-tested, the bottleneck may be elsewhere (physics, networking serialization).
 2. If bot AI is hot: bucketed time-slicing of the decide step first — cheapest, lowest fidelity risk, no logic change.
 3. Grid-based spatial queries for nearest-entity lookups in `BotManager`/`MasterAI` sensor logic — likely the second-cheapest win if those are linear scans.
 4. Shared path/flow-field caching for CTF/CnH objective rushes — meaningful if profiling shows redundant identical pathfinding calls across bots heading to the same flag/point.
@@ -43,7 +43,7 @@ SkyDestroyer's bot brains (`MasterAI`/`CtfMasterAI`/`CnhMasterAI`) are already p
 
 ## Related
 
-- [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling)
-- [Game Networking and Netcode Patterns](kb://06-reference-game-networking-and-netcode-patterns)
-- [SkyDestroyer - Overview](kb://07-projects-skydestroyer-skydestroyer-overview)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]]
+- [[06 Reference/Game Networking and Netcode Patterns|Game Networking and Netcode Patterns]]
+- [[07 Projects/SkyDestroyer/SkyDestroyer - Overview|SkyDestroyer - Overview]]
+- [[01 Maps/Reference Map]]

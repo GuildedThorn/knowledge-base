@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-ThornCloud's own network is documented in [Network Map](kb://01-maps-network-map) (flat /24s on pfSense, no VLANs, static routing, WireGuard road-warrior). This note is the general/advanced reference layer for concepts *not* currently in use there — useful for understanding larger networks (enterprise, cloud, ISP-scale) or as a reference if the home-lab ever grows into them. Compiled 2026-07-24.
+ThornCloud's own network is documented in [[01 Maps/Network Map|Network Map]] (flat /24s on NixOS Edge Firewall, no VLANs, static routing, WireGuard road-warrior). This note is the general/advanced reference layer for concepts *not* currently in use there — useful for understanding larger networks (enterprise, cloud, ISP-scale) or as a reference if the home-lab ever grows into them. Compiled 2026-07-24.
 
 ## Dynamic Routing: OSPF vs BGP
 
@@ -19,7 +19,7 @@ ThornCloud's own network is documented in [Network Map](kb://01-maps-network-map
 
 ## VLANs and Trunking
 
-Not used anywhere in ThornCloud today (see [VLANs](kb://05-network-vlans)) — reference for if/when that changes.
+Not used anywhere in ThornCloud today (see [[05 Network/VLANs|VLANs]]) — reference for if/when that changes.
 
 - **802.1Q tagging**: 4-byte tag, 12-bit VLAN ID (1–4094 usable, 4095 reserved), inserted between source MAC and EtherType.
 - **Access port**: one VLAN, untagged — what an end host connects to.
@@ -53,7 +53,7 @@ Separates the **control plane** (routing/policy decisions) from the **data plane
 
 - **Window scaling** (RFC 7323): the original 16-bit window field caps at 65,535 bytes, too small for high-bandwidth-delay-product links. The scale option multiplies by 2^N (N≤14) to reach ~1GB windows — needed to saturate fast, high-RTT links.
 - **Congestion control — BBR vs CUBIC**: CUBIC (Linux long-time default) is loss-based — probes by increasing rate until packet loss, tends to fill buffers first (bufferbloat). BBR (Google, now BBRv3) is model-based — estimates actual bottleneck bandwidth + RTT and paces to match rather than waiting for loss; generally higher throughput on lossy/shallow-buffer links (wireless/cellular) and lower queuing delay on deep-buffer links. No universal consensus yet on replacing CUBIC as default (2025 research still debating); Google/YouTube/Spotify use BBR at scale, most distros still default CUBIC.
-- **MTU/MSS and PMTUD**: standard Ethernet MTU 1500, MSS ≈ MTU−40. Tunnel overhead (WireGuard, VXLAN, GRE, IPsec) eats into effective MTU — directly the cause of the "MTU black hole" already documented in [WireGuard - Road Warrior](kb://05-network-wireguard-road-warrior): PMTUD relies on ICMP "Fragmentation Needed"/"Packet Too Big" messages, and cellular carriers/middleboxes often silently drop those, so senders never learn to shrink packets and connections hang. Mitigations: MSS clamping at the tunnel endpoint, or **PLPMTUD** (RFC 8899), which probes via real data packets/timeouts instead of depending on ICMP.
+- **MTU/MSS and PMTUD**: standard Ethernet MTU 1500, MSS ≈ MTU−40. Tunnel overhead (WireGuard, VXLAN, GRE, IPsec) eats into effective MTU — directly the cause of the "MTU black hole" already documented in [[05 Network/WireGuard - Road Warrior|WireGuard - Road Warrior]]: PMTUD relies on ICMP "Fragmentation Needed"/"Packet Too Big" messages, and cellular carriers/middleboxes often silently drop those, so senders never learn to shrink packets and connections hang. Mitigations: MSS clamping at the tunnel endpoint, or **PLPMTUD** (RFC 8899), which probes via real data packets/timeouts instead of depending on ICMP.
 
 ## Anycast, Unicast, Multicast
 
@@ -63,9 +63,9 @@ Separates the **control plane** (routing/policy decisions) from the **data plane
 
 ## Related
 
-- [Network Map](kb://01-maps-network-map)
-- [VLANs](kb://05-network-vlans)
-- [Routing](kb://05-network-routing)
-- [WireGuard - Road Warrior](kb://05-network-wireguard-road-warrior)
-- [Firewall - pfSense](kb://05-network-firewall-pfsense)
-- [Reference Map](kb://01-maps-reference-map)
+- [[01 Maps/Network Map|Network Map]]
+- [[05 Network/VLANs|VLANs]]
+- [[05 Network/Routing|Routing]]
+- [[05 Network/WireGuard - Road Warrior|WireGuard - Road Warrior]]
+- [[05 Network/Firewall - firewall|Firewall - firewall]]
+- [[01 Maps/Reference Map]]

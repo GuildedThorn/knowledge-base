@@ -1,6 +1,6 @@
 ## Purpose
 
-Scoping reference for a possible high-fidelity terrain/building-mesh source for the [Earth - Geo Engine Rewrite](kb://07-projects-vr-brain-earth-geo-engine-rewrite), from [retroplasma/earth-reverse-engineering](https://github.com/retroplasma/earth-reverse-engineering) (archived 2022, read-only, MIT-style license). It decodes Google Earth's undocumented 3D satellite-mode API — actual textured photogrammetry meshes (terrain **and** buildings), not a heightmap-displaced grid like the current AWS Terrarium pipeline. Live-checked 2026-07-24: `kh.google.com/rt/earth/PlanetoidMetadata` still returns a real `application/x-protobuffer` response, so the endpoint is alive despite the client repo being unmaintained for ~4 years.
+Scoping reference for a possible high-fidelity terrain/building-mesh source for the [[07 Projects/vr-brain/Earth - Geo Engine Rewrite]], from [retroplasma/earth-reverse-engineering](https://github.com/retroplasma/earth-reverse-engineering) (archived 2022, read-only, MIT-style license). It decodes Google Earth's undocumented 3D satellite-mode API — actual textured photogrammetry meshes (terrain **and** buildings), not a heightmap-displaced grid like the current AWS Terrarium pipeline. Live-checked 2026-07-24: `kh.google.com/rt/earth/PlanetoidMetadata` still returns a real `application/x-protobuffer` response, so the endpoint is alive despite the client repo being unmaintained for ~4 years.
 
 ## Protocol
 
@@ -14,7 +14,7 @@ Scoping reference for a possible high-fidelity terrain/building-mesh source for 
 
 - **Mesh:** packed XYZ (quantized, octant-local), UV, per-vertex octant mask (which child octant a vertex belongs to, for seamless LOD stitching), normals. Reference decode logic: `rocktree_decoder.h` + `rocktree.proto` in the repo (C++, also compiled to WASM there).
 - **Textures:** JPG (trivial — Godot decodes natively) or CRN-DXT1 (Crunch-compressed DXT1 — no native Godot/.NET decoder; would need a ported/bound Crunch decompressor, or just always request the JPG texture format to sidestep it entirely).
-- **LOD:** octree depth, not a slippy `{z}/{x}/{y}` grid — conceptually parallel to this project's own chunked-LOD quadtree (see [Earth - Geo Engine Rewrite](kb://07-projects-vr-brain-earth-geo-engine-rewrite) Phase 4), but the *leaf payload is real mesh geometry* (so it can resolve overhangs, building facades, bridges — a heightfield structurally cannot).
+- **LOD:** octree depth, not a slippy `{z}/{x}/{y}` grid — conceptually parallel to this project's own chunked-LOD quadtree (see [[07 Projects/vr-brain/Earth - Geo Engine Rewrite]] Phase 4), but the *leaf payload is real mesh geometry* (so it can resolve overhangs, building facades, bridges — a heightfield structurally cannot).
 
 ## Integration sketch, if pursued
 
@@ -26,11 +26,11 @@ Scoping reference for a possible high-fidelity terrain/building-mesh source for 
 
 ## The actual blocker: not effort, ToS/stability
 
-Every other data source this project uses is a **documented, public, free-tier (or free-key) API** (ArcGIS World Imagery, AWS Terrarium, NASA GIBS/FIRMS, USGS, NWS, DShield, WiGLE) — the [Earth - Geo Engine Rewrite](kb://07-projects-vr-brain-earth-geo-engine-rewrite) decisions log explicitly chose the from-scratch cube-sphere over Cesium-ion partly to dodge exactly this kind of dependency/ToS risk. `kh.google.com/rt/` is neither documented nor issued a key for — it's the private endpoint the real Google Earth clients call, reverse-engineered with no Google involvement. Risks: could be blocked/changed without notice (no deprecation notice, unlike a real API), and using a reverse-engineered private endpoint outside the Google Earth client is a materially greyer ToS position than every other source in this project. **Recommendation:** worth a small offline prototype (fetch + decode one node, confirm the mesh looks right) before committing real engineering time, and keep it behind an opt-in flag / clearly labeled as experimental if it ever lands — don't treat it as a peer of the documented sources above.
+Every other data source this project uses is a **documented, public, free-tier (or free-key) API** (ArcGIS World Imagery, AWS Terrarium, NASA GIBS/FIRMS, USGS, NWS, DShield, WiGLE) — the [[07 Projects/vr-brain/Earth - Geo Engine Rewrite]] decisions log explicitly chose the from-scratch cube-sphere over Cesium-ion partly to dodge exactly this kind of dependency/ToS risk. `kh.google.com/rt/` is neither documented nor issued a key for — it's the private endpoint the real Google Earth clients call, reverse-engineered with no Google involvement. Risks: could be blocked/changed without notice (no deprecation notice, unlike a real API), and using a reverse-engineered private endpoint outside the Google Earth client is a materially greyer ToS position than every other source in this project. **Recommendation:** worth a small offline prototype (fetch + decode one node, confirm the mesh looks right) before committing real engineering time, and keep it behind an opt-in flag / clearly labeled as experimental if it ever lands — don't treat it as a peer of the documented sources above.
 
 ## Prototype status — `~/Documents/EarthRt` (started 2026-07-24)
 
-Built the recommended offline prototype, deliberately **outside vr-brain**: spawned from [vr-base](kb://07-projects-vr-brain-vr-brain-overview)'s own `new-project.sh` template (`~/Documents/vr-base/new-project.sh EarthRt`), so it's a standalone git repo with the standard vr-base desktop/XR rig, not a vr-brain module. Ground-truth source pulled into `EarthRt/reference/` (not hand-waved from the README): `rocktree.proto`, the JS exporter (`decode-resource.js`, `decode-texture.js`, `get-url.js`, `convert-lat-long-to-octant.js`, `utils.js`, `dump_obj.js`), and the C++ client's `rocktree_decoder.h`/`rocktree_types.h` from the actual retroplasma repo.
+Built the recommended offline prototype, deliberately **outside vr-brain**: spawned from [[07 Projects/vr-brain/vr-brain - Overview|vr-base]]'s own `new-project.sh` template (`~/Documents/vr-base/new-project.sh EarthRt`), so it's a standalone git repo with the standard vr-base desktop/XR rig, not a vr-brain module. Ground-truth source pulled into `EarthRt/reference/` (not hand-waved from the README): `rocktree.proto`, the JS exporter (`decode-resource.js`, `decode-texture.js`, `get-url.js`, `convert-lat-long-to-octant.js`, `utils.js`, `dump_obj.js`), and the C++ client's `rocktree_decoder.h`/`rocktree_types.h` from the actual retroplasma repo.
 
 **Implementation** (`EarthRt/src/Rocktree/`):
 - `Wire.cs` — minimal hand-rolled proto2 wire-format reader (varint/tag/length-delimited/fixed32), not a full protobuf library.
@@ -47,6 +47,6 @@ Wired into `EarthRt/scenes/Main.tscn` as a sibling node to the template's `XRRig
 
 ## Related
 
-- [Earth - Geo Engine Rewrite](kb://07-projects-vr-brain-earth-geo-engine-rewrite)
-- [Globe Data Source APIs](kb://06-reference-globe-data-source-apis)
-- [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization)
+- [[07 Projects/vr-brain/Earth - Geo Engine Rewrite]]
+- [[06 Reference/Globe Data Source APIs|Globe Data Source APIs]]
+- [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]]

@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-The draw-call/batching/culling/shader/texture layer that sits under any specific rendering feature — doesn't repeat the cube-sphere/terrain-LOD specifics in [High-Fidelity Planet Rendering](kb://06-reference-high-fidelity-planet-rendering-godot) or [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization), or the ORM channel packing in [3D Model Creation for Games](kb://06-reference-3d-model-creation-for-games). Compiled 2026-07-24.
+The draw-call/batching/culling/shader/texture layer that sits under any specific rendering feature — doesn't repeat the cube-sphere/terrain-LOD specifics in [[06 Reference/High-Fidelity Planet Rendering (Godot)|High-Fidelity Planet Rendering]] or [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]], or the ORM channel packing in [[06 Reference/3D Model Creation for Games|3D Model Creation for Games]]. Compiled 2026-07-24.
 
 ## Draw Call Cost and Batching
 
@@ -51,7 +51,7 @@ GPU compression formats stay compressed in VRAM (unlike JPEG/PNG, which decompre
 
 ## VR Rendering Cost Multiplier
 
-Stereo rendering roughly doubles per-frame cost (shading twice, once per eye). Godot mitigates the CPU side via **multiview/single-pass stereo rendering**: instead of two full separate render passes, Godot 4's Vulkan renderer allocates an extra array layer on render targets and renders both eyes together using Vulkan's multiview extension, with a `ViewIndex` shader variable selecting per-eye matrices — the CPU issues the scene once, GPU/driver handles per-eye duplication. Godot has also added foveated rendering via `VK_EXT_fragment_density_map`/Meta's `XR_FB_foveation_vulkan`, rendering peripheral regions at reduced shading rate. Device support is uneven (works well on Quest 3, crashed on earlier Snapdragon XR2 Gen1 devices before being routed through the vendor extension path). Full detail in [VR Performance Optimization](kb://06-reference-vr-performance-optimization).
+Stereo rendering roughly doubles per-frame cost (shading twice, once per eye). Godot mitigates the CPU side via **multiview/single-pass stereo rendering**: instead of two full separate render passes, Godot 4's Vulkan renderer allocates an extra array layer on render targets and renders both eyes together using Vulkan's multiview extension, with a `ViewIndex` shader variable selecting per-eye matrices — the CPU issues the scene once, GPU/driver handles per-eye duplication. Godot has also added foveated rendering via `VK_EXT_fragment_density_map`/Meta's `XR_FB_foveation_vulkan`, rendering peripheral regions at reduced shading rate. Device support is uneven (works well on Quest 3, crashed on earlier Snapdragon XR2 Gen1 devices before being routed through the vendor extension path). Full detail in [[06 Reference/VR Performance Optimization|VR Performance Optimization]].
 
 ## Current Godot Rendering Developments (2025-2026)
 
@@ -60,9 +60,9 @@ Stereo rendering roughly doubles per-frame cost (shading twice, once per eye). G
 
 ## Related
 
-- [High-Fidelity Planet Rendering (Godot)](kb://06-reference-high-fidelity-planet-rendering-godot)
-- [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization)
-- [3D Model Creation for Games](kb://06-reference-3d-model-creation-for-games)
-- [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling)
-- [VR Performance Optimization](kb://06-reference-vr-performance-optimization)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/High-Fidelity Planet Rendering (Godot)|High-Fidelity Planet Rendering (Godot)]]
+- [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]]
+- [[06 Reference/3D Model Creation for Games|3D Model Creation for Games]]
+- [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]]
+- [[06 Reference/VR Performance Optimization|VR Performance Optimization]]
+- [[01 Maps/Reference Map]]

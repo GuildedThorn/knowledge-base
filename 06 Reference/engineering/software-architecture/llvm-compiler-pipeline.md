@@ -37,6 +37,6 @@ LLVM provides reusable compiler infrastructure for frontends, optimizers, code g
 
 ## Related
 
-- [Software Architecture - Index](kb://06-reference-engineering-software-architecture-software-architecture-index)
-- [C# and .NET - Index](kb://06-reference-engineering-csharp-dotnet-csharp-dotnet-index)
-- [Algorithms and CS - Index](kb://06-reference-engineering-algorithms-cs-algorithms-cs-index)
+- [[06 Reference/engineering/software-architecture/software-architecture-index|Software Architecture - Index]]
+- [[06 Reference/engineering/csharp-dotnet/csharp-dotnet-index|C# and .NET - Index]]
+- [[06 Reference/engineering/algorithms-cs/algorithms-cs-index|Algorithms and CS - Index]]

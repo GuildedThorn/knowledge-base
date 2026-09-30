@@ -41,6 +41,6 @@ SQLite is an embedded relational database engine. Its architecture is useful for
 
 ## Related
 
-- [Databases and Storage - Index](kb://06-reference-engineering-databases-storage-databases-storage-index)
-- [Relational Model and SQL](kb://06-reference-engineering-databases-storage-relational-model-and-sql)
-- [Indexes: B-Tree, GIN, GiST, and BRIN](kb://06-reference-engineering-databases-storage-indexes-btree-gin-brin)
+- [[06 Reference/engineering/databases-storage/databases-storage-index|Databases and Storage - Index]]
+- [[06 Reference/engineering/databases-storage/relational-model-and-sql|Relational Model and SQL]]
+- [[06 Reference/engineering/databases-storage/indexes-btree-gin-brin|Indexes: B-Tree, GIN, GiST, and BRIN]]

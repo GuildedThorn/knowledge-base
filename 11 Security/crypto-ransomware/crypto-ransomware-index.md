@@ -13,14 +13,14 @@ Index of ransomware, cryptography-adjacent abuse, code-signing, password, and su
 
 ## Notes
 
-- [Code-Signing Abuse](kb://11-security-crypto-ransomware-code-signing-abuse) - Code-signing abuse turns trust infrastructure into an evasion and supply-chain risk when certificates, build systems, or signed binaries are misused.
-- [Hash Cracking and Password Storage](kb://11-security-crypto-ransomware-hash-cracking-and-password-storage) - Password security depends on slow, salted password hashing, strong user choices, MFA, and rapid credential rotation after exposure.
-- [Ransomware Encryption and Extortion](kb://11-security-crypto-ransomware-ransomware-encryption-and-extortion) - Modern ransomware combines file encryption, data theft, leak-site extortion, and operational pressure against recovery workflows.
-- [Ransomware Response and Recovery](kb://11-security-crypto-ransomware-ransomware-response-and-recovery) - Ransomware response is a coordinated containment, evidence, identity, restoration, legal, and communications problem.
-- [Software Supply Chain Security](kb://11-security-crypto-ransomware-software-supply-chain-security) - Software supply-chain defense protects source, dependencies, builds, signing, provenance, release, and procurement trust decisions.
+- [[11 Security/crypto-ransomware/code-signing-abuse|Code-Signing Abuse]] - Code-signing abuse turns trust infrastructure into an evasion and supply-chain risk when certificates, build systems, or signed binaries are misused.
+- [[11 Security/crypto-ransomware/hash-cracking-and-password-storage|Hash Cracking and Password Storage]] - Password security depends on slow, salted password hashing, strong user choices, MFA, and rapid credential rotation after exposure.
+- [[11 Security/crypto-ransomware/ransomware-encryption-and-extortion|Ransomware Encryption and Extortion]] - Modern ransomware combines file encryption, data theft, leak-site extortion, and operational pressure against recovery workflows.
+- [[11 Security/crypto-ransomware/ransomware-response-and-recovery|Ransomware Response and Recovery]] - Ransomware response is a coordinated containment, evidence, identity, restoration, legal, and communications problem.
+- [[11 Security/crypto-ransomware/software-supply-chain-security|Software Supply Chain Security]] - Software supply-chain defense protects source, dependencies, builds, signing, provenance, release, and procurement trust decisions.
 
 ## Related
 
-- [Research Library](kb://11-security-research-library)
-- [Security Map](kb://01-maps-security-map)
-- [11-security](kb://hub-11-security)
+- [[11 Security/Research Library|Research Library]]
+- [[01 Maps/Security Map]]
+- [[01 Maps/Security Map|11-security]]

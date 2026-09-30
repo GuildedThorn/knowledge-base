@@ -20,7 +20,7 @@ Compressing high-dynamic-range linear radiance into displayable range with photo
 
 ## Operator Families
 
-- Reinhard: `L/(1+L)` maps all values into [0,1); the extended variant preserves a chosen white point to avoid over-desaturating highlights.
+- Reinhard: `L/(1+L)` maps all values into [[06 Reference/engineering/graphics-vr-compute/graphics-vr-compute-index|0,1); the extended variant preserves a chosen white point to avoid over-desaturating highlights.
 - Filmic (Hable/Uncharted 2) uses a shoulder-and-toe curve giving photographic contrast and gentle highlight rolloff.
 - ACES filmic approximations are a de facto standard, matching film-stock response and neutral color under saturation.
 - After tone mapping, apply the display transfer function: sRGB gamma (~2.2) or the PQ/HLG curve for HDR displays.
@@ -33,7 +33,7 @@ Compressing high-dynamic-range linear radiance into displayable range with photo
 
 ## Related
 
-- [Graphics, VR, and GPU Compute - Index](kb://06-reference-engineering-graphics-vr-compute-graphics-vr-compute-index)
-- [Engineering Research Library](kb://06-reference-engineering-research-library)
-- [Reference Map](kb://01-maps-reference-map)
-- [06-reference](kb://hub-06-reference)
+- [Graphics, VR, and GPU Compute - Index]]
+- [[06 Reference/Engineering Research Library|Engineering Research Library]]
+- [[01 Maps/Reference Map]]
+- [[01 Maps/Reference Map|06-reference]]

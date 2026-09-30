@@ -33,7 +33,7 @@ The Lambda-CDM model fits cosmological data with a flat expanding universe domin
 ---
 ## Related
 
-- [Science and Physics - Index](kb://06-reference-science-physics-science-physics-index)
-- [Reference Map](kb://01-maps-reference-map)
-- [06-reference](kb://hub-06-reference)
+- [[06 Reference/science-physics/science-physics-index|Science and Physics - Index]]
+- [[01 Maps/Reference Map]]
+- [[01 Maps/Reference Map|06-reference]]
 ---

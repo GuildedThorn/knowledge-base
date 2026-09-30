@@ -26,7 +26,7 @@ Primary workstation for software development, VMware-based development VMs, fina
 - Uses the `nixos` host under the `thorn` user tree.
 - Runs Hyprland with a host-specific multi-monitor layout.
 - Uses AMD processor and graphics modules.
-- Uses external DNS `1.1.1.1`, with local `extraHosts` entries for `pfsense`/`proxmox`/`truenas` `.guildedthorn.arpa`. NetworkManager is enabled (kept for Wi-Fi/VPN use) — there is no local Technitium/DNS-server role on this host anymore.
+- Uses external DNS `1.1.1.1`, with local `extraHosts` entries for `firewall`/`proxmox`/`truenas` `.guildedthorn.arpa`. NetworkManager is enabled (kept for Wi-Fi/VPN use) — there is no local Technitium/DNS-server role on this host anymore.
 - Mounts the media share at `/mnt/media` from `//172.16.25.4/media`.
 - Enables Docker (`virtualisation.docker`) — Podman/Waydroid are no longer part of the config.
 - Includes desktop services for DisplayLink, OBS, Steam, VMware, VR, SDR, and a `glance` dashboard.

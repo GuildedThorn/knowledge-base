@@ -1,34 +1,20 @@
----
-summary: Use this note as the index for project-specific documentation.
-status: active
-tags: [maps]
----
+# Projects Map
 
-Use this note as the index for project-specific documentation.
+Use this note as the index for active and archived projects with links to their architecture and implementation notes.
 
-## Active Project Notes
+## Projects
 
-- [[GuildedThorn.com - Overview|GuildedThorn.com]]
-- [[GuildedThorn.com - Backend|GuildedThorn.com - Backend]]
-- [[GuildedThorn.com - Frontend|GuildedThorn.com - Frontend]]
-- [[GuildedThorn.com - API and Services|GuildedThorn.com - API and Services]]
-- [[GuildedThorn.com - Deployment|GuildedThorn.com - Deployment]]
-- [[07 Projects/SkyDestroyer/SkyDestroyer - Overview|SkyDestroyer - Overview]]
-- [[07 Projects/Tribes-Website/Tribes-Website - Overview|Tribes-Website - Overview]]
-- [[07 Projects/ThornBot/ThornBot - Overview|ThornBot - Overview]]
-- [[07 Projects/CI4k/CI4k - Overview|CI4k - Overview]]
-- [[07 Projects/surround-panner/surround-panner - Overview|surround-panner - Overview]]
-- [[07 Projects/vr-brain/vr-brain - Overview|vr-brain - Overview]]
-- [[07 Projects/vr-brain/vr-brain - Engineering Run Through 2026-07-26|vr-brain - Engineering Run Through 2026-07-26]]
-
-## Infrastructure as a Project
-
-ThornixOS (the NixOS config repo) has its own GitHub identity and deploy pipeline, but is documented under `02 Systems` rather than here since it's infrastructure, not an application — see [[02 Systems/NixOS - Repository Layout|NixOS - Repository Layout]] as the entry point.
+- [[07 Projects/Projects Index|Projects Index]] — parent hub for all project notes.
+- [[07 Projects/vr-brain/vr-brain - Architecture.md|VR Brain Architecture]] — Godot 4 spatial computing, XR, knowledge graph, MCP server.
+- [[07 Projects/GuildedThorn.com/GuildedThorn.com - Overview.md|GuildedThorn.com Architecture]] — Astro + React + Tailwind, MDX content, static generation.
+- [[07 Projects/SkyDestroyer/SkyDestroyer - Overview.md|SkyDestroyer]] — Godot 4 space combat, ECS, deterministic netcode, replay system.
+- [[07 Projects/ThornBot/ThornBot - Overview.md|ThornBot]] — Discord bot, modular commands, TypeScript, PostgreSQL.
+- [[07 Projects/Tribes-Website/Tribes-Website - Overview.md|Tribes Website]] — React + Vite, community platform, real-time features.
+- [[07 Projects/surround-panner/surround-panner - Overview.md|Surround Panner]] — JUCE audio plugin, Ambisonics, Atmos, spatial audio.
+- [[07 Projects/CI4k/CI4k - Overview.md|CI4k]] — CI/CD pipeline research, Nix flakes, GitHub Actions, Hydra.
 
 ## Related
 
 - [[01 Maps/Software Map|Software Map]]
 - [[01 Maps/Reference Map|Reference Map]]
-- [[01 Maps/NixOS Map|NixOS Map]]
-- [[08 Improvements/GuildedThorn.com Follow-Up|GuildedThorn.com Follow-Up]]
-- [[08 Improvements/Project Improvements|Project Improvements]]
+- [[01 Maps/Devices Map|Devices Map]]

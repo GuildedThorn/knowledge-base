@@ -1,6 +1,6 @@
 ## Purpose
 
-Survey of techniques for cutting LLM compute/token cost — model-level, serving-level, and application-level — plus what's directly applicable to how this vault's AI-driven systems ([vr-brain - Overview](kb://07-projects-vr-brain-vr-brain-overview), [ThornBot - Overview](kb://07-projects-thornbot-thornbot-overview)) and day-to-day Claude Code usage spend tokens. Compiled 2026-07-24, deepened same day with agentic-context-management specifics, RAG-vs-long-context numbers, PEFT fine-tuning, and known failure modes. Complements [Local Embedding Models for Semantic Search](kb://06-reference-local-embedding-models-for-semantic-search) (running embeddings locally rather than via API).
+Survey of techniques for cutting LLM compute/token cost — model-level, serving-level, and application-level — plus what's directly applicable to how this vault's AI-driven systems ([[07 Projects/vr-brain/vr-brain - Overview|vr-brain - Overview]], [[07 Projects/ThornBot/ThornBot - Overview|ThornBot - Overview]]) and day-to-day Claude Code usage spend tokens. Compiled 2026-07-24, deepened same day with agentic-context-management specifics, RAG-vs-long-context numbers, PEFT fine-tuning, and known failure modes. Complements [[06 Reference/Local Embedding Models for Semantic Search|Local Embedding Models for Semantic Search]] (running embeddings locally rather than via API).
 
 ## Model-Level (only relevant if self-hosting/fine-tuning — not applicable to hosted Claude use)
 
@@ -80,12 +80,12 @@ Forcing output into a schema (JSON schema, grammar) via token-masking at generat
 - **The auto-memory system itself is a compute-saving pattern**: persisting facts across sessions (this note included) means future sessions don't re-derive/re-research the same context from scratch — the memory index (`MEMORY.md`) staying short and pointer-based (rather than inlining full content) keeps that prefix cheap to re-read every session, the same principle Anthropic's memory-tool + context-editing combo formalizes at the API layer.
 - **Workflow/Agent fan-outs** (used for broad research or multi-agent review): route cheap, mechanical sub-steps (grep-and-report, classification, simple extraction) to a lower model tier or lower effort setting, and reserve the default/high tier for synthesis and judgment calls — the routing/cascading principle above applied directly to this tool's `model`/`effort` options.
 - **ThornBot / any always-on bot service**: if it fields a lot of repetitive queries (FAQ-shaped, narrow-domain), semantic caching is the highest-leverage addition beyond prompt caching — but implement the pitfalls above (TTL, threshold tuning, false-positive sampling) from day one rather than retrofitting them after a silent bad-answer incident.
-- **Any future self-hosted/local model work** (see [Local Embedding Models for Semantic Search](kb://06-reference-local-embedding-models-for-semantic-search)): quantization is the first lever, before considering distillation, pruning, or fine-tuning — it's the cheapest to apply post-hoc and doesn't require retraining. If actually adapting a model to vault-specific tasks, LoRA/QLoRA over full fine-tuning unless the goal is a fundamental behavior change.
+- **Any future self-hosted/local model work** (see [[06 Reference/Local Embedding Models for Semantic Search|Local Embedding Models for Semantic Search]]): quantization is the first lever, before considering distillation, pruning, or fine-tuning — it's the cheapest to apply post-hoc and doesn't require retraining. If actually adapting a model to vault-specific tasks, LoRA/QLoRA over full fine-tuning unless the goal is a fundamental behavior change.
 - **Any future document-heavy feature** (e.g. searching the full `~/Documents/aads` reference tree for SkyDestroyer, or large log corpora for [SOC → vr-brain integration](kb://soc-vrbrain-integration.md)): default to RAG/retrieval over stuffing full documents into context given the corpus sizes involved — reserve long-context stuffing for cases that need true cross-document synthesis.
 
 ## Related
 
-- [Local Embedding Models for Semantic Search](kb://06-reference-local-embedding-models-for-semantic-search)
-- [vr-brain - Overview](kb://07-projects-vr-brain-vr-brain-overview)
-- [ThornBot - Overview](kb://07-projects-thornbot-thornbot-overview)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/Local Embedding Models for Semantic Search|Local Embedding Models for Semantic Search]]
+- [[07 Projects/vr-brain/vr-brain - Overview|vr-brain - Overview]]
+- [[07 Projects/ThornBot/ThornBot - Overview|ThornBot - Overview]]
+- [[01 Maps/Reference Map]]

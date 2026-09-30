@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-vr-brain's VR controller side already does input the idiomatic Godot way — `XRController3D.GetVector2("primary")` and similar named-action calls, not raw button codes — unlike its desktop side (see [Godot Input Handling and Keybind Design](kb://06-reference-godot-input-handling-and-keybind-design)). This note covers the general OpenXR/Godot XR input conventions underneath that, as a design reference for extending or validating the existing scheme (right hand: laser + trigger grab/pin, grip unpin, A open, B close/recenter, menu resync; left hand: thumbstick fly-where-you-look, grip dash, X search, Y push-to-talk). Compiled 2026-07-24.
+vr-brain's VR controller side already does input the idiomatic Godot way — `XRController3D.GetVector2("primary")` and similar named-action calls, not raw button codes — unlike its desktop side (see [[06 Reference/Godot Input Handling and Keybind Design|Godot Input Handling and Keybind Design]]). This note covers the general OpenXR/Godot XR input conventions underneath that, as a design reference for extending or validating the existing scheme (right hand: laser + trigger grab/pin, grip unpin, A open, B close/recenter, menu resync; left hand: thumbstick fly-where-you-look, grip dash, X search, Y push-to-talk). Compiled 2026-07-24.
 
 ## How Godot's XR Input System Works
 
@@ -60,8 +60,8 @@ Only ~2 of 39 surveyed free VR titles offered a one-handed mode (2024 data), des
 
 ## Related
 
-- [Godot Input Handling and Keybind Design](kb://06-reference-godot-input-handling-and-keybind-design)
-- [VR and World-Space UI Design](kb://06-reference-vr-and-world-space-ui-design)
-- [VR Performance Optimization](kb://06-reference-vr-performance-optimization)
-- [vr-brain - Architecture](kb://07-projects-vr-brain-vr-brain-architecture)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/Godot Input Handling and Keybind Design|Godot Input Handling and Keybind Design]]
+- [[06 Reference/VR and World-Space UI Design|VR and World-Space UI Design]]
+- [[06 Reference/VR Performance Optimization|VR Performance Optimization]]
+- [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
+- [[01 Maps/Reference Map]]

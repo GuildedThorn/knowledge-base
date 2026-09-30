@@ -17,7 +17,7 @@ Document which AI coding tools are actually in use across the fleet, since they 
 
 ## Coding-Time Tracking Backend
 
-Wakapi is worth calling out on its own: it's an open-source, self-hostable reimplementation of the WakaTime backend, API-compatible with the official `wakatime-cli`/editor plugins. Using the public `wakapi.dev` instance rather than wakatime.com means the data isn't tied to a WakaTime account — and self-hosting it later (there's precedent for that instinct across this fleet — see [[03 Devices/TrueNAS|TrueNAS]], SearXNG, Owncast) would be a natural, low-effort addition to [[08 Improvements/Homelab Roadmap|Homelab Roadmap]].
+Wakapi is worth calling out on its own: it's an open-source, self-hostable reimplementation of the WakaTime backend, API-compatible with the official `wakatime-cli`/editor plugins. Using the public `wakapi.dev` instance rather than wakatime.com means the data isn't tied to a WakaTime account — and self-hosting it later (there's precedent for that instinct across this fleet — see [[03 Devices/granite|granite]], SearXNG, Owncast) would be a natural, low-effort addition to [[08 Improvements/Homelab Roadmap|Homelab Roadmap]].
 
 ## Open Questions
 

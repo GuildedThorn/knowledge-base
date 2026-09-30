@@ -12,12 +12,12 @@ Document SSH entry points, agent behavior, key handling, and which systems are i
 
 - Shared NixOS service module `services/ssh.nix` enables `programs.ssh.startAgent = true`.
 - The `mitm`, `vmware-test`, `scout`, and `nixos` hosts all import the shared SSH service module.
-- The pfSense status snapshot shows `22` open on `WAN` and internal interfaces in the visible firewall snapshot, but the exact intent is not yet documented.
+- The firewall status snapshot shows `22` open on `WAN` and internal interfaces in the visible firewall snapshot, but the exact intent is not yet documented.
 
 ## Questions To Resolve
 
 - Which hosts should be reachable only internally versus through VPN
-- Whether SSH is intentionally exposed on pfSense `WAN` or just logged traffic around that port
+- Whether SSH is intentionally exposed on the firewall `WAN` or just logged traffic around that port
 - Which keys, certificates, or smartcards are used for admin access
 - Whether bastion-style access exists or should exist
 
@@ -33,4 +33,4 @@ Document SSH entry points, agent behavior, key handling, and which systems are i
 - [[01 Maps/Network Map|Network Map]]
 - [[Remote Recovery|Remote Recovery]]
 - [[02 Systems/NixOS - Shared Modules|NixOS - Shared Modules]]
-- [[03 Devices/pfSense Router|pfSense Router]]
+- [[03 Devices/NixOS Edge Firewall|NixOS Edge Firewall]]

@@ -22,8 +22,8 @@ Reference for offline speech I/O — the exact stack vr-brain's `VoiceInput.cs`/
 
 ## Related
 
-- [vr-brain - Overview](kb://07-projects-vr-brain-vr-brain-overview)
-- [Local Embedding Models for Semantic Search](kb://06-reference-local-embedding-models-for-semantic-search) — the other "local model instead of a cloud API" pattern already in vr-brain.
+- [[07 Projects/vr-brain/vr-brain - Overview|vr-brain - Overview]]
+- [[06 Reference/Local Embedding Models for Semantic Search|Local Embedding Models for Semantic Search]] — the other "local model instead of a cloud API" pattern already in vr-brain.
 
 Sources:
 - [Real-Time Streaming with Whisper: Guide to Low-Latency Speech-to-Text (2026)](https://www.saytowords.com/blogs/Real-Time-Streaming-with-Whisper/)

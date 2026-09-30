@@ -41,6 +41,6 @@ FoundationDB combines ACID transactions with a distributed key-value architectur
 
 ## Related
 
-- [Databases and Storage - Index](kb://06-reference-engineering-databases-storage-databases-storage-index)
-- [Transactions, Isolation, and ACID](kb://06-reference-engineering-databases-storage-transactions-isolation-and-acid)
-- [Spanner and TrueTime](kb://06-reference-engineering-systems-distributed-spanner-and-truetime)
+- [[06 Reference/engineering/databases-storage/databases-storage-index|Databases and Storage - Index]]
+- [[06 Reference/engineering/databases-storage/transactions-isolation-and-acid|Transactions, Isolation, and ACID]]
+- [[06 Reference/engineering/systems-distributed/spanner-and-truetime|Spanner and TrueTime]]

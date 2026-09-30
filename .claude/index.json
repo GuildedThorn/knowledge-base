@@ -22,6 +22,28 @@
     "summary": "Front door to the ThornCloud Obsidian knowledge base — start at INDEX.md or Welcome."
   },
   {
+    "slug": "soc",
+    "title": "SOC",
+    "path": "SOC.md",
+    "folder": "(root)",
+    "status": "active",
+    "tags": [
+      "(root)"
+    ],
+    "summary": "• The short version: you already have the SIEM core."
+  },
+  {
+    "slug": "start-here",
+    "title": "Start Here",
+    "path": "Start Here.md",
+    "folder": "(root)",
+    "status": "active",
+    "tags": [
+      "(root)"
+    ],
+    "summary": "This vault uses a Map → Index → Notes hierarchy."
+  },
+  {
     "slug": "welcome",
     "title": "Welcome",
     "path": "Welcome.md",
@@ -44,6 +66,17 @@
     "summary": "Process rough notes from `00 Inbox` into the correct long-term location."
   },
   {
+    "slug": "00-inbox-test",
+    "title": "test",
+    "path": "00 Inbox/test.md",
+    "folder": "00 Inbox",
+    "status": "inbox",
+    "tags": [
+      "inbox"
+    ],
+    "summary": "The same IP address appears in:"
+  },
+  {
     "slug": "00-inbox-vr-brain-improvement-areas",
     "title": "vr-brain Improvement Areas",
     "path": "00 Inbox/vr-brain Improvement Areas.md",
@@ -63,7 +96,7 @@
     "tags": [
       "maps"
     ],
-    "summary": "Use this note as the index for external datasets ingested into the vault as a documented knowledge layer (data dictionaries, provenance, load recipes)."
+    "summary": "Use this note as the index for curated datasets, data dictionaries, and analysis entry points."
   },
   {
     "slug": "01-maps-devices-map",
@@ -74,7 +107,7 @@
     "tags": [
       "maps"
     ],
-    "summary": "Use this note as the index for hardware-specific notes."
+    "summary": "Use this note as the index for hardware inventory, device configurations, and software stacks."
   },
   {
     "slug": "01-maps-hobbies-map",
@@ -85,7 +118,7 @@
     "tags": [
       "maps"
     ],
-    "summary": "Use this note as the index for personal-interest and maker documentation that sits alongside the professional/infra work."
+    "summary": "Use this note as the index for personal hobby projects, research, and references."
   },
   {
     "slug": "01-maps-improvements-map",
@@ -96,7 +129,7 @@
     "tags": [
       "maps"
     ],
-    "summary": "Use this note as the index for unfinished work, cleanup, and follow-up items across the vault."
+    "summary": "Use this note as the index for tracking and planning infrastructure, security, and workflow improvements."
   },
   {
     "slug": "01-maps-intelligence-map",
@@ -107,7 +140,7 @@
     "tags": [
       "maps"
     ],
-    "summary": "Use this note as the index for generated situational-awareness output — daily briefings and threat dossiers synthesized by vr-brain and the SIEM review loop."
+    "summary": "Use this note as the index for threat intelligence briefings and dossiers."
   },
   {
     "slug": "01-maps-network-map",
@@ -118,7 +151,7 @@
     "tags": [
       "maps"
     ],
-    "summary": "Use this note as the index for firewall, routing, remote access, and serial workflows."
+    "summary": "Use this note as the index for network infrastructure, topology, and access."
   },
   {
     "slug": "01-maps-nixos-map",
@@ -129,7 +162,7 @@
     "tags": [
       "maps"
     ],
-    "summary": "Use this note as the index for operating system and host configuration."
+    "summary": "Use this note as the index for the NixOS fleet: 28 hosts across desktop, infrastructure, security, and lab roles."
   },
   {
     "slug": "01-maps-observability-map",
@@ -140,7 +173,7 @@
     "tags": [
       "maps"
     ],
-    "summary": "Use this note as the index for monitoring, dashboards, and security-telemetry documentation."
+    "summary": "Use this note as the index for monitoring, logging, alerting, and SOC operations."
   },
   {
     "slug": "01-maps-projects-map",
@@ -151,7 +184,7 @@
     "tags": [
       "maps"
     ],
-    "summary": "Use this note as the index for project-specific documentation."
+    "summary": "Use this note as the index for active and archived projects with links to their architecture and implementation notes."
   },
   {
     "slug": "01-maps-reference-map",
@@ -184,7 +217,7 @@
     "tags": [
       "maps"
     ],
-    "summary": "Use this note as the index for application-specific documentation."
+    "summary": "Use this note as the index for software tools, configurations, and package management across devices."
   },
   {
     "slug": "02-systems-nixos-base-install",
@@ -260,10 +293,9 @@
     "title": "NixOS - Host mitm",
     "path": "02 Systems/NixOS - Host mitm.md",
     "folder": "02 Systems",
-    "status": "active",
+    "status": "unactive",
     "tags": [
-      "systems",
-      "host"
+      "systems"
     ],
     "summary": "Document the `mitm` host, composed in `modules/computers/mitm.nix`."
   },
@@ -364,6 +396,19 @@
     "summary": "Provide a single summary of the host inventory in `ThornixOS` (`~/Documents/ThornixOS`, GitHub `GuildedThorn/ThornixOS`)."
   },
   {
+    "slug": "02-systems-nixos-internal-mail-and-notifications",
+    "title": "NixOS - Internal Mail and Notifications",
+    "path": "02 Systems/NixOS - Internal Mail and Notifications.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "systems",
+      "mail",
+      "notifications"
+    ],
+    "summary": "Document the internal-only Herald notification plane and Courier mail service, including boundaries, secrets, and routine checks."
+  },
+  {
     "slug": "02-systems-nixos-rebuild-and-host-selection",
     "title": "NixOS - Rebuild and Host Selection",
     "path": "02 Systems/NixOS - Rebuild and Host Selection.md",
@@ -409,6 +454,988 @@
     "summary": "Summarize the reusable named modules under `modules/` that hosts compose from (see Repository Layout for how auto-loading works)."
   },
   {
+    "slug": "02-systems-systems-index",
+    "title": "Systems Index",
+    "path": "02 Systems/Systems Index.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "nixos",
+      "index"
+    ],
+    "summary": "NixOS fleet management: flakes, hosts, modules, secrets, and operational procedures."
+  },
+  {
+    "slug": "02-systems-thornixos-audio-service",
+    "title": "ThornixOS Audio Service",
+    "path": "02 Systems/ThornixOS Audio Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "audio",
+      "pipewire",
+      "multimedia"
+    ],
+    "summary": "ThornixOS audio service: PipeWire with WirePlumber, PulseAudio compatibility, rtkit real-time scheduling, pavucontrol."
+  },
+  {
+    "slug": "02-systems-thornixos-authentik-service",
+    "title": "ThornixOS Authentik Service",
+    "path": "02 Systems/ThornixOS Authentik Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "authentik",
+      "identity",
+      "sso",
+      "oidc",
+      "ldap"
+    ],
+    "summary": "Authentik identity provider on identity host: PostgreSQL 16, custom Python 3.14 with Django package fixes, systemd hardening, first-boot secret generation, backup integration, Nginx TLS termination."
+  },
+  {
+    "slug": "02-systems-thornixos-bluetooth-service",
+    "title": "ThornixOS Bluetooth Service",
+    "path": "02 Systems/ThornixOS Bluetooth Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "bluetooth",
+      "bluez",
+      "blueman",
+      "uinput",
+      "game-controller",
+      "pipewire"
+    ],
+    "summary": "Bluetooth on nixos: BlueZ with blueman, auto-enable, fast connect, experimental features, privacy=device, game controller support (hid-sony), uinput, blueman GUI."
+  },
+  {
+    "slug": "02-systems-thornixos-capture-card-service",
+    "title": "ThornixOS Capture Card Service",
+    "path": "02 Systems/ThornixOS Capture Card Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "capture-card",
+      "elgato",
+      "hyprland",
+      "mpv",
+      "pcie"
+    ],
+    "summary": "Elgato 4K Pro capture card preview service on nixos/viewfinder: PCIe card detection via udev, Hyprland headless output, mpv fullscreen preview, uaccess permissions."
+  },
+  {
+    "slug": "02-systems-thornixos-casebook-thehive",
+    "title": "ThornixOS Casebook TheHive",
+    "path": "02 Systems/ThornixOS Casebook TheHive.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "thehive",
+      "casbook",
+      "incident-response",
+      "cassandra",
+      "elasticsearch",
+      "docker-compose"
+    ],
+    "summary": "Casebook (TheHive) incident response on casebook host: Docker Compose (Cassandra 4.1, Elasticsearch 8.19, TheHive 5.7.3), SHA256-pinned, admin bootstrap, health checks, ACME cert."
+  },
+  {
+    "slug": "02-systems-thornixos-clamav-service",
+    "title": "ThornixOS ClamAV Service",
+    "path": "02 Systems/ThornixOS ClamAV Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "clamav",
+      "antivirus",
+      "malware",
+      "scanner"
+    ],
+    "summary": "ClamAV antivirus on nixos/scout: daemon + freshclam updater, signature database auto-update, manual scan via clamscan."
+  },
+  {
+    "slug": "02-systems-thornixos-codex-service",
+    "title": "ThornixOS Codex Service",
+    "path": "02 Systems/ThornixOS Codex Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "codex",
+      "searxng",
+      "miniflux",
+      "rss-bridge",
+      "news-api",
+      "personal-info"
+    ],
+    "summary": "Codex personal information stack on codex host: SearXNG private search, Miniflux RSS reader, RSS-Bridge (GitHub), custom news API with read-only Miniflux access, PostgreSQL 16, ACME certs, seed feeds."
+  },
+  {
+    "slug": "02-systems-thornixos-desktop-profiles",
+    "title": "ThornixOS Desktop Profiles",
+    "path": "02 Systems/ThornixOS Desktop Profiles.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "desktop",
+      "profiles"
+    ],
+    "summary": "ThornixOS desktop profiles: 4 modules for desktop configuration."
+  },
+  {
+    "slug": "02-systems-thornixos-displaylink-service",
+    "title": "ThornixOS DisplayLink Service",
+    "path": "02 Systems/ThornixOS DisplayLink Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "displaylink",
+      "evdi",
+      "dock",
+      "usb-c",
+      "thunderbolt",
+      "wayland"
+    ],
+    "summary": "DisplayLink dock support on nixos: evdi kernel module built against running kernel, DisplayLink Manager daemon built against same evdi, udev hotplug rules, GPU-accelerated rendering on Wayland/Hyprland."
+  },
+  {
+    "slug": "02-systems-thornixos-fingerprint-service",
+    "title": "ThornixOS Fingerprint Service",
+    "path": "02 Systems/ThornixOS Fingerprint Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "fingerprint",
+      "fprintd",
+      "libfprint",
+      "thinkpad",
+      "pam",
+      "biometrics"
+    ],
+    "summary": "Fingerprint reader on scout (ThinkPad T15): fprintd with libfprint-2-tod1-vfs0090 driver, PAM integration for login/sudo."
+  },
+  {
+    "slug": "02-systems-thornixos-fleet-architecture",
+    "title": "ThornixOS Fleet Architecture",
+    "path": "02 Systems/ThornixOS Fleet Architecture.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "fleet",
+      "architecture",
+      "nixos"
+    ],
+    "summary": "36-host NixOS fleet with GitOps deployment, typed inventory, and service catalog — roles span PKI, inventory, IR, mail, personal info, edge firewall, CI, storage, notifications, endpoint response, identity, deception, automation, hypervisor, lab, DNS, workstation, threat intel, provisioning, templates, SIEM, password manager, capture card, web, discord bot, voice satellites."
+  },
+  {
+    "slug": "02-systems-thornixos-forgejo-service",
+    "title": "ThornixOS Forgejo Service",
+    "path": "02 Systems/ThornixOS Forgejo Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "forgejo",
+      "gitea",
+      "git",
+      "ci",
+      "sqlite"
+    ],
+    "summary": "Forgejo (Git forge) on granite storage host: SQLite, behind nginx with ACME via forgejo host, shared cert for jellyfin/immich/*arr services, mail via courier."
+  },
+  {
+    "slug": "02-systems-thornixos-gitops-deployment",
+    "title": "ThornixOS GitOps Deployment",
+    "path": "02 Systems/ThornixOS GitOps Deployment.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "gitops",
+      "hydra",
+      "forge",
+      "comin",
+      "deployment",
+      "ci",
+      "cachix"
+    ],
+    "summary": "ThornixOS GitOps deployment: Hydra builds all 28 production host closures on main; Forge promotes to production branch only after all jobs succeed and closures are in Cachix; comin pulls production branch on each host. Validation hosts have deploy=false. All-or-nothing fleet promotion contract."
+  },
+  {
+    "slug": "02-systems-thornixos-graphics-profiles",
+    "title": "ThornixOS Graphics Profiles",
+    "path": "02 Systems/ThornixOS Graphics Profiles.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "graphics",
+      "profiles"
+    ],
+    "summary": "ThornixOS graphics profiles: 3 modules for graphics configuration."
+  },
+  {
+    "slug": "02-systems-thornixos-greenbone-service",
+    "title": "ThornixOS Greenbone Service",
+    "path": "02 Systems/ThornixOS Greenbone Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "greenbone",
+      "openvas",
+      "gvm",
+      "vulnerability-scanner",
+      "sieve",
+      "docker-compose"
+    ],
+    "summary": "Greenbone (OpenVAS/GVM) vulnerability scanner on sieve: Docker Compose stack from Greenbone Community Containers, 20+ services, Nginx TLS on 127.0.0.1:9443, feed sync, health checks."
+  },
+  {
+    "slug": "02-systems-thornixos-hardware-profiles",
+    "title": "ThornixOS Hardware Profiles",
+    "path": "02 Systems/ThornixOS Hardware Profiles.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "hardware",
+      "profiles"
+    ],
+    "summary": "ThornixOS hardware profiles: 8 modules for hardware configuration."
+  },
+  {
+    "slug": "02-systems-thornixos-home-manager-modules-complete-index",
+    "title": "ThornixOS Home Manager Modules - Complete Index",
+    "path": "02 Systems/ThornixOS Home Manager Modules - Complete Index.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "home-manager",
+      "index"
+    ],
+    "summary": "Complete index of all 20 ThornixOS Home Manager modules with options and features."
+  },
+  {
+    "slug": "02-systems-thornixos-home-manager-services",
+    "title": "ThornixOS Home Manager Services",
+    "path": "02 Systems/ThornixOS Home Manager Services.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "home-manager",
+      "user-space",
+      "dotfiles",
+      "hyprland",
+      "nixvim"
+    ],
+    "summary": "ThornixOS Home Manager modules: 21 user-space modules covering shell (zsh), editor (nixvim), terminal (ghostty), browser (firefox), WM (hyprland), chat (weechat/vesktop), mail (neomutt), AI coding (claude-code, opencode), and desktop theming (stylix, wallpaper, crt). All composed into `homeManager.modules.thorn` and wired via `nixos.modules.thorn-user`."
+  },
+  {
+    "slug": "02-systems-thornixos-hosts-complete-index",
+    "title": "ThornixOS Hosts - Complete Index",
+    "path": "02 Systems/ThornixOS Hosts - Complete Index.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "hosts",
+      "index"
+    ],
+    "summary": "Complete index of all 31 ThornixOS host configurations with hardware, desktop, services, and per-host settings."
+  },
+  {
+    "slug": "02-systems-thornixos-immich-service",
+    "title": "ThornixOS Immich Service",
+    "path": "02 Systems/ThornixOS Immich Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "immich",
+      "photos",
+      "podman",
+      "postgresql",
+      "valkey",
+      "zfs"
+    ],
+    "summary": "Immich photo management on granite: Podman containers (PostgreSQL 18-vectorchord, Valkey, Immich server v3.1.0, ML), ZFS datasets on platter, Forgejo ACME cert, nginx reverse proxy."
+  },
+  {
+    "slug": "02-systems-thornixos-jellyfin-service",
+    "title": "ThornixOS Jellyfin Service",
+    "path": "02 Systems/ThornixOS Jellyfin Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "jellyfin",
+      "media",
+      "streaming",
+      "trueNAS"
+    ],
+    "summary": "Jellyfin media server on granite: NixOS module, platter dataset, legacy path symlinks for TrueNAS migration, Forgejo ACME cert, nginx reverse proxy."
+  },
+  {
+    "slug": "02-systems-thornixos-keybase-service",
+    "title": "ThornixOS Keybase Service",
+    "path": "02 Systems/ThornixOS Keybase Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "keybase",
+      "kbfs",
+      "git",
+      "encryption",
+      "chat",
+      "teams"
+    ],
+    "summary": "Keybase on nixos: KBFS via services.kbfs.enable, systemd user services with keybase.slice, git-remote-keybase, GUI client, per-device provisioning."
+  },
+  {
+    "slug": "02-systems-thornixos-ksm-service",
+    "title": "ThornixOS KSM Service",
+    "path": "02 Systems/ThornixOS KSM Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "ksm",
+      "kernel",
+      "memory",
+      "deduplication",
+      "proxmox",
+      "virtualization"
+    ],
+    "summary": "KSM (Kernel Same-page Merging) on mac (Proxmox host): adaptive scan-time advisor, CPU quota, smart scan, per-VM memory deduplication."
+  },
+  {
+    "slug": "02-systems-thornixos-lure-opencanary",
+    "title": "ThornixOS Lure OpenCanary",
+    "path": "02 Systems/ThornixOS Lure OpenCanary.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "lure",
+      "opencanary",
+      "deception",
+      "honeypot",
+      "docker"
+    ],
+    "summary": "Lure (OpenCanary) deception sensor on lure host: Docker container (thinkst/opencanary:0.9.8), host network, read-only rootfs, comprehensive service emulation (FTP, HTTP, SSH, MySQL, RDP, etc.), self-signed TLS, health API on port 9101."
+  },
+  {
+    "slug": "02-systems-thornixos-media-arr-stack",
+    "title": "ThornixOS Media Arr Stack",
+    "path": "02 Systems/ThornixOS Media Arr Stack.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "media",
+      "arr",
+      "qbittorrent",
+      "prowlarr",
+      "sonarr",
+      "radarr",
+      "seerr",
+      "flaresolverr"
+    ],
+    "summary": "Media automation stack on granite: qBittorrent, Prowlarr, Sonarr, Radarr, Seerr, FlareSolverr (native), Byparr (container), shared platter storage, media group, Forgejo ACME cert."
+  },
+  {
+    "slug": "02-systems-thornixos-mongodb-service",
+    "title": "ThornixOS MongoDB Service",
+    "path": "02 Systems/ThornixOS MongoDB Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "mongodb",
+      "podman",
+      "database",
+      "truenas"
+    ],
+    "summary": "MongoDB on granite: Podman container (MongoDB 8.3.9), `platter` ZFS dataset for data, host networking on 172.16.25.4:27017, auth enabled."
+  },
+  {
+    "slug": "02-systems-thornixos-obs-service",
+    "title": "ThornixOS OBS Service",
+    "path": "02 Systems/ThornixOS OBS Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "obs",
+      "streaming",
+      "recording",
+      "virtual-camera",
+      "v4l2loopback",
+      "pipewire"
+    ],
+    "summary": "OBS Studio on nixos: v4l2loopback for virtual camera, plugins (wlrobs, background removal, pipewire audio, optional AMD VAAPI, gstreamer)."
+  },
+  {
+    "slug": "02-systems-thornixos-ollama-service",
+    "title": "ThornixOS Ollama Service",
+    "path": "02 Systems/ThornixOS Ollama Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "ollama",
+      "llm",
+      "ai",
+      "open-webui",
+      "gpu"
+    ],
+    "summary": "Ollama LLM serving on nixos workstation: Preloaded models (llama3.2:3b, deepseek-r1:1.5b, qwen3:14b), single-model concurrency, Open WebUI, nginx gateway restricted to mitm/loom, GPU acceleration configurable."
+  },
+  {
+    "slug": "02-systems-thornixos-opencti-service",
+    "title": "ThornixOS OpenCTI Service",
+    "path": "02 Systems/ThornixOS OpenCTI Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "opencti",
+      "threat-intel",
+      "docker-compose",
+      "elasticsearch",
+      "minio",
+      "rabbitmq"
+    ],
+    "summary": "OpenCTI threat intelligence platform on oracle host: Docker Compose stack (Redis, Elasticsearch, MinIO, RabbitMQ, OpenCTI platform, 4 workers, 5 connectors), SHA256-pinned images, first-boot secret generation, health checks, ACME cert."
+  },
+  {
+    "slug": "02-systems-thornixos-platform-services",
+    "title": "ThornixOS Platform Services",
+    "path": "02 Systems/ThornixOS Platform Services.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "platform",
+      "infrastructure",
+      "services",
+      "modules"
+    ],
+    "summary": "ThornixOS platform & infrastructure service modules: CI/CD (Hydra/Forge), GitOps (comin), netboot (Pixie), provisioning (Proxmox), DNS (Technitium), object storage (SeaweedFS), backup (restic), mail (Stalwart), notifications (ntfy), automation (n8n), container orchestration."
+  },
+  {
+    "slug": "02-systems-thornixos-processor-profiles",
+    "title": "ThornixOS Processor Profiles",
+    "path": "02 Systems/ThornixOS Processor Profiles.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "processor",
+      "profiles"
+    ],
+    "summary": "ThornixOS processor profiles: 2 modules for processor configuration."
+  },
+  {
+    "slug": "02-systems-thornixos-retroarch",
+    "title": "ThornixOS RetroArch",
+    "path": "02 Systems/ThornixOS RetroArch.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "retroarch",
+      "emulation",
+      "libretro",
+      "gaming"
+    ],
+    "summary": "RetroArch emulation on nixos: Libretro cores (PCSX2, PCSX-ReARMed, Genesis Plus GX, Snes9x) symlinked to /etc/retroarch/cores, config points to core directory."
+  },
+  {
+    "slug": "02-systems-thornixos-sdr-service",
+    "title": "ThornixOS SDR Service",
+    "path": "02 Systems/ThornixOS SDR Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "sdr",
+      "hackrf",
+      "rtl-sdr",
+      "radio",
+      "gnu-radio"
+    ],
+    "summary": "SDR (HackRF, RTL-SDR) on nixos: hardware.enable for hackrf and rtl-sdr, hackrf package for CLI tools."
+  },
+  {
+    "slug": "02-systems-thornixos-seaweedfs-service",
+    "title": "ThornixOS SeaweedFS Service",
+    "path": "02 Systems/ThornixOS SeaweedFS Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "seaweedfs",
+      "s3",
+      "object-storage",
+      "backup",
+      "truenas"
+    ],
+    "summary": "SeaweedFS S3-compatible object storage on truenas: filer + volume servers, per-host backup buckets, rclone off-site replication, used by restic backups, n8n workflows, Jellyfin transcoding cache."
+  },
+  {
+    "slug": "02-systems-thornixos-secrets-strategy",
+    "title": "ThornixOS Secrets Strategy",
+    "path": "02 Systems/ThornixOS Secrets Strategy.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "secrets",
+      "sops",
+      "age",
+      "encryption",
+      "pki",
+      "acme"
+    ],
+    "summary": "ThornixOS secrets management: sops-nix with age encryption, per-host secrets.yaml + shared telemetry-secrets.yaml, SSH host keys as age recipients, sops templates for config files, velociraptor client separate sops file, PKI via step-ca on anvil, ACME via thorncloud-acme, certs in /etc/ssl/certs."
+  },
+  {
+    "slug": "02-systems-thornixos-security-services",
+    "title": "ThornixOS Security Services",
+    "path": "02 Systems/ThornixOS Security Services.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "security",
+      "services",
+      "modules"
+    ],
+    "summary": "ThornixOS security service modules: 19 modules covering SIEM, endpoint response, vulnerability scanning, deception, PKI, secrets, network monitoring, host hardening, and engagement tooling."
+  },
+  {
+    "slug": "02-systems-thornixos-security-workflow-service",
+    "title": "ThornixOS Security Workflow Service",
+    "path": "02 Systems/ThornixOS Security Workflow Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "security",
+      "workflow",
+      "grafana",
+      "thehive",
+      "opencti",
+      "loki",
+      "prometheus",
+      "automation",
+      "loom"
+    ],
+    "summary": "Security Workflow on loom: Grafana webhook relay → enriches critical alerts via Loki/Prometheus → creates TheHive cases via REST API, with OpenCTI indicator enrichment. Python relay service, loopback-only on port 9088, Prometheus scrape."
+  },
+  {
+    "slug": "02-systems-thornixos-services-complete-index",
+    "title": "ThornixOS Services - Complete Index",
+    "path": "02 Systems/ThornixOS Services - Complete Index.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "services",
+      "index"
+    ],
+    "summary": "Complete index of all 61 ThornixOS service modules with options, services, packages, and host assignments."
+  },
+  {
+    "slug": "02-systems-thornixos-spicetify-service",
+    "title": "ThornixOS Spicetify Service",
+    "path": "02 Systems/ThornixOS Spicetify Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "spicetify",
+      "spotify",
+      "theming",
+      "cli"
+    ],
+    "summary": "Spicetify (Spotify theming) on nixos: spicetify-nix input, extensions (adblock, hidePodcasts, shuffle+), custom apps (newReleases, ncsVisualizer), snippets (rotatingCoverart, pointer)."
+  },
+  {
+    "slug": "02-systems-thornixos-ssh-service",
+    "title": "ThornixOS SSH Service",
+    "path": "02 Systems/ThornixOS SSH Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "ssh",
+      "hardening",
+      "security",
+      "openssh"
+    ],
+    "summary": "SSH hardening across fleet: key-only auth, no password/kbd-interactive, no firewall opening (handled per-host), root key-only on firewall."
+  },
+  {
+    "slug": "02-systems-thornixos-steam-service",
+    "title": "ThornixOS Steam Service",
+    "path": "02 Systems/ThornixOS Steam Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "steam",
+      "gaming",
+      "gamescope",
+      "gamemode",
+      "mangohud",
+      "valve"
+    ],
+    "summary": "Steam on nixos: Steam with gamescope session, gamescope, gamemode, mangohud overlay, steam-hardware enable."
+  },
+  {
+    "slug": "02-systems-thornixos-suricata-ids",
+    "title": "ThornixOS Suricata IDS",
+    "path": "02 Systems/ThornixOS Suricata IDS.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "suricata",
+      "ids",
+      "network-security",
+      "loki",
+      "alloy",
+      "geoip"
+    ],
+    "summary": "Suricata IDS on websites/mitm: af-packet capture, EVE JSON to Loki via Alloy, NIC offload disabling, live ruleset reload, GeoIP enrichment, ET Open + abuse.ch rules, disabled rules for noise."
+  },
+  {
+    "slug": "02-systems-thornixos-tablet-service",
+    "title": "ThornixOS Tablet Service",
+    "path": "02 Systems/ThornixOS Tablet Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "tablet",
+      "wacom",
+      "huion",
+      "drawing",
+      "uinput",
+      "opentabletdriver"
+    ],
+    "summary": "Tablet support on nixos: uinput kernel module, OpenTabletDriver for Wacom/Huion drawing tablets."
+  },
+  {
+    "slug": "02-systems-thornixos-thehive-service",
+    "title": "ThornixOS TheHive Service",
+    "path": "02 Systems/ThornixOS TheHive Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "thehive",
+      "casebook",
+      "incident-response",
+      "cassandra",
+      "elasticsearch",
+      "docker-compose",
+      "backup"
+    ],
+    "summary": "TheHive (Casebook) incident response on casebook host: Docker Compose (Cassandra 4.1, Elasticsearch 8.19, TheHive 5.7.3), SHA256-pinned, admin bootstrap replacing default password, health checks every 5min, ACME cert, IP-restricted nginx, backup with quiesce and integrity check."
+  },
+  {
+    "slug": "02-systems-thornixos-thornbot-service",
+    "title": "ThornixOS ThornBot Service",
+    "path": "02 Systems/ThornixOS ThornBot Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "thornbot",
+      "discord",
+      "bot",
+      "rabbitmq",
+      "dotnet"
+    ],
+    "summary": "ThornBot Discord bot on thornbot host: Consumes guildedthorn-bot flake, sops-managed env, local RabbitMQ for GuestBookService, EPMD on 0.0.0.0:4369, MemoryDenyWriteExecute=false for .NET CoreCLR."
+  },
+  {
+    "slug": "02-systems-thornixos-thorncloud-acme",
+    "title": "ThornixOS ThornCloud ACME",
+    "path": "02 Systems/ThornixOS ThornCloud ACME.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "acme",
+      "step-ca",
+      "certificates",
+      "tls",
+      "pki",
+      "anvil"
+    ],
+    "summary": "ThornCloud ACME module: Internal ACME certificates from step-ca on anvil, 24-hour lifetime, hourly renewal with 5m jitter, HTTP-01 on port 80 (only from anvil), bootstrap migration for existing certs."
+  },
+  {
+    "slug": "02-systems-thornixos-vaultwarden-service",
+    "title": "ThornixOS Vaultwarden Service",
+    "path": "02 Systems/ThornixOS Vaultwarden Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "vaultwarden",
+      "bitwarden",
+      "password-manager",
+      "sqlite",
+      "backup"
+    ],
+    "summary": "Vaultwarden password manager on vault host: SQLite backend, admin token generated on first boot (argon2id hash), admin panel restricted to specific IPs, SQLite backup with integrity check."
+  },
+  {
+    "slug": "02-systems-thornixos-velociraptor-service",
+    "title": "ThornixOS Velociraptor Service",
+    "path": "02 Systems/ThornixOS Velociraptor Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "velociraptor",
+      "edr",
+      "endpoint",
+      "dfir",
+      "hound"
+    ],
+    "summary": "Velociraptor server on hound (endpoint response): v0.77.1 static binary, FileBaseDataStore, 10-year CA with 1-year certs reissued to 10yr, admin bootstrap, health checks, ACME cert, nginx reverse proxy with proxy_ssl_verify off."
+  },
+  {
+    "slug": "02-systems-thornixos-vmware-virtualization",
+    "title": "ThornixOS VMware Virtualization",
+    "path": "02 Systems/ThornixOS VMware Virtualization.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "vmware",
+      "virtualization",
+      "workstation",
+      "kernel-modules"
+    ],
+    "summary": "VMware Workstation on nixos host: VMware Workstation Pro with macOS guests enabled, vmmon/vmnet kernel modules. VMware guest module for nested NixOS VMs."
+  },
+  {
+    "slug": "02-systems-thornixos-vr-service",
+    "title": "ThornixOS VR Service",
+    "path": "02 Systems/ThornixOS VR Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "vr",
+      "openxr",
+      "wivrn",
+      "steam",
+      "steamvr",
+      "monado",
+      "amdgpu"
+    ],
+    "summary": "VR/WiVRn OpenXR runtime on nixos: SteamVR integration, kernel patch for amdgpu cap_sys_nice, WiVRn service with autoStart, NIXOS_OZONE_WL=1 for Wayland, Steam CEF fixes."
+  },
+  {
+    "slug": "02-systems-thornixos-zeek-service",
+    "title": "ThornixOS Zeek Service",
+    "path": "02 Systems/ThornixOS Zeek Service.md",
+    "folder": "02 Systems",
+    "status": "active",
+    "tags": [
+      "reference",
+      "systems",
+      "thornixos",
+      "zeek",
+      "network-security",
+      "nsm",
+      "prometheus",
+      "loki",
+      "alloy"
+    ],
+    "summary": "Zeek network sensor on firewall/mitm: passive monitoring, JSON logs, Community ID for Suricata correlation, TLS trust anchor for private CA, topology exporter to Prometheus, Alloy to Loki with GeoIP."
+  },
+  {
+    "slug": "03-devices-04-software-ai-coding-tools",
+    "title": "AI Coding Tools",
+    "path": "03 Devices/04 Software/AI Coding Tools.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Document which AI coding tools are actually in use across the fleet, since they show up scattered as package references with no home of their own."
+  },
+  {
+    "slug": "03-devices-arris-bgw210-700-root-and-openwrt-research",
+    "title": "Arris BGW210-700 Root and OpenWrt Research",
+    "path": "03 Devices/Arris BGW210-700 Root and OpenWrt Research.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "devices",
+      "network",
+      "openwrt",
+      "firmware",
+      "att"
+    ],
+    "summary": "Assessment of BGW210-700 root access, certificate extraction, and why the exploit does not provide an OpenWrt installation path."
+  },
+  {
+    "slug": "03-devices-cudy-lt700-openwrt-research",
+    "title": "Cudy LT700 OpenWrt Research",
+    "path": "03 Devices/Cudy LT700 OpenWrt Research.md",
+    "folder": "03 Devices",
+    "status": "in-progress",
+    "tags": [
+      "devices",
+      "network",
+      "openwrt",
+      "firmware",
+      "cudy"
+    ],
+    "summary": "Indoor Cudy LT700 R32 OpenWrt support assessment, stock-firmware forensics, unsafe image findings, and safe port-development plan."
+  },
+  {
+    "slug": "03-devices-devices-index",
+    "title": "Devices Index",
+    "path": "03 Devices/Devices Index.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "reference",
+      "devices",
+      "hardware",
+      "index"
+    ],
+    "summary": "Hardware inventory, device-specific research, and software stacks across the homelab and workstations."
+  },
+  {
     "slug": "03-devices-docks-and-displays",
     "title": "Docks and Displays",
     "path": "03 Devices/Docks and Displays.md",
@@ -418,6 +1445,55 @@
       "devices"
     ],
     "summary": "Document DisplayLink dock/monitor handling across the fleet."
+  },
+  {
+    "slug": "03-devices-04-software-firefox",
+    "title": "Firefox",
+    "path": "03 Devices/04 Software/Firefox.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Document the Firefox setup declared in `modules/home-manager/firefox.nix`."
+  },
+  {
+    "slug": "03-devices-04-software-ghosttty",
+    "title": "GhostTTY",
+    "path": "03 Devices/04 Software/GhostTTY.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Document the Ghostty terminal setup declared in `modules/home-manager/ghostty.nix`."
+  },
+  {
+    "slug": "03-devices-04-software-glance",
+    "title": "Glance",
+    "path": "03 Devices/04 Software/Glance.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Document the Glance dashboard setup, managed by `modules/users/thorn-glance.nix` in `ThornixOS`."
+  },
+  {
+    "slug": "03-devices-granite",
+    "title": "granite",
+    "path": "03 Devices/granite.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "devices",
+      "nixos",
+      "storage",
+      "zfs",
+      "nfs",
+      "platter"
+    ],
+    "summary": "`granite` host (172.16.25.4): NixOS storage host running `platter` ZFS pool, NFS exports. Services: Jellyfin, MongoDB, Immich, SeaweedFS, Media Arr stack as Podman containers. No TrueNAS."
   },
   {
     "slug": "03-devices-hp-mini-pc",
@@ -439,7 +1515,7 @@
     "tags": [
       "devices"
     ],
-    "summary": "Development and staging/testing host."
+    "summary": "Mac Pro 5,1 NixOS and Proxmox hypervisor hosting the websites and SOC virtual machines on ThornCloud OPT1."
   },
   {
     "slug": "03-devices-main-pc",
@@ -453,15 +1529,77 @@
     "summary": "Primary workstation for software development, VMware-based development VMs, finance, gaming, and general desktop use."
   },
   {
-    "slug": "03-devices-pfsense-router",
-    "title": "pfSense Router",
-    "path": "03 Devices/pfSense Router.md",
+    "slug": "03-devices-04-software-matcha",
+    "title": "Matcha",
+    "path": "03 Devices/04 Software/Matcha.md",
     "folder": "03 Devices",
     "status": "active",
     "tags": [
-      "devices"
+      "software"
     ],
-    "summary": "Primary edge router and firewall for ThornCloud, handling WAN connectivity, internal network segmentation, firewalling, and OpenVPN access."
+    "summary": "Track the Matcha terminal email client setup, managed by the `thorn.programs.matcha` Home Manager module (`modules/home-manager/matcha.nix` in `ThornixOS`)."
+  },
+  {
+    "slug": "03-devices-nixos-edge-firewall",
+    "title": "NixOS Edge Firewall",
+    "path": "03 Devices/NixOS Edge Firewall.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "devices",
+      "thornixos",
+      "firewall",
+      "security",
+      "network"
+    ],
+    "summary": "ThornixOS edge firewall host: NixOS server at 172.16.25.1 running thorn-headless with Suricata IDS, manual nftables firewall, WireGuard/OpenVPN, and hardware monitoring."
+  },
+  {
+    "slug": "03-devices-04-software-nixvim",
+    "title": "NixVim",
+    "path": "03 Devices/04 Software/NixVim.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Track the NixVim setup managed by `modules/home-manager/nixvim/` in `ThornixOS` — since split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymap…"
+  },
+  {
+    "slug": "03-devices-04-software-obsidian",
+    "title": "Obsidian",
+    "path": "03 Devices/04 Software/Obsidian.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Track plugins, sync decisions, workflow habits, and vault conventions for this knowledge base itself."
+  },
+  {
+    "slug": "03-devices-04-software-shell-environment",
+    "title": "Shell Environment",
+    "path": "03 Devices/04 Software/Shell Environment.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Document the shared shell/CLI tooling declared in `modules/home-manager/base.nix`, previously only mentioned in passing from other notes."
+  },
+  {
+    "slug": "03-devices-04-software-software-index",
+    "title": "Software Index",
+    "path": "03 Devices/04 Software/Software Index.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "reference",
+      "software",
+      "packages",
+      "index"
+    ],
+    "summary": "Installed software, package versions, and configuration notes across all managed devices."
   },
   {
     "slug": "03-devices-thinkpad-t15",
@@ -481,9 +1619,27 @@
     "folder": "03 Devices",
     "status": "active",
     "tags": [
-      "devices"
+      "devices",
+      "truenas",
+      "storage",
+      "nas",
+      "zfs",
+      "jellyfin",
+      "samba",
+      "removed"
     ],
-    "summary": "Document the TrueNAS box, referenced across `ThornixOS` but not previously captured as its own device note."
+    "summary": "TrueNAS has been completely removed. The `granite` host (172.16.25.4) now runs NixOS directly managing the `platter` ZFS pool, NFS exports, and all services as Podman containers."
+  },
+  {
+    "slug": "03-devices-04-software-typst",
+    "title": "Typst",
+    "path": "03 Devices/04 Software/Typst.md",
+    "folder": "03 Devices",
+    "status": "planned",
+    "tags": [
+      "software"
+    ],
+    "summary": "Typst markup-based typesetting system and its typst.app web editor — a candidate tool, not yet declared in ThornixOS."
   },
   {
     "slug": "03-devices-usb-serial-adapters",
@@ -497,109 +1653,10 @@
     "summary": "Track chipsets, cable types, pinouts, and adapter-specific quirks."
   },
   {
-    "slug": "04-software-ai-coding-tools",
-    "title": "AI Coding Tools",
-    "path": "04 Software/AI Coding Tools.md",
-    "folder": "04 Software",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Document which AI coding tools are actually in use across the fleet, since they show up scattered as package references with no home of their own."
-  },
-  {
-    "slug": "04-software-firefox",
-    "title": "Firefox",
-    "path": "04 Software/Firefox.md",
-    "folder": "04 Software",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Document the Firefox setup declared in `modules/home-manager/firefox.nix`."
-  },
-  {
-    "slug": "04-software-ghosttty",
-    "title": "GhostTTY",
-    "path": "04 Software/GhostTTY.md",
-    "folder": "04 Software",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Document the Ghostty terminal setup declared in `modules/home-manager/ghostty.nix`."
-  },
-  {
-    "slug": "04-software-glance",
-    "title": "Glance",
-    "path": "04 Software/Glance.md",
-    "folder": "04 Software",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Document the Glance dashboard setup, managed by `modules/users/thorn-glance.nix` in `ThornixOS`."
-  },
-  {
-    "slug": "04-software-matcha",
-    "title": "Matcha",
-    "path": "04 Software/Matcha.md",
-    "folder": "04 Software",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Track the Matcha terminal email client setup, managed by the `thorn.programs.matcha` Home Manager module (`modules/home-manager/matcha.nix` in `ThornixOS`)."
-  },
-  {
-    "slug": "04-software-nixvim",
-    "title": "NixVim",
-    "path": "04 Software/NixVim.md",
-    "folder": "04 Software",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Track the NixVim setup managed by `modules/home-manager/nixvim/` in `ThornixOS` — since split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymap…"
-  },
-  {
-    "slug": "04-software-obsidian",
-    "title": "Obsidian",
-    "path": "04 Software/Obsidian.md",
-    "folder": "04 Software",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Track plugins, sync decisions, workflow habits, and vault conventions for this knowledge base itself."
-  },
-  {
-    "slug": "04-software-shell-environment",
-    "title": "Shell Environment",
-    "path": "04 Software/Shell Environment.md",
-    "folder": "04 Software",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Document the shared shell/CLI tooling declared in `modules/home-manager/base.nix`, previously only mentioned in passing from other notes."
-  },
-  {
-    "slug": "04-software-typst",
-    "title": "Typst",
-    "path": "04 Software/Typst.md",
-    "folder": "04 Software",
-    "status": "planned",
-    "tags": [
-      "software"
-    ],
-    "summary": "Typst markup-based typesetting system and its typst.app web editor — a candidate tool, not yet declared in ThornixOS."
-  },
-  {
-    "slug": "04-software-vesktop",
+    "slug": "03-devices-04-software-vesktop",
     "title": "Vesktop",
-    "path": "04 Software/Vesktop.md",
-    "folder": "04 Software",
+    "path": "03 Devices/04 Software/Vesktop.md",
+    "folder": "03 Devices",
     "status": "active",
     "tags": [
       "software"
@@ -607,10 +1664,10 @@
     "summary": "Document the Vesktop (Discord client) setup declared in `modules/home-manager/vesktop.nix`."
   },
   {
-    "slug": "04-software-weechat",
+    "slug": "03-devices-04-software-weechat",
     "title": "WeeChat",
-    "path": "04 Software/WeeChat.md",
-    "folder": "04 Software",
+    "path": "03 Devices/04 Software/WeeChat.md",
+    "folder": "03 Devices",
     "status": "active",
     "tags": [
       "software"
@@ -618,10 +1675,10 @@
     "summary": "Track the WeeChat IRC client setup, managed by the `thorn.programs.weechat` Home Manager module (`modules/home-manager/weechat.nix` in `ThornixOS`)."
   },
   {
-    "slug": "04-software-yazi",
+    "slug": "03-devices-04-software-yazi",
     "title": "Yazi",
-    "path": "04 Software/Yazi.md",
-    "folder": "04 Software",
+    "path": "03 Devices/04 Software/Yazi.md",
+    "folder": "03 Devices",
     "status": "active",
     "tags": [
       "software"
@@ -648,18 +1705,18 @@
     "tags": [
       "network"
     ],
-    "summary": "Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud pfSense edge router."
+    "summary": "Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud NixOS edge firewall router."
   },
   {
-    "slug": "05-network-firewall-pfsense",
-    "title": "Firewall - pfSense",
-    "path": "05 Network/Firewall - pfSense.md",
+    "slug": "05-network-host-26-ip-inventory",
+    "title": "Host %26 IP Inventory",
+    "path": "05 Network/Host %26 IP Inventory.md",
     "folder": "05 Network",
     "status": "active",
     "tags": [
       "network"
     ],
-    "summary": "Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud pfSense edge router."
+    "summary": ""
   },
   {
     "slug": "05-network-host-ip-inventory",
@@ -671,7 +1728,49 @@
       "network",
       "reference"
     ],
-    "summary": "Single source of truth for ThornCloud subnets, pfSense interfaces, host IPs, and service endpoints."
+    "summary": "Single source of truth for ThornCloud subnets, firewall interfaces, host IPs, and service endpoints."
+  },
+  {
+    "slug": "05-network-network-index",
+    "title": "Network Index",
+    "path": "05 Network/Network Index.md",
+    "folder": "05 Network",
+    "status": "active",
+    "tags": [
+      "reference",
+      "network",
+      "infrastructure",
+      "index"
+    ],
+    "summary": "Physical and logical network topology, VLANs, routing, VPN, and access infrastructure."
+  },
+  {
+    "slug": "05-network-nixos-edge-firewall",
+    "title": "NixOS Edge Firewall",
+    "path": "05 Network/NixOS Edge Firewall.md",
+    "folder": "05 Network",
+    "status": "active",
+    "tags": [
+      "network",
+      "thornixos",
+      "firewall",
+      "security",
+      "nftables",
+      "suricata"
+    ],
+    "summary": "NixOS edge firewall policy: interface separation, nftables rules, Suricata IDS, WireGuard/OpenVPN, inter-zone routing, and validation procedures for the ThornCloud firewall host."
+  },
+  {
+    "slug": "05-network-physical-topology",
+    "title": "Physical Topology",
+    "path": "05 Network/Physical Topology.md",
+    "folder": "05 Network",
+    "status": "active",
+    "tags": [
+      "network",
+      "topology"
+    ],
+    "summary": "Physical ThornCloud network layout from the NixOS edge firewall through the LAN and OPT1 switches to hosts and Proxmox guests."
   },
   {
     "slug": "05-network-remote-recovery",
@@ -3051,7 +4150,7 @@
     "tags": [
       "reference"
     ],
-    "summary": "Scoping reference for a possible high-fidelity terrain/building-mesh source for the Earth - Geo Engine Rewrite, from retroplasma/earth-reverse-engineering (arc…"
+    "summary": "Scoping reference for a possible high-fidelity terrain/building-mesh source for the 07 Projects/vr-brain/Earth - Geo Engine Rewrite, from retroplasma/earth-rev…"
   },
   {
     "slug": "06-reference-engineering-systems-distributed-google-file-system",
@@ -6716,9 +7815,9 @@
     "summary": "A MAC-in-UDP encapsulation that stretches Layer 2 segments across Layer 3 fabrics using a 24-bit VNI for tenant isolation."
   },
   {
-    "slug": "06-reference-engineering-observability-sre-w3c-trace-context",
+    "slug": "06-reference-engineering-software-architecture-w3c-trace-context",
     "title": "w3c-trace-context",
-    "path": "06 Reference/engineering/observability-sre/w3c-trace-context.md",
+    "path": "06 Reference/engineering/software-architecture/w3c-trace-context.md",
     "folder": "06 Reference",
     "status": "active",
     "tags": [
@@ -6908,6 +8007,19 @@
     "summary": "Document the architecture, runtime dependencies, and deployment shape of the `GuildedThorn.com` project, now checked out at `~/Documents/GuildedThorn.com` (mov…"
   },
   {
+    "slug": "07-projects-projects-index",
+    "title": "Projects Index",
+    "path": "07 Projects/Projects Index.md",
+    "folder": "07 Projects",
+    "status": "active",
+    "tags": [
+      "reference",
+      "projects",
+      "index"
+    ],
+    "summary": "Active and archived projects: codebases, research, and deliverables with cross-links to relevant maps."
+  },
+  {
     "slug": "07-projects-skydestroyer-skydestroyer-overview",
     "title": "SkyDestroyer - Overview",
     "path": "07 Projects/SkyDestroyer/SkyDestroyer - Overview.md",
@@ -7028,9 +8140,23 @@
     "status": "active",
     "tags": [
       "projects",
-      "vr-brain"
+      "vr-brain",
+      "celestial"
     ],
-    "summary": "Document the architecture and current state of `vr-brain`, the VR knowledge-constellation app that renders this vault in a headset."
+    "summary": "Track Celestial, the plugin-first successor to `vr-brain`, and its path to a verified desktop/OpenXR release."
+  },
+  {
+    "slug": "07-projects-vr-brain-vr-brain-pulse-log",
+    "title": "vr-brain - Pulse Log",
+    "path": "07 Projects/vr-brain/vr-brain - Pulse Log.md",
+    "folder": "07 Projects",
+    "status": "active",
+    "tags": [
+      "projects",
+      "ephemeris",
+      "pulse"
+    ],
+    "summary": "Evidence-backed Pulse execution log for vr-brain."
   },
   {
     "slug": "08-improvements-backup-and-dr-strategy",
@@ -7044,6 +8170,30 @@
       "disaster-recovery"
     ],
     "summary": "Fleet backup and disaster-recovery posture: observability data is backed up, application state isn't, and the NAS is both primary storage and the only target."
+  },
+  {
+    "slug": "08-improvements-external-mail-delivery",
+    "title": "External Mail Delivery",
+    "path": "08 Improvements/External Mail Delivery.md",
+    "folder": "08 Improvements",
+    "status": "planned",
+    "tags": [
+      "improvements",
+      "mail",
+      "dns"
+    ],
+    "summary": "Plan a future public outbound-mail bridge for Courier without exposing the current internal Herald and Stalwart services."
+  },
+  {
+    "slug": "08-improvements-firewall-follow-up",
+    "title": "Firewall Follow-Up",
+    "path": "08 Improvements/Firewall Follow-Up.md",
+    "folder": "08 Improvements",
+    "status": "in-progress",
+    "tags": [
+      "improvements"
+    ],
+    "summary": "Track the remaining documentation and cleanup work for the NixOS Edge Firewall."
   },
   {
     "slug": "08-improvements-guildedthorn-com-follow-up",
@@ -7077,6 +8227,20 @@
       "improvements"
     ],
     "summary": "A single brainstorm of things this vault will likely grow into, based on everything documented so far — a starting point to accept, reject, or reprioritize, no…"
+  },
+  {
+    "slug": "08-improvements-improvements-index",
+    "title": "Improvements Index",
+    "path": "08 Improvements/Improvements Index.md",
+    "folder": "08 Improvements",
+    "status": "active",
+    "tags": [
+      "reference",
+      "improvements",
+      "planning",
+      "index"
+    ],
+    "summary": "Tracking and planning for infrastructure, security, and workflow improvements across the fleet."
   },
   {
     "slug": "08-improvements-improvements-tracker",
@@ -7121,17 +8285,6 @@
       "improvements"
     ],
     "summary": "Track unfinished work around host config, secrets, deployment flow, and documentation for `ThornixOS`."
-  },
-  {
-    "slug": "08-improvements-pfsense-follow-up",
-    "title": "pfSense Follow-Up",
-    "path": "08 Improvements/pfSense Follow-Up.md",
-    "folder": "08 Improvements",
-    "status": "in-progress",
-    "tags": [
-      "improvements"
-    ],
-    "summary": "Track the remaining documentation and cleanup work for the pfSense router."
   },
   {
     "slug": "08-improvements-project-improvements",
@@ -8147,9 +9300,9 @@
     "summary": "glibc/ptmalloc heap exploitation corrupts chunk metadata (bin fd/bk pointers) via overflow, UAF, or double-free to gain arbitrary allocation and arbitrary write."
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-01-nmap",
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-01-nmap",
     "title": "HTB Bedsides · 01 · Nmap service scan",
-    "path": "11 Security/htb-bedsides/htb-bedsides-01-nmap.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-01-nmap.md",
     "folder": "11 Security",
     "status": "active",
     "tags": [
@@ -8160,9 +9313,9 @@
     "summary": "Command: `nmap -sC -sV -Pn 10.129.66.223`"
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-02-web-80",
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-02-web-80",
     "title": "HTB Bedsides · 02 · Web root (port 80)",
-    "path": "11 Security/htb-bedsides/htb-bedsides-02-web-80.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-02-web-80.md",
     "folder": "11 Security",
     "status": "active",
     "tags": [
@@ -8173,9 +9326,9 @@
     "summary": "Curl with `--resolve bedside.htb:80:10.129.66.223` (host file is read-only on this NixOS box; `--resolve`/`-H Host:` used throughout)."
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-03-fuzzing",
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-03-fuzzing",
     "title": "HTB Bedsides · 03 · Vhost fuzzing",
-    "path": "11 Security/htb-bedsides/htb-bedsides-03-fuzzing.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-03-fuzzing.md",
     "folder": "11 Security",
     "status": "active",
     "tags": [
@@ -8187,9 +9340,9 @@
     "summary": "Box is a minimal nix-shell: no ffuf/gobuster/feroxbuster and no local wordlists."
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-04-research-vhost",
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-04-research-vhost",
     "title": "HTB Bedsides · 04 · research.bedside.htb upload portal",
-    "path": "11 Security/htb-bedsides/htb-bedsides-04-research-vhost.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-04-research-vhost.md",
     "folder": "11 Security",
     "status": "active",
     "tags": [
@@ -8201,9 +9354,9 @@
     "summary": "1."
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-05-upload-probe",
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-05-upload-probe",
     "title": "HTB Bedsides · 05 · Upload behaviour + /uploads/ path",
-    "path": "11 Security/htb-bedsides/htb-bedsides-05-upload-probe.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-05-upload-probe.md",
     "folder": "11 Security",
     "status": "active",
     "tags": [
@@ -8214,9 +9367,9 @@
     "summary": "Files are both written server-side and retrievable by name."
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-06-zip-symlink",
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-06-zip-symlink",
     "title": "HTB Bedsides · 06 · Zip-symlink extraction test",
-    "path": "11 Security/htb-bedsides/htb-bedsides-06-zip-symlink.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-06-zip-symlink.md",
     "folder": "11 Security",
     "status": "active",
     "tags": [
@@ -8228,9 +9381,9 @@
     "summary": "The synchronous upload does not extract."
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-07-conversion",
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-07-conversion",
     "title": "HTB Bedsides · 07 · Traversal + conversion behaviour",
-    "path": "11 Security/htb-bedsides/htb-bedsides-07-conversion.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-07-conversion.md",
     "folder": "11 Security",
     "status": "active",
     "tags": [
@@ -8242,9 +9395,9 @@
     "summary": "The advertised \"conversion / archive / AI-training\" processing is not triggered synchronously by upload, and not by a fast cron."
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-08-pdfminer-cve",
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-08-pdfminer-cve",
     "title": "HTB Bedsides · 08 · Foothold vuln = CVE-2025-64512 (pdfminer.six pickle RCE)",
-    "path": "11 Security/htb-bedsides/htb-bedsides-08-pdfminer-cve.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-08-pdfminer-cve.md",
     "folder": "11 Security",
     "status": "active",
     "tags": [
@@ -8257,9 +9410,9 @@
     "summary": "Double insecure-deserialization chain: pdfminer pickle RCE → shell in a processing container; a second deserialization bug on another service → root on the hos…"
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-09-exploit-build",
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-09-exploit-build",
     "title": "HTB Bedsides · 09 · Exploit build (pdfminer pickle RCE)",
-    "path": "11 Security/htb-bedsides/htb-bedsides-09-exploit-build.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-09-exploit-build.md",
     "folder": "11 Security",
     "status": "active",
     "tags": [
@@ -8272,9 +9425,9 @@
     "summary": "1."
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-10-root",
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-10-root",
     "title": "HTB Bedsides · 10 · Root (esm.sh/x LFI → dev SSH key → torch pickle RCE)",
-    "path": "11 Security/htb-bedsides/htb-bedsides-10-root.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-10-root.md",
     "folder": "11 Security",
     "status": "active",
     "tags": [
@@ -8291,9 +9444,20 @@
     "summary": "Picks up from htb-bedsides-09-exploit-build: shell as `datawrangler` inside"
   },
   {
-    "slug": "11-security-htb-cobblestone-htb-cobblestone-index",
+    "slug": "11-security-htb-htb-cap-htb-cap-index",
+    "title": "htb-cap-index",
+    "path": "11 Security/htb/htb-cap/htb-cap-index.md",
+    "folder": "11 Security",
+    "status": "active",
+    "tags": [
+      "security"
+    ],
+    "summary": "Name: cap"
+  },
+  {
+    "slug": "11-security-htb-htb-cobblestone-htb-cobblestone-index",
     "title": "htb-cobblestone-index",
-    "path": "11 Security/htb-cobblestone/htb-cobblestone-index.md",
+    "path": "11 Security/htb/htb-cobblestone/htb-cobblestone-index.md",
     "folder": "11 Security",
     "status": "in-progress",
     "tags": [
@@ -8305,9 +9469,20 @@
     "summary": "HTB Cobblestone engagement log — custom PHP app suite (Billy 1.9.2), vote SSRF/XSS reviewer lead."
   },
   {
-    "slug": "11-security-htb-bedsides-htb-bedsides-index",
+    "slug": "11-security-htb-htb-management-htb-management-index",
+    "title": "htb-management-index",
+    "path": "11 Security/htb/htb-management/htb-management-index.md",
+    "folder": "11 Security",
+    "status": "active",
+    "tags": [
+      "security"
+    ],
+    "summary": "Name: management"
+  },
+  {
+    "slug": "11-security-htb-htb-bedsides-htb-bedsides-index",
     "title": "HTB: Bedsides — Campaign Index",
-    "path": "11 Security/htb-bedsides/htb-bedsides-index.md",
+    "path": "11 Security/htb/htb-bedsides/htb-bedsides-index.md",
     "folder": "11 Security",
     "status": "rooted",
     "tags": [
@@ -9144,10 +10319,7 @@
     "folder": "11 Security",
     "status": "active",
     "tags": [
-      "security",
-      "playbook",
-      "passwords",
-      "cracking"
+      "security"
     ],
     "summary": "Password attacks & hash cracking — hydra online brute, hashcat/john offline, wordlist + rules."
   },
@@ -9250,6 +10422,20 @@
       "log2timeline"
     ],
     "summary": "Plaso (log2timeline) aggregates artifacts from disk and logs into a unified super timeline for forensic sequencing."
+  },
+  {
+    "slug": "11-security-playbook-playbook-standard",
+    "title": "playbook-standard",
+    "path": "11 Security/playbook/playbook-standard.md",
+    "folder": "11 Security",
+    "status": "active",
+    "tags": [
+      "security",
+      "playbook",
+      "standard",
+      "engagement"
+    ],
+    "summary": "House standard for writing pentest playbook notes and per-box HTB engagement notes — layout, frontmatter, step-note decomposition, evidence, and secret handling."
   },
   {
     "slug": "11-security-techniques-powershell-obfuscation-execution",
@@ -10207,21 +11393,6 @@
     "summary": "Zeek observes network traffic and produces rich structured logs and scriptable events for hunting and forensics."
   },
   {
-    "slug": "11-security-zero-trust-architecture-nist",
-    "title": "zero-trust-architecture-nist",
-    "path": "11 Security/zero-trust-architecture-nist.md",
-    "folder": "11 Security",
-    "status": "active",
-    "tags": [
-      "reference",
-      "security",
-      "architecture",
-      "zero-trust",
-      "nist"
-    ],
-    "summary": "NIST zero trust architecture shifts access control from implicit network trust to explicit identity, device, policy, and resource-centered decisions."
-  },
-  {
     "slug": "12-datasets-ai-agent-cybersecurity-2026-agent-security-tables",
     "title": "Agent Security Tables",
     "path": "12 Datasets/AI Agent Cybersecurity 2026/Agent Security Tables.md",
@@ -10267,6 +11438,20 @@
     "summary": "Overview and index of the Kaggle AI Agent Cybersecurity Dataset 2026 — 22 CSVs across 6 categories covering AI-agent, LLM, MCP, and autonomous-system security. Provenance, structure, caveats, and how to load."
   },
   {
+    "slug": "12-datasets-datasets-index",
+    "title": "Datasets Index",
+    "path": "12 Datasets/Datasets Index.md",
+    "folder": "12 Datasets",
+    "status": "active",
+    "tags": [
+      "reference",
+      "datasets",
+      "research",
+      "index"
+    ],
+    "summary": "Curated datasets with provenance, schemas, and analysis notebooks for research and ML."
+  },
+  {
     "slug": "12-datasets-ai-agent-cybersecurity-2026-defenses-tables",
     "title": "Defenses Tables",
     "path": "12 Datasets/AI Agent Cybersecurity 2026/Defenses Tables.md",
@@ -10289,17 +11474,6 @@
     "summary": "Data dictionary for the threat-intelligence feeds (HuggingFace prompt injections, AlienVault OTX pulses/indicators) in the AI Agent Cybersecurity 2026 dataset — the largest tables, ~21k rows."
   },
   {
-    "slug": "12-datasets-ai-agent-cybersecurity-2026-vulnerability-feeds",
-    "title": "Vulnerability Feeds",
-    "path": "12 Datasets/AI Agent Cybersecurity 2026/Vulnerability Feeds.md",
-    "folder": "12 Datasets",
-    "status": "active",
-    "tags": [
-      "datasets"
-    ],
-    "summary": "Data dictionary for the vulnerability feeds (CISA KEV, NVD AI CVEs, and the enriched NVD variant) in the AI Agent Cybersecurity 2026 dataset."
-  },
-  {
     "slug": "12-datasets-truenas-storage-capture-2026-08-01",
     "title": "TrueNAS Storage Capture 2026-08-01",
     "path": "12 Datasets/TrueNAS Storage Capture 2026-08-01.md",
@@ -10311,6 +11485,32 @@
       "evidence"
     ],
     "summary": "Raw capture of the TrueNAS box's pool / dataset / snapshot / scrub / replication state, taken 2026-08-01 over SSH. Evidence behind the TrueNAS device note's Storage section."
+  },
+  {
+    "slug": "12-datasets-ai-agent-cybersecurity-2026-vulnerability-feeds",
+    "title": "Vulnerability Feeds",
+    "path": "12 Datasets/AI Agent Cybersecurity 2026/Vulnerability Feeds.md",
+    "folder": "12 Datasets",
+    "status": "active",
+    "tags": [
+      "datasets"
+    ],
+    "summary": "Data dictionary for the vulnerability feeds (CISA KEV, NVD AI CVEs, and the enriched NVD variant) in the AI Agent Cybersecurity 2026 dataset."
+  },
+  {
+    "slug": "12-datasets-zero-trust-architecture-nist",
+    "title": "zero-trust-architecture-nist",
+    "path": "12 Datasets/zero-trust-architecture-nist.md",
+    "folder": "12 Datasets",
+    "status": "active",
+    "tags": [
+      "reference",
+      "security",
+      "architecture",
+      "zero-trust",
+      "nist"
+    ],
+    "summary": "NIST zero trust architecture shifts access control from implicit network trust to explicit identity, device, policy, and resource-centered decisions."
   },
   {
     "slug": "90-templates-improvement-note-template",
@@ -10421,5 +11621,17 @@
       "vr-brain"
     ],
     "summary": "vr-brain - Overview · vr-brain - Architecture · Host nixos"
+  },
+  {
+    "slug": "vr-brain-captures-20260814-153930-bash",
+    "title": "Capture - bash",
+    "path": "VR Brain/Captures/20260814-153930-bash.md",
+    "folder": "VR Brain",
+    "status": "active",
+    "tags": [
+      "vr-brain",
+      "capture"
+    ],
+    "summary": "!20260814-153930-bash.png"
   }
 ]

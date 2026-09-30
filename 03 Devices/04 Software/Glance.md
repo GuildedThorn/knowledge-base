@@ -19,7 +19,7 @@ Document the Glance dashboard setup, managed by `modules/users/thorn-glance.nix`
 - **Feeds**: an RSS widget pulling Hacker News and The Verge.
 - **Videos**: a YouTube channels widget (two channel IDs, not yet identified by name) and a Twitch-channels widget following `s1ren_official`.
 - **Gaming**: Twitch top-games widget, a grouped r/pcgaming + r/games reddit feed, a grid-cards video widget following gameranx, Skill Up, GameLinked, and Digi, and an r/gamingnews feed.
-- **Services**: a `monitor` widget tracking [[03 Devices/TrueNAS|TrueNAS]]'s Jellyfin instance (`https://truenas.guildedthorn.arpa:8920`), `pfsense.guildedthorn.arpa`, `truenas.guildedthorn.arpa` itself, and SearXNG (`https://mitm.guildedthorn.arpa/searxng/stats`) — plus a `repository` widget tracking PRs/issues/commits on `GuildedThorn/ThornixOS`.
+- **Services**: a `monitor` widget tracking [[03 Devices/granite|granite]]'s Jellyfin instance (`https://granite.guildedthorn.arpa:8096`), `firewall.guildedthorn.arpa`, `granite.guildedthorn.arpa` itself, and SearXNG (`https://mitm.guildedthorn.arpa/searxng/stats`) — plus a `repository` widget tracking PRs/issues/commits on `GuildedThorn/ThornixOS`.
 
 ## Open Discrepancy
 
@@ -29,5 +29,5 @@ The Services page monitors SearXNG as if it's live, but [[02 Systems/NixOS - Hos
 
 - [[01 Maps/Observability Map|Observability Map]]
 - [[02 Systems/NixOS - Shared Modules|Shared Modules]]
-- [[03 Devices/TrueNAS|TrueNAS]]
+- [[03 Devices/granite|granite]]
 - [[02 Systems/NixOS - Host mitm|Host mitm]]

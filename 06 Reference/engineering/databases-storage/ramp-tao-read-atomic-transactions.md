@@ -40,6 +40,6 @@ RAMP-TAO adds stronger read-transaction semantics on top of Meta's TAO graph sto
 
 ## Related
 
-- [TAO Social Graph Store](kb://06-reference-engineering-databases-storage-tao-social-graph-store)
-- [Transactions, Isolation, and ACID](kb://06-reference-engineering-databases-storage-transactions-isolation-and-acid)
-- [Databases and Storage - Index](kb://06-reference-engineering-databases-storage-databases-storage-index)
+- [[06 Reference/engineering/databases-storage/tao-social-graph-store|TAO Social Graph Store]]
+- [[06 Reference/engineering/databases-storage/transactions-isolation-and-acid|Transactions, Isolation, and ACID]]
+- [[06 Reference/engineering/databases-storage/databases-storage-index|Databases and Storage - Index]]

@@ -34,8 +34,8 @@ Never deserialize untrusted data; prefer pure data formats (JSON/XML with `json_
 - CVE-2019-18935 Telerik UI RCE (Bishop Fox) — https://bishopfox.com/blog/cve-2019-18935-remote-code-execution-in-telerik-ui
 
 ## Related
-- [Web-Advanced — Index](kb://11-security-web-advanced-web-advanced-index)
-- [Web App Testing](kb://11-security-playbook-web-app-testing)
-- [Payload Cheat Sheets — Index](kb://11-security-payloads-payloads-index)
-- [Security Map](kb://01-maps-security-map)
-- [11-security](kb://hub-11-security)
+- [[11 Security/web-advanced/web-advanced-index|Web-Advanced — Index]]
+- [[11 Security/playbook/web-app-testing|Web App Testing]]
+- [[11 Security/payloads/payloads-index|Payload Cheat Sheets — Index]]
+- [[01 Maps/Security Map]]
+- [[01 Maps/Security Map|11-security]]

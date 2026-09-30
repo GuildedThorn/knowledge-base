@@ -51,7 +51,7 @@ private: false
 
 ## Related
 
-- [Reference Map](kb://01-maps-reference-map)
-- [Security Map](kb://01-maps-security-map)
-- [Engineering Research Library](kb://06-reference-engineering-research-library)
-- [Research Library](kb://11-security-research-library)
+- [[01 Maps/Reference Map]]
+- [[01 Maps/Security Map]]
+- [[06 Reference/Engineering Research Library|Engineering Research Library]]
+- [[11 Security/Research Library|Research Library]]

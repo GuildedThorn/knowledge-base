@@ -40,5 +40,5 @@ ls /usr/share/nmap/scripts/ | grep <svc>   # discover scripts
 
 ## Related
 
-- [nmap tool index](kb://11-security-tools-tools-index)
-- [Recon & Enumeration](kb://11-security-playbook-recon-enumeration)
+- [[11 Security/tools/tools-index|nmap tool index]]
+- [[11 Security/playbook/recon-enumeration|Recon & Enumeration]]

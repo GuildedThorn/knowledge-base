@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-The vendor-tooling layer under [GPU and Rendering Optimization](kb://06-reference-gpu-and-rendering-optimization) and [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling) — where time actually goes on the RX 6700XT specifically, on NixOS/RADV, not Windows. Compiled 2026-07-24.
+The vendor-tooling layer under [[06 Reference/GPU and Rendering Optimization|GPU and Rendering Optimization]] and [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]] — where time actually goes on the RX 6700XT specifically, on NixOS/RADV, not Windows. Compiled 2026-07-24.
 
 ## Radeon GPU Profiler (RGP) — Not Practical on This Stack
 
@@ -21,7 +21,7 @@ Free, open-source, **Linux-native** frame-capture graphics debugger (also Window
 
 Core capabilities: step through every draw call/dispatch in a captured frame; inspect resource state/textures/buffers at each pipeline stage; step through shader instructions; **pixel history** (every draw that touched a given pixel and how each contributed to its final color — the tool for "why is this pixel wrong/black/overdrawn").
 
-**Compute shaders**: explicit support for Vulkan compute shader capture and debugging (dispatch inspection, buffer/image bindings, step-through), including headless capture of compute-only work — directly relevant to [GPU Compute Shaders in Godot](kb://06-reference-gpu-compute-shaders-in-godot).
+**Compute shaders**: explicit support for Vulkan compute shader capture and debugging (dispatch inspection, buffer/image bindings, step-through), including headless capture of compute-only work — directly relevant to [[06 Reference/GPU Compute Shaders in Godot|GPU Compute Shaders in Godot]].
 
 **AMD/RADV compatibility**: Mesa contributors (Feral Interactive) added `VK_AMD_shader_info` to RADV specifically to improve shader statistics/disassembly reporting inside RenderDoc — an actively maintained, first-class combination, not an afterthought.
 
@@ -52,13 +52,13 @@ Given RADV (not AMDVLK) is the only realistic driver here:
 3. **`RADV_DEBUG=hang`** — the standing diagnostic for VR-session GPU hangs/resets, since those are hard to catch in RenderDoc's single-frame model.
 4. RMV — optional/secondary, useful if VRAM pressure specifically becomes a suspect (12GB on the 6700XT, unlikely to be the first bottleneck).
 
-Godot's built-in `RenderingServer` statistics are already covered in [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling) — cross-reference there rather than duplicating.
+Godot's built-in `RenderingServer` statistics are already covered in [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]] — cross-reference there rather than duplicating.
 
 ## Related
 
-- [GPU and Rendering Optimization](kb://06-reference-gpu-and-rendering-optimization)
-- [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling)
-- [GPU Compute Shaders in Godot](kb://06-reference-gpu-compute-shaders-in-godot)
-- [VR Performance Optimization](kb://06-reference-vr-performance-optimization)
-- [Host nixos](kb://02-systems-nixos-host-nixos)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/GPU and Rendering Optimization|GPU and Rendering Optimization]]
+- [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]]
+- [[06 Reference/GPU Compute Shaders in Godot|GPU Compute Shaders in Godot]]
+- [[06 Reference/VR Performance Optimization|VR Performance Optimization]]
+- [[02 Systems/NixOS - Host nixos|Host nixos]]
+- [[01 Maps/Reference Map]]

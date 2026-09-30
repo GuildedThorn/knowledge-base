@@ -38,6 +38,6 @@ Quick technical comparison for choosing between ArcGIS Pro, Google Maps Platform
 
 ## Related
 
-- [3D Mapping Platforms - Index](kb://06-reference-3d-mapping-platforms-3d-mapping-platforms-index)
-- [Earth - Geo Engine Rewrite](kb://07-projects-vr-brain-earth-geo-engine-rewrite)
-- [Globe Data Source APIs](kb://06-reference-globe-data-source-apis)
+- [[06 Reference/3d-mapping-platforms/3d-mapping-platforms-index|3D Mapping Platforms - Index]]
+- [[07 Projects/vr-brain/Earth - Geo Engine Rewrite]]
+- [[06 Reference/Globe Data Source APIs|Globe Data Source APIs]]

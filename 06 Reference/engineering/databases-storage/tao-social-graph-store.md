@@ -41,6 +41,6 @@ TAO is Meta/Facebook's distributed data store for serving social graph objects a
 
 ## Related
 
-- [Databases and Storage - Index](kb://06-reference-engineering-databases-storage-databases-storage-index)
-- [Distributed Systems Principles](kb://06-reference-engineering-systems-distributed-distributed-systems-principles)
-- [Replication, Quorums, and Conflict Resolution](kb://06-reference-engineering-systems-distributed-replication-quorums-and-conflict-resolution)
+- [[06 Reference/engineering/databases-storage/databases-storage-index|Databases and Storage - Index]]
+- [[06 Reference/engineering/systems-distributed/distributed-systems-principles|Distributed Systems Principles]]
+- [[06 Reference/engineering/systems-distributed/replication-quorums-and-conflict-resolution|Replication, Quorums, and Conflict Resolution]]

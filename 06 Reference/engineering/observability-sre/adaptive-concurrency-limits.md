@@ -42,6 +42,6 @@ Adaptive concurrency limiting controls how many requests a service allows in fli
 
 ## Related
 
-- [Observability and SRE - Index](kb://06-reference-engineering-observability-sre-observability-sre-index)
-- [Capacity Planning and Load Testing](kb://06-reference-engineering-observability-sre-capacity-planning-and-load-testing)
-- [Timeouts, Retries, Backoff, and Jitter](kb://06-reference-engineering-observability-sre-timeouts-retries-backoff-jitter)
+- [[06 Reference/engineering/observability-sre/observability-sre-index|Observability and SRE - Index]]
+- [[06 Reference/engineering/observability-sre/capacity-planning-and-load-testing|Capacity Planning and Load Testing]]
+- [[06 Reference/engineering/observability-sre/timeouts-retries-backoff-jitter|Timeouts, Retries, Backoff, and Jitter]]

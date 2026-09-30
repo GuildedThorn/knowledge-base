@@ -34,6 +34,6 @@ eBPF lets Linux systems attach small verified programs to kernel and userspace e
 
 ## Related
 
-- [Linux, Nix, and Systems - Index](kb://06-reference-engineering-linux-nix-systems-linux-nix-systems-index)
-- [Linux Debugging with strace, perf, and eBPF](kb://06-reference-engineering-linux-nix-systems-linux-debugging-strace-perf-bpf)
-- [OpenTelemetry Collector](kb://06-reference-engineering-observability-sre-opentelemetry-collector)
+- [[06 Reference/engineering/linux-nix-systems/linux-nix-systems-index|Linux, Nix, and Systems - Index]]
+- [[06 Reference/engineering/linux-nix-systems/linux-debugging-strace-perf-bpf|Linux Debugging with strace, perf, and eBPF]]
+- [[06 Reference/engineering/observability-sre/opentelemetry-collector|OpenTelemetry Collector]]

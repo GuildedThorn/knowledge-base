@@ -13,13 +13,13 @@ Physics and science research notes distilled from primary papers, laboratory pub
 
 ## Notes
 
-- [EPR, Entanglement, and Locality](kb://06-reference-science-physics-epr-entanglement-and-locality) - The EPR argument clarified the tension between quantum completeness, locality, and correlated measurements.
-- [Gravitational Waves and LIGO GW150914](kb://06-reference-science-physics-gravitational-waves-and-ligo-gw150914) - GW150914 was the first direct gravitational-wave detection and the first observation of a binary black-hole merger.
-- [ITER Tokamak Fusion Physics Basis](kb://06-reference-science-physics-iter-tokamak-fusion-physics-basis) - ITER extrapolates tokamak plasma behavior from confinement, stability, edge/divertor, energetic-particle, and control physics.
-- [Surface-Code Quantum Error Correction](kb://06-reference-science-physics-surface-code-quantum-error-correction) - Surface codes encode logical qubits in a 2D lattice of physical qubits using stabilizer measurements and fault-tolerant operations.
-- [Science Source Corpus](kb://06-reference-science-physics-science-source-corpus) - Bibliography for the physics/science notes.
+- [[06 Reference/science-physics/epr-entanglement-and-locality|EPR, Entanglement, and Locality]] - The EPR argument clarified the tension between quantum completeness, locality, and correlated measurements.
+- [[06 Reference/science-physics/gravitational-waves-and-ligo-gw150914|Gravitational Waves and LIGO GW150914]] - GW150914 was the first direct gravitational-wave detection and the first observation of a binary black-hole merger.
+- [[06 Reference/science-physics/iter-tokamak-fusion-physics-basis|ITER Tokamak Fusion Physics Basis]] - ITER extrapolates tokamak plasma behavior from confinement, stability, edge/divertor, energetic-particle, and control physics.
+- [[06 Reference/science-physics/surface-code-quantum-error-correction|Surface-Code Quantum Error Correction]] - Surface codes encode logical qubits in a 2D lattice of physical qubits using stabilizer measurements and fault-tolerant operations.
+- [[06 Reference/science-physics/science-source-corpus|Science Source Corpus]] - Bibliography for the physics/science notes.
 
 ## Related
 
-- [Reference Map](kb://01-maps-reference-map)
-- [Engineering Research Library](kb://06-reference-engineering-research-library)
+- [[01 Maps/Reference Map]]
+- [[06 Reference/Engineering Research Library|Engineering Research Library]]

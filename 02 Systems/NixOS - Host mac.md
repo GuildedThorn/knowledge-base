@@ -26,7 +26,7 @@ Intel CPU / AMD graphics machine running NixOS, a Hyprland desktop, and Proxmox 
 - The host is deployed on OPT1; its canonical address and DNS identity are in [[05 Network/Host & IP Inventory|Host & IP Inventory]].
 - `enp9s0` is attached to `vmbr0`, which carries the host management address and Proxmox guest traffic to the Cisco Catalyst 3560G.
 - `enp10s0` is unused; `vmbr1` and `vmbr2` are empty.
-- NetworkManager is disabled. pfSense is the primary DNS resolver and gateway, with `1.1.1.1` as a fallback resolver.
+- NetworkManager is disabled. the firewall is the primary DNS resolver and gateway, with `1.1.1.1` as a fallback resolver.
 - The firewall opens SSH and the Proxmox web UI port (`8006`).
 
 ## Related

@@ -5,34 +5,37 @@
 
 A one-file catalog of every note. **Read this first** to see the whole vault, then `read_note` the `slug` of only what you need — no folder scans.
 
-- **736 notes** · active: 709 · archived: 1 · in-progress: 12 · inbox: 2 · log: 2 · owned: 1 · planned: 1 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 3
+- **810 notes** · active: 779 · archived: 1 · in-progress: 13 · inbox: 3 · log: 2 · owned: 1 · planned: 2 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 3 · unactive: 1
 - Status: `active` (current) · `in-progress` (open work) · `log` · `inbox` · `template` · `superseded`/`archived` (history — usually skip).
 
 ## (root)
 
 - `agent` · **AGENT** · active _#root_ — Short operating contract for generating and updating notes in this vault.
 - `readme` · **README** · active _#root_ — Front door to the ThornCloud Obsidian knowledge base — start at INDEX.md or Welcome.
+- `soc` · **SOC** · active _#(root)_ — • The short version: you already have the SIEM core.
+- `start-here` · **Start Here** · active _#(root)_ — This vault uses a Map → Index → Notes hierarchy.
 - `welcome` · **Welcome** · active _#root_ — This is the working knowledge base for ThornCloud: networks, devices, software, operating systems, and the setup notes that keep all of it running.
 
 ## 00 Inbox
 
 - `00-inbox-inbox-processing` · **Inbox Processing** · inbox _#inbox_ — Process rough notes from `00 Inbox` into the correct long-term location.
+- `00-inbox-test` · **test** · inbox _#inbox_ — The same IP address appears in:
 - `00-inbox-vr-brain-improvement-areas` · **vr-brain Improvement Areas** · inbox _#inbox_ — Where vr-brain has the most room to improve, from a review of the Architecture doc on 2026-07-24.
 
 ## 01 Maps
 
-- `01-maps-datasets-map` · **Datasets Map** · active _#maps_ — Use this note as the index for external datasets ingested into the vault as a documented knowledge layer (data dictionaries, provenance, load recipes).
-- `01-maps-devices-map` · **Devices Map** · active _#maps_ — Use this note as the index for hardware-specific notes.
-- `01-maps-hobbies-map` · **Hobbies Map** · active _#maps_ — Use this note as the index for personal-interest and maker documentation that sits alongside the professional/infra work.
-- `01-maps-improvements-map` · **Improvements Map** · active _#maps_ — Use this note as the index for unfinished work, cleanup, and follow-up items across the vault.
-- `01-maps-intelligence-map` · **Intelligence Map** · active _#maps_ — Use this note as the index for generated situational-awareness output — daily briefings and threat dossiers synthesized by vr-brain and the SIEM review loop.
-- `01-maps-network-map` · **Network Map** · active _#maps_ — Use this note as the index for firewall, routing, remote access, and serial workflows.
-- `01-maps-nixos-map` · **NixOS Map** · active _#maps_ — Use this note as the index for operating system and host configuration.
-- `01-maps-observability-map` · **Observability Map** · active _#maps_ — Use this note as the index for monitoring, dashboards, and security-telemetry documentation.
-- `01-maps-projects-map` · **Projects Map** · active _#maps_ — Use this note as the index for project-specific documentation.
+- `01-maps-datasets-map` · **Datasets Map** · active _#maps_ — Use this note as the index for curated datasets, data dictionaries, and analysis entry points.
+- `01-maps-devices-map` · **Devices Map** · active _#maps_ — Use this note as the index for hardware inventory, device configurations, and software stacks.
+- `01-maps-hobbies-map` · **Hobbies Map** · active _#maps_ — Use this note as the index for personal hobby projects, research, and references.
+- `01-maps-improvements-map` · **Improvements Map** · active _#maps_ — Use this note as the index for tracking and planning infrastructure, security, and workflow improvements.
+- `01-maps-intelligence-map` · **Intelligence Map** · active _#maps_ — Use this note as the index for threat intelligence briefings and dossiers.
+- `01-maps-network-map` · **Network Map** · active _#maps_ — Use this note as the index for network infrastructure, topology, and access.
+- `01-maps-nixos-map` · **NixOS Map** · active _#maps_ — Use this note as the index for the NixOS fleet: 28 hosts across desktop, infrastructure, security, and lab roles.
+- `01-maps-observability-map` · **Observability Map** · active _#maps_ — Use this note as the index for monitoring, logging, alerting, and SOC operations.
+- `01-maps-projects-map` · **Projects Map** · active _#maps_ — Use this note as the index for active and archived projects with links to their architecture and implementation notes.
 - `01-maps-reference-map` · **Reference Map** · active _#maps_ — Use this note as the index for reusable references, commands, and templates.
 - `01-maps-security-map` · **Security Map** · active _#maps_ — Use this note as the index for security work — both offensive methodology (reusable pentest methodology, per-tool and per-payload references, live HTB/CTF camp…
-- `01-maps-software-map` · **Software Map** · active _#maps_ — Use this note as the index for application-specific documentation.
+- `01-maps-software-map` · **Software Map** · active _#maps_ — Use this note as the index for software tools, configurations, and package management across devices.
 
 ## 02 Systems
 
@@ -42,7 +45,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `02-systems-nixos-host-firewall` · **NixOS - Host firewall** · active _#systems_ — Document the `firewall` host, composed in `modules/computers/firewall.nix`.
 - `02-systems-nixos-host-layout` · **NixOS - Host Layout** · active _#systems_ — Track how host-specific configuration is split across shared modules, per-host data, and one composition file per host.
 - `02-systems-nixos-host-mac` · **NixOS - Host mac** · active _#systems_ — Document the `mac` host, composed in `modules/computers/mac.nix`.
-- `02-systems-nixos-host-mitm` · **NixOS - Host mitm** · active _#systems_ — Document the `mitm` host, composed in `modules/computers/mitm.nix`.
+- `02-systems-nixos-host-mitm` · **NixOS - Host mitm** · unactive _#systems_ — Document the `mitm` host, composed in `modules/computers/mitm.nix`.
 - `02-systems-nixos-host-nixos` · **NixOS - Host nixos** · active _#systems_ — Document the `nixos` host, composed in `modules/computers/nixos.nix`.
 - `02-systems-nixos-host-proxmox-guest` · **NixOS - Host proxmox-guest** · active _#systems_ — Document the `proxmox-guest` host, composed in `modules/computers/proxmox-guest.nix`.
 - `02-systems-nixos-host-scout` · **NixOS - Host scout** · active _#systems_ — Document the `scout` host, composed in `modules/computers/scout.nix`.
@@ -51,43 +54,101 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `02-systems-nixos-host-vmware-test` · **NixOS - Host vmware-test** · active _#systems_ — Document the `vmware-test` host, composed in `modules/computers/vmware-test.nix`.
 - `02-systems-nixos-host-websites` · **NixOS - Host websites** · active _#systems_ — Document the `websites` host, composed in `modules/computers/websites.nix` — the production home of GuildedThorn.com.
 - `02-systems-nixos-hosts-overview` · **NixOS - Hosts Overview** · active _#systems_ — Provide a single summary of the host inventory in `ThornixOS` (`~/Documents/ThornixOS`, GitHub `GuildedThorn/ThornixOS`).
+- `02-systems-nixos-internal-mail-and-notifications` · **NixOS - Internal Mail and Notifications** · active _#systems_ — Document the internal-only Herald notification plane and Courier mail service, including boundaries, secrets, and routine checks.
 - `02-systems-nixos-rebuild-and-host-selection` · **NixOS - Rebuild and Host Selection** · active _#systems_ — Record how ThornixOS hosts get built and deployed now that the repo has moved to GitOps.
 - `02-systems-nixos-repository-layout` · **NixOS - Repository Layout** · active _#systems_ — Document how the `ThornixOS` repo is structured so it is easier to find shared modules, per-host config, and secrets.
 - `02-systems-nixos-secrets-strategy` · **NixOS - Secrets Strategy** · active _#systems_ — Capture the current secret-management approach in ThornixOS without copying sensitive values into the knowledge base.
 - `02-systems-nixos-shared-modules` · **NixOS - Shared Modules** · active _#systems_ — Summarize the reusable named modules under `modules/` that hosts compose from (see Repository Layout for how auto-loading works).
+- `02-systems-systems-index` · **Systems Index** · active _#reference_ — NixOS fleet management: flakes, hosts, modules, secrets, and operational procedures.
+- `02-systems-thornixos-audio-service` · **ThornixOS Audio Service** · active _#reference_ — ThornixOS audio service: PipeWire with WirePlumber, PulseAudio compatibility, rtkit real-time scheduling, pavucontrol.
+- `02-systems-thornixos-authentik-service` · **ThornixOS Authentik Service** · active _#reference_ — Authentik identity provider on identity host: PostgreSQL 16, custom Python 3.14 with Django package fixes, systemd hardening, first-boot secret generation, backup integration, Nginx TLS termination.
+- `02-systems-thornixos-bluetooth-service` · **ThornixOS Bluetooth Service** · active _#reference_ — Bluetooth on nixos: BlueZ with blueman, auto-enable, fast connect, experimental features, privacy=device, game controller support (hid-sony), uinput, blueman GUI.
+- `02-systems-thornixos-capture-card-service` · **ThornixOS Capture Card Service** · active _#reference_ — Elgato 4K Pro capture card preview service on nixos/viewfinder: PCIe card detection via udev, Hyprland headless output, mpv fullscreen preview, uaccess permissions.
+- `02-systems-thornixos-casebook-thehive` · **ThornixOS Casebook TheHive** · active _#reference_ — Casebook (TheHive) incident response on casebook host: Docker Compose (Cassandra 4.1, Elasticsearch 8.19, TheHive 5.7.3), SHA256-pinned, admin bootstrap, health checks, ACME cert.
+- `02-systems-thornixos-clamav-service` · **ThornixOS ClamAV Service** · active _#reference_ — ClamAV antivirus on nixos/scout: daemon + freshclam updater, signature database auto-update, manual scan via clamscan.
+- `02-systems-thornixos-codex-service` · **ThornixOS Codex Service** · active _#reference_ — Codex personal information stack on codex host: SearXNG private search, Miniflux RSS reader, RSS-Bridge (GitHub), custom news API with read-only Miniflux access, PostgreSQL 16, ACME certs, seed feeds.
+- `02-systems-thornixos-desktop-profiles` · **ThornixOS Desktop Profiles** · active _#reference_ — ThornixOS desktop profiles: 4 modules for desktop configuration.
+- `02-systems-thornixos-displaylink-service` · **ThornixOS DisplayLink Service** · active _#reference_ — DisplayLink dock support on nixos: evdi kernel module built against running kernel, DisplayLink Manager daemon built against same evdi, udev hotplug rules, GPU-accelerated rendering on Wayland/Hyprland.
+- `02-systems-thornixos-fingerprint-service` · **ThornixOS Fingerprint Service** · active _#reference_ — Fingerprint reader on scout (ThinkPad T15): fprintd with libfprint-2-tod1-vfs0090 driver, PAM integration for login/sudo.
+- `02-systems-thornixos-fleet-architecture` · **ThornixOS Fleet Architecture** · active _#reference_ — 36-host NixOS fleet with GitOps deployment, typed inventory, and service catalog — roles span PKI, inventory, IR, mail, personal info, edge firewall, CI, storage, notifications, endpoint response, identity, deception, automation, hypervisor, lab, DNS, workstation, threat intel, provisioning, templates, SIEM, password manager, capture card, web, discord bot, voice satellites.
+- `02-systems-thornixos-forgejo-service` · **ThornixOS Forgejo Service** · active _#reference_ — Forgejo (Git forge) on granite storage host: SQLite, behind nginx with ACME via forgejo host, shared cert for jellyfin/immich/*arr services, mail via courier.
+- `02-systems-thornixos-gitops-deployment` · **ThornixOS GitOps Deployment** · active _#reference_ — ThornixOS GitOps deployment: Hydra builds all 28 production host closures on main; Forge promotes to production branch only after all jobs succeed and closures are in Cachix; comin pulls production branch on each host. Validation hosts have deploy=false. All-or-nothing fleet promotion contract.
+- `02-systems-thornixos-graphics-profiles` · **ThornixOS Graphics Profiles** · active _#reference_ — ThornixOS graphics profiles: 3 modules for graphics configuration.
+- `02-systems-thornixos-greenbone-service` · **ThornixOS Greenbone Service** · active _#reference_ — Greenbone (OpenVAS/GVM) vulnerability scanner on sieve: Docker Compose stack from Greenbone Community Containers, 20+ services, Nginx TLS on 127.0.0.1:9443, feed sync, health checks.
+- `02-systems-thornixos-hardware-profiles` · **ThornixOS Hardware Profiles** · active _#reference_ — ThornixOS hardware profiles: 8 modules for hardware configuration.
+- `02-systems-thornixos-home-manager-modules-complete-index` · **ThornixOS Home Manager Modules - Complete Index** · active _#reference_ — Complete index of all 20 ThornixOS Home Manager modules with options and features.
+- `02-systems-thornixos-home-manager-services` · **ThornixOS Home Manager Services** · active _#reference_ — ThornixOS Home Manager modules: 21 user-space modules covering shell (zsh), editor (nixvim), terminal (ghostty), browser (firefox), WM (hyprland), chat (weechat/vesktop), mail (neomutt), AI coding (claude-code, opencode), and desktop theming (stylix, wallpaper, crt). All composed into `homeManager.modules.thorn` and wired via `nixos.modules.thorn-user`.
+- `02-systems-thornixos-hosts-complete-index` · **ThornixOS Hosts - Complete Index** · active _#reference_ — Complete index of all 31 ThornixOS host configurations with hardware, desktop, services, and per-host settings.
+- `02-systems-thornixos-immich-service` · **ThornixOS Immich Service** · active _#reference_ — Immich photo management on granite: Podman containers (PostgreSQL 18-vectorchord, Valkey, Immich server v3.1.0, ML), ZFS datasets on platter, Forgejo ACME cert, nginx reverse proxy.
+- `02-systems-thornixos-jellyfin-service` · **ThornixOS Jellyfin Service** · active _#reference_ — Jellyfin media server on granite: NixOS module, platter dataset, legacy path symlinks for TrueNAS migration, Forgejo ACME cert, nginx reverse proxy.
+- `02-systems-thornixos-keybase-service` · **ThornixOS Keybase Service** · active _#reference_ — Keybase on nixos: KBFS via services.kbfs.enable, systemd user services with keybase.slice, git-remote-keybase, GUI client, per-device provisioning.
+- `02-systems-thornixos-ksm-service` · **ThornixOS KSM Service** · active _#reference_ — KSM (Kernel Same-page Merging) on mac (Proxmox host): adaptive scan-time advisor, CPU quota, smart scan, per-VM memory deduplication.
+- `02-systems-thornixos-lure-opencanary` · **ThornixOS Lure OpenCanary** · active _#reference_ — Lure (OpenCanary) deception sensor on lure host: Docker container (thinkst/opencanary:0.9.8), host network, read-only rootfs, comprehensive service emulation (FTP, HTTP, SSH, MySQL, RDP, etc.), self-signed TLS, health API on port 9101.
+- `02-systems-thornixos-media-arr-stack` · **ThornixOS Media Arr Stack** · active _#reference_ — Media automation stack on granite: qBittorrent, Prowlarr, Sonarr, Radarr, Seerr, FlareSolverr (native), Byparr (container), shared platter storage, media group, Forgejo ACME cert.
+- `02-systems-thornixos-mongodb-service` · **ThornixOS MongoDB Service** · active _#reference_ — MongoDB on granite: Podman container (MongoDB 8.3.9), `platter` ZFS dataset for data, host networking on 172.16.25.4:27017, auth enabled.
+- `02-systems-thornixos-obs-service` · **ThornixOS OBS Service** · active _#reference_ — OBS Studio on nixos: v4l2loopback for virtual camera, plugins (wlrobs, background removal, pipewire audio, optional AMD VAAPI, gstreamer).
+- `02-systems-thornixos-ollama-service` · **ThornixOS Ollama Service** · active _#reference_ — Ollama LLM serving on nixos workstation: Preloaded models (llama3.2:3b, deepseek-r1:1.5b, qwen3:14b), single-model concurrency, Open WebUI, nginx gateway restricted to mitm/loom, GPU acceleration configurable.
+- `02-systems-thornixos-opencti-service` · **ThornixOS OpenCTI Service** · active _#reference_ — OpenCTI threat intelligence platform on oracle host: Docker Compose stack (Redis, Elasticsearch, MinIO, RabbitMQ, OpenCTI platform, 4 workers, 5 connectors), SHA256-pinned images, first-boot secret generation, health checks, ACME cert.
+- `02-systems-thornixos-platform-services` · **ThornixOS Platform Services** · active _#reference_ — ThornixOS platform & infrastructure service modules: CI/CD (Hydra/Forge), GitOps (comin), netboot (Pixie), provisioning (Proxmox), DNS (Technitium), object storage (SeaweedFS), backup (restic), mail (Stalwart), notifications (ntfy), automation (n8n), container orchestration.
+- `02-systems-thornixos-processor-profiles` · **ThornixOS Processor Profiles** · active _#reference_ — ThornixOS processor profiles: 2 modules for processor configuration.
+- `02-systems-thornixos-retroarch` · **ThornixOS RetroArch** · active _#reference_ — RetroArch emulation on nixos: Libretro cores (PCSX2, PCSX-ReARMed, Genesis Plus GX, Snes9x) symlinked to /etc/retroarch/cores, config points to core directory.
+- `02-systems-thornixos-sdr-service` · **ThornixOS SDR Service** · active _#reference_ — SDR (HackRF, RTL-SDR) on nixos: hardware.enable for hackrf and rtl-sdr, hackrf package for CLI tools.
+- `02-systems-thornixos-seaweedfs-service` · **ThornixOS SeaweedFS Service** · active _#reference_ — SeaweedFS S3-compatible object storage on truenas: filer + volume servers, per-host backup buckets, rclone off-site replication, used by restic backups, n8n workflows, Jellyfin transcoding cache.
+- `02-systems-thornixos-secrets-strategy` · **ThornixOS Secrets Strategy** · active _#reference_ — ThornixOS secrets management: sops-nix with age encryption, per-host secrets.yaml + shared telemetry-secrets.yaml, SSH host keys as age recipients, sops templates for config files, velociraptor client separate sops file, PKI via step-ca on anvil, ACME via thorncloud-acme, certs in /etc/ssl/certs.
+- `02-systems-thornixos-security-services` · **ThornixOS Security Services** · active _#reference_ — ThornixOS security service modules: 19 modules covering SIEM, endpoint response, vulnerability scanning, deception, PKI, secrets, network monitoring, host hardening, and engagement tooling.
+- `02-systems-thornixos-security-workflow-service` · **ThornixOS Security Workflow Service** · active _#reference_ — Security Workflow on loom: Grafana webhook relay → enriches critical alerts via Loki/Prometheus → creates TheHive cases via REST API, with OpenCTI indicator enrichment. Python relay service, loopback-only on port 9088, Prometheus scrape.
+- `02-systems-thornixos-services-complete-index` · **ThornixOS Services - Complete Index** · active _#reference_ — Complete index of all 61 ThornixOS service modules with options, services, packages, and host assignments.
+- `02-systems-thornixos-spicetify-service` · **ThornixOS Spicetify Service** · active _#reference_ — Spicetify (Spotify theming) on nixos: spicetify-nix input, extensions (adblock, hidePodcasts, shuffle+), custom apps (newReleases, ncsVisualizer), snippets (rotatingCoverart, pointer).
+- `02-systems-thornixos-ssh-service` · **ThornixOS SSH Service** · active _#reference_ — SSH hardening across fleet: key-only auth, no password/kbd-interactive, no firewall opening (handled per-host), root key-only on firewall.
+- `02-systems-thornixos-steam-service` · **ThornixOS Steam Service** · active _#reference_ — Steam on nixos: Steam with gamescope session, gamescope, gamemode, mangohud overlay, steam-hardware enable.
+- `02-systems-thornixos-suricata-ids` · **ThornixOS Suricata IDS** · active _#reference_ — Suricata IDS on websites/mitm: af-packet capture, EVE JSON to Loki via Alloy, NIC offload disabling, live ruleset reload, GeoIP enrichment, ET Open + abuse.ch rules, disabled rules for noise.
+- `02-systems-thornixos-tablet-service` · **ThornixOS Tablet Service** · active _#reference_ — Tablet support on nixos: uinput kernel module, OpenTabletDriver for Wacom/Huion drawing tablets.
+- `02-systems-thornixos-thehive-service` · **ThornixOS TheHive Service** · active _#reference_ — TheHive (Casebook) incident response on casebook host: Docker Compose (Cassandra 4.1, Elasticsearch 8.19, TheHive 5.7.3), SHA256-pinned, admin bootstrap replacing default password, health checks every 5min, ACME cert, IP-restricted nginx, backup with quiesce and integrity check.
+- `02-systems-thornixos-thornbot-service` · **ThornixOS ThornBot Service** · active _#reference_ — ThornBot Discord bot on thornbot host: Consumes guildedthorn-bot flake, sops-managed env, local RabbitMQ for GuestBookService, EPMD on 0.0.0.0:4369, MemoryDenyWriteExecute=false for .NET CoreCLR.
+- `02-systems-thornixos-thorncloud-acme` · **ThornixOS ThornCloud ACME** · active _#reference_ — ThornCloud ACME module: Internal ACME certificates from step-ca on anvil, 24-hour lifetime, hourly renewal with 5m jitter, HTTP-01 on port 80 (only from anvil), bootstrap migration for existing certs.
+- `02-systems-thornixos-vaultwarden-service` · **ThornixOS Vaultwarden Service** · active _#reference_ — Vaultwarden password manager on vault host: SQLite backend, admin token generated on first boot (argon2id hash), admin panel restricted to specific IPs, SQLite backup with integrity check.
+- `02-systems-thornixos-velociraptor-service` · **ThornixOS Velociraptor Service** · active _#reference_ — Velociraptor server on hound (endpoint response): v0.77.1 static binary, FileBaseDataStore, 10-year CA with 1-year certs reissued to 10yr, admin bootstrap, health checks, ACME cert, nginx reverse proxy with proxy_ssl_verify off.
+- `02-systems-thornixos-vmware-virtualization` · **ThornixOS VMware Virtualization** · active _#reference_ — VMware Workstation on nixos host: VMware Workstation Pro with macOS guests enabled, vmmon/vmnet kernel modules. VMware guest module for nested NixOS VMs.
+- `02-systems-thornixos-vr-service` · **ThornixOS VR Service** · active _#reference_ — VR/WiVRn OpenXR runtime on nixos: SteamVR integration, kernel patch for amdgpu cap_sys_nice, WiVRn service with autoStart, NIXOS_OZONE_WL=1 for Wayland, Steam CEF fixes.
+- `02-systems-thornixos-zeek-service` · **ThornixOS Zeek Service** · active _#reference_ — Zeek network sensor on firewall/mitm: passive monitoring, JSON logs, Community ID for Suricata correlation, TLS trust anchor for private CA, topology exporter to Prometheus, Alloy to Loki with GeoIP.
 
 ## 03 Devices
 
+- `03-devices-04-software-ai-coding-tools` · **AI Coding Tools** · active _#software_ — Document which AI coding tools are actually in use across the fleet, since they show up scattered as package references with no home of their own.
+- `03-devices-arris-bgw210-700-root-and-openwrt-research` · **Arris BGW210-700 Root and OpenWrt Research** · active _#devices_ — Assessment of BGW210-700 root access, certificate extraction, and why the exploit does not provide an OpenWrt installation path.
+- `03-devices-cudy-lt700-openwrt-research` · **Cudy LT700 OpenWrt Research** · in-progress _#devices_ — Indoor Cudy LT700 R32 OpenWrt support assessment, stock-firmware forensics, unsafe image findings, and safe port-development plan.
+- `03-devices-devices-index` · **Devices Index** · active _#reference_ — Hardware inventory, device-specific research, and software stacks across the homelab and workstations.
 - `03-devices-docks-and-displays` · **Docks and Displays** · active _#devices_ — Document DisplayLink dock/monitor handling across the fleet.
+- `03-devices-04-software-firefox` · **Firefox** · active _#software_ — Document the Firefox setup declared in `modules/home-manager/firefox.nix`.
+- `03-devices-04-software-ghosttty` · **GhostTTY** · active _#software_ — Document the Ghostty terminal setup declared in `modules/home-manager/ghostty.nix`.
+- `03-devices-04-software-glance` · **Glance** · active _#software_ — Document the Glance dashboard setup, managed by `modules/users/thorn-glance.nix` in `ThornixOS`.
+- `03-devices-granite` · **granite** · active _#devices_ — `granite` host (172.16.25.4): NixOS storage host running `platter` ZFS pool, NFS exports. Services: Jellyfin, MongoDB, Immich, SeaweedFS, Media Arr stack as Podman containers. No TrueNAS.
 - `03-devices-hp-mini-pc` · **HP Mini PC** · active _#devices_ — Service host for NGINX reverse proxying, internal web services, DNS, and supporting network infrastructure workloads.
-- `03-devices-mac-pro-5-1` · **Mac Pro 5,1** · active _#devices_ — Development and staging/testing host.
+- `03-devices-mac-pro-5-1` · **Mac Pro 5,1** · active _#devices_ — Mac Pro 5,1 NixOS and Proxmox hypervisor hosting the websites and SOC virtual machines on ThornCloud OPT1.
 - `03-devices-main-pc` · **Main PC** · active _#devices_ — Primary workstation for software development, VMware-based development VMs, finance, gaming, and general desktop use.
-- `03-devices-pfsense-router` · **pfSense Router** · active _#devices_ — Primary edge router and firewall for ThornCloud, handling WAN connectivity, internal network segmentation, firewalling, and OpenVPN access.
+- `03-devices-04-software-matcha` · **Matcha** · active _#software_ — Track the Matcha terminal email client setup, managed by the `thorn.programs.matcha` Home Manager module (`modules/home-manager/matcha.nix` in `ThornixOS`).
+- `03-devices-nixos-edge-firewall` · **NixOS Edge Firewall** · active _#devices_ — ThornixOS edge firewall host: NixOS server at 172.16.25.1 running thorn-headless with Suricata IDS, manual nftables firewall, WireGuard/OpenVPN, and hardware monitoring.
+- `03-devices-04-software-nixvim` · **NixVim** · active _#software_ — Track the NixVim setup managed by `modules/home-manager/nixvim/` in `ThornixOS` — since split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymap…
+- `03-devices-04-software-obsidian` · **Obsidian** · active _#software_ — Track plugins, sync decisions, workflow habits, and vault conventions for this knowledge base itself.
+- `03-devices-04-software-shell-environment` · **Shell Environment** · active _#software_ — Document the shared shell/CLI tooling declared in `modules/home-manager/base.nix`, previously only mentioned in passing from other notes.
+- `03-devices-04-software-software-index` · **Software Index** · active _#reference_ — Installed software, package versions, and configuration notes across all managed devices.
 - `03-devices-thinkpad-t15` · **ThinkPad T15** · active _#devices_ — Remote network management, software development, and personal finance.
-- `03-devices-truenas` · **TrueNAS** · active _#devices_ — Document the TrueNAS box, referenced across `ThornixOS` but not previously captured as its own device note.
+- `03-devices-truenas` · **TrueNAS** · active _#devices_ — TrueNAS has been completely removed. The `granite` host (172.16.25.4) now runs NixOS directly managing the `platter` ZFS pool, NFS exports, and all services as Podman containers.
+- `03-devices-04-software-typst` · **Typst** · planned _#software_ — Typst markup-based typesetting system and its typst.app web editor — a candidate tool, not yet declared in ThornixOS.
 - `03-devices-usb-serial-adapters` · **USB Serial Adapters** · active _#devices_ — Track chipsets, cable types, pinouts, and adapter-specific quirks.
-
-## 04 Software
-
-- `04-software-ai-coding-tools` · **AI Coding Tools** · active _#software_ — Document which AI coding tools are actually in use across the fleet, since they show up scattered as package references with no home of their own.
-- `04-software-firefox` · **Firefox** · active _#software_ — Document the Firefox setup declared in `modules/home-manager/firefox.nix`.
-- `04-software-ghosttty` · **GhostTTY** · active _#software_ — Document the Ghostty terminal setup declared in `modules/home-manager/ghostty.nix`.
-- `04-software-glance` · **Glance** · active _#software_ — Document the Glance dashboard setup, managed by `modules/users/thorn-glance.nix` in `ThornixOS`.
-- `04-software-matcha` · **Matcha** · active _#software_ — Track the Matcha terminal email client setup, managed by the `thorn.programs.matcha` Home Manager module (`modules/home-manager/matcha.nix` in `ThornixOS`).
-- `04-software-nixvim` · **NixVim** · active _#software_ — Track the NixVim setup managed by `modules/home-manager/nixvim/` in `ThornixOS` — since split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymap…
-- `04-software-obsidian` · **Obsidian** · active _#software_ — Track plugins, sync decisions, workflow habits, and vault conventions for this knowledge base itself.
-- `04-software-shell-environment` · **Shell Environment** · active _#software_ — Document the shared shell/CLI tooling declared in `modules/home-manager/base.nix`, previously only mentioned in passing from other notes.
-- `04-software-typst` · **Typst** · planned _#software_ — Typst markup-based typesetting system and its typst.app web editor — a candidate tool, not yet declared in ThornixOS.
-- `04-software-vesktop` · **Vesktop** · active _#software_ — Document the Vesktop (Discord client) setup declared in `modules/home-manager/vesktop.nix`.
-- `04-software-weechat` · **WeeChat** · active _#software_ — Track the WeeChat IRC client setup, managed by the `thorn.programs.weechat` Home Manager module (`modules/home-manager/weechat.nix` in `ThornixOS`).
-- `04-software-yazi` · **Yazi** · active _#software_ — Document the Yazi (terminal file manager) setup declared in `modules/home-manager/base.nix`.
+- `03-devices-04-software-vesktop` · **Vesktop** · active _#software_ — Document the Vesktop (Discord client) setup declared in `modules/home-manager/vesktop.nix`.
+- `03-devices-04-software-weechat` · **WeeChat** · active _#software_ — Track the WeeChat IRC client setup, managed by the `thorn.programs.weechat` Home Manager module (`modules/home-manager/weechat.nix` in `ThornixOS`).
+- `03-devices-04-software-yazi` · **Yazi** · active _#software_ — Document the Yazi (terminal file manager) setup declared in `modules/home-manager/base.nix`.
 
 ## 05 Network
 
 - `05-network-dns` · **DNS** · active _#network_ — Document DNS design, upstream resolvers, local DNS services, and host-specific resolution behavior across ThornCloud.
-- `05-network-firewall-mitm` · **Firewall - mitm** · active _#network_ — Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud pfSense edge router.
-- `05-network-firewall-pfsense` · **Firewall - pfSense** · active _#network_ — Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud pfSense edge router.
-- `05-network-host-ip-inventory` · **Host & IP Inventory** · active _#network_ — Single source of truth for ThornCloud subnets, pfSense interfaces, host IPs, and service endpoints.
+- `05-network-firewall-mitm` · **Firewall - mitm** · active _#network_ — Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud NixOS edge firewall router.
+- `05-network-host-26-ip-inventory` · **Host %26 IP Inventory** · active _#network_
+- `05-network-host-ip-inventory` · **Host & IP Inventory** · active _#network_ — Single source of truth for ThornCloud subnets, firewall interfaces, host IPs, and service endpoints.
+- `05-network-network-index` · **Network Index** · active _#reference_ — Physical and logical network topology, VLANs, routing, VPN, and access infrastructure.
+- `05-network-nixos-edge-firewall` · **NixOS Edge Firewall** · active _#network_ — NixOS edge firewall policy: interface separation, nftables rules, Suricata IDS, WireGuard/OpenVPN, inter-zone routing, and validation procedures for the ThornCloud firewall host.
+- `05-network-physical-topology` · **Physical Topology** · active _#network_ — Physical ThornCloud network layout from the NixOS edge firewall through the LAN and OPT1 switches to hosts and Proxmox guests.
 - `05-network-remote-recovery` · **Remote Recovery** · active _#network_ — Document how to recover access to ThornCloud systems when normal desktop, web, or service access breaks.
 - `05-network-routing` · **Routing** · active _#network_ — Document how traffic moves between WAN, LAN, internal subnets, VPN clients, and special-purpose hosts.
 - `05-network-serial-console-setup` · **Serial Console Setup** · active _#network_ — Document adapters, wiring, baud rates, terminal settings, and recovery workflows.
@@ -252,7 +313,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-godot-engine-architecture-and-patterns` · **Godot Engine Architecture and Patterns** · active _#reference_ — General Godot 4 engine architecture — scene tree vs ECS, signals, autoloads, Resources, GDScript vs C#, groups, performance patterns, gameplay state machines.
 - `06-reference-godot-input-handling-and-keybind-design` · **Godot Input Handling and Keybind Design** · active _#reference_ — Godot's InputMap/Action system vs raw keycode checks, retrofit path, and keybind UX conventions for UI-heavy spatial tools like vr-brain.
 - `06-reference-godot-ui-architecture-and-control-nodes` · **Godot UI Architecture and Control Nodes** · active _#reference_ — Professional Godot 4 UI development — Control layout/anchors/containers, the Theme/StyleBox system, focus navigation, and MVVM-style decoupling from game state.
-- `06-reference-google-earth-3d-photogrammetry-api-kh-google-com` · **Google Earth 3D Photogrammetry API (kh.google.com)** · active _#reference_ — Scoping reference for a possible high-fidelity terrain/building-mesh source for the Earth - Geo Engine Rewrite, from retroplasma/earth-reverse-engineering (arc…
+- `06-reference-google-earth-3d-photogrammetry-api-kh-google-com` · **Google Earth 3D Photogrammetry API (kh.google.com)** · active _#reference_ — Scoping reference for a possible high-fidelity terrain/building-mesh source for the 07 Projects/vr-brain/Earth - Geo Engine Rewrite, from retroplasma/earth-rev…
 - `06-reference-engineering-systems-distributed-google-file-system` · **google-file-system** · active _#reference_ — GFS is a distributed file system designed for large files, sequential workloads, chunk replication, and commodity-machine failure.
 - `06-reference-3d-mapping-platforms-google-maps-platform-photorealistic-3d-tiles` · **google-maps-platform-photorealistic-3d-tiles** · active _#reference_ — Google Maps Platform Photorealistic 3D Tiles exposes Google's textured 3D real-world mesh through the Map Tiles API for compatible 3D Tiles renderers.
 - `06-reference-engineering-systems-distributed-gossip-protocols` · **gossip-protocols** · active _#reference_ — Gossip protocols disseminate information and detect membership by randomized periodic peer-to-peer exchange resembling epidemic spread.
@@ -498,7 +559,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-graphics-vr-compute-vr-frame-pacing-and-latency` · **vr-frame-pacing-and-latency** · active _#reference_ — VR comfort depends on predictable frame timing, low motion-to-photon latency, reprojection behavior, and avoiding sensor/visual mismatch.
 - `06-reference-engineering-graphics-vr-compute-vulkan-explicit-api` · **vulkan-explicit-api** · active _#reference_ — Khronos's low-overhead, explicit graphics and compute API with manual memory, synchronization, and command buffers.
 - `06-reference-engineering-networking-protocols-vxlan` · **vxlan** · active _#reference_ — A MAC-in-UDP encapsulation that stretches Layer 2 segments across Layer 3 fabrics using a 24-bit VNI for tenant isolation.
-- `06-reference-engineering-observability-sre-w3c-trace-context` · **w3c-trace-context** · active _#reference_ — W3C recommendation standardizing traceparent and tracestate HTTP headers so trace context propagates across vendors.
+- `06-reference-engineering-software-architecture-w3c-trace-context` · **w3c-trace-context** · active _#reference_ — W3C recommendation standardizing traceparent and tracestate HTTP headers so trace context propagates across vendors.
 - `06-reference-engineering-networking-protocols-websockets-and-server-sent-events` · **websockets-and-server-sent-events** · active _#reference_ — WebSockets and SSE keep long-lived application connections open for realtime updates, with different bidirectionality and infrastructure tradeoffs.
 - `06-reference-engineering-networking-protocols-wireguard` · **wireguard** · active _#reference_ — Minimal, opinionated VPN using Curve25519 keys and the Noise handshake to build fast, stateless-feeling encrypted tunnels.
 - `06-reference-engineering-ai-ml-systems-word2vec-embeddings` · **word2vec-embeddings** · active _#reference_ — Shallow neural models learning dense word vectors from context, capturing semantic and syntactic regularities.
@@ -515,6 +576,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `07-projects-guildedthorn-com-guildedthorn-com-deployment` · **GuildedThorn.com - Deployment** · active _#projects_ — Document how GuildedThorn.com is developed, built, containerized, and actually deployed in production.
 - `07-projects-guildedthorn-com-guildedthorn-com-frontend` · **GuildedThorn.com - Frontend** · active _#projects_ — Describe the React/Vite frontend for GuildedThorn.com.
 - `07-projects-guildedthorn-com-guildedthorn-com-overview` · **GuildedThorn.com - Overview** · active _#projects_ — Document the architecture, runtime dependencies, and deployment shape of the `GuildedThorn.com` project, now checked out at `~/Documents/GuildedThorn.com` (mov…
+- `07-projects-projects-index` · **Projects Index** · active _#reference_ — Active and archived projects: codebases, research, and deliverables with cross-links to relevant maps.
 - `07-projects-skydestroyer-skydestroyer-overview` · **SkyDestroyer - Overview** · active _#projects_ — Document the architecture, runtime dependencies, and current status of the `SkyDestroyer` project.
 - `07-projects-surround-panner-surround-panner-overview` · **surround-panner - Overview** · active _#projects_ — Document the `surround-panner` project and its relationship to the `mixxx-surround-fork` experiment.
 - `07-projects-thornbot-thornbot-overview` · **ThornBot - Overview** · active _#projects_ — Document the architecture and deployment shape of the `ThornBot` project.
@@ -523,19 +585,22 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `07-projects-vr-brain-vr-brain-engineering-run-through-2026-07-26` · **vr-brain - Engineering Run Through 2026-07-26** · active _#project_ — Engineering record for the two-session vr-brain overhaul through 2026-07-26, covering the intelligence ledger, spatial workspace, Earth precision renderer, runtime diagnostics, debugging decisions, verification, and remaining work.
 - `07-projects-vr-brain-vr-brain-ground-up-plugin-rewrite-2026-07-27` · **vr-brain - Ground-Up Plugin Rewrite 2026-07-27** · active _#project_ — Ground-up plugin-first rewrite of vr-brain from a fresh vr-base clone, including the WGS 84 Earth pipeline, spatial knowledge constellation, knowledge and intelligence cores, private agent gateway, and credited Touchstone and Intellio adapters.
 - `07-projects-vr-brain-vr-brain-ontology-design-reference` · **vr-brain - Ontology Design Reference** · reference _#projects_ — Palantir Foundry Ontology concepts to consider for a later, plugin-owned semantic operations layer in the vr-brain rewrite.
-- `07-projects-vr-brain-vr-brain-overview` · **vr-brain - Overview** · active _#projects_ — Document the architecture and current state of `vr-brain`, the VR knowledge-constellation app that renders this vault in a headset.
+- `07-projects-vr-brain-vr-brain-overview` · **vr-brain - Overview** · active _#projects_ — Track Celestial, the plugin-first successor to `vr-brain`, and its path to a verified desktop/OpenXR release.
+- `07-projects-vr-brain-vr-brain-pulse-log` · **vr-brain - Pulse Log** · active _#projects_ — Evidence-backed Pulse execution log for vr-brain.
 
 ## 08 Improvements
 
 - `08-improvements-backup-and-dr-strategy` · **Backup and DR Strategy** · in-progress _#improvements_ — Fleet backup and disaster-recovery posture: observability data is backed up, application state isn't, and the NAS is both primary storage and the only target.
+- `08-improvements-external-mail-delivery` · **External Mail Delivery** · planned _#improvements_ — Plan a future public outbound-mail bridge for Courier without exposing the current internal Herald and Stalwart services.
+- `08-improvements-firewall-follow-up` · **Firewall Follow-Up** · in-progress _#improvements_ — Track the remaining documentation and cleanup work for the NixOS Edge Firewall.
 - `08-improvements-guildedthorn-com-follow-up` · **GuildedThorn.com Follow-Up** · in-progress _#improvements_ — Track concrete technical and documentation follow-up items discovered while reading the `GuildedThorn.com` repo, now checked out at `~/Documents/GuildedThorn.c…
 - `08-improvements-homelab-roadmap` · **Homelab Roadmap** · in-progress _#improvements_ — Collect planned homelab infrastructure work that doesn't yet warrant its own dedicated note — bigger items graduate out of here once there's real config to doc…
 - `08-improvements-ideas-backlog` · **Ideas Backlog** · log _#improvements_ — A single brainstorm of things this vault will likely grow into, based on everything documented so far — a starting point to accept, reject, or reprioritize, no…
+- `08-improvements-improvements-index` · **Improvements Index** · active _#reference_ — Tracking and planning for infrastructure, security, and workflow improvements across the fleet.
 - `08-improvements-improvements-tracker` · **Improvements Tracker** · in-progress _#improvements_ — Use this note as the index for things that still need work, cleanup, or completion.
 - `08-improvements-main-pc-follow-up` · **Main PC Follow-Up** · in-progress _#improvements_ — Track unfinished device and host documentation for the main workstation.
 - `08-improvements-network-improvements` · **Network Improvements** · in-progress _#improvements_ — Track unfinished network work across routing, firewalling, DNS, remote access, and documentation.
 - `08-improvements-nixos-improvements` · **NixOS Improvements** · in-progress _#improvements_ — Track unfinished work around host config, secrets, deployment flow, and documentation for `ThornixOS`.
-- `08-improvements-pfsense-follow-up` · **pfSense Follow-Up** · in-progress _#improvements_ — Track the remaining documentation and cleanup work for the pfSense router.
 - `08-improvements-project-improvements` · **Project Improvements** · in-progress _#improvements_ — Track unfinished work across applications and websites documented in the vault.
 - `08-improvements-siem-soc-rollout` · **SIEM-SOC Rollout** · in-progress _#improvements_ — Track the rollout of the SIEM/SOC capability — built natively in the `ThornixOS` flake, deployed via `comin` GitOps like everything else (design in SIEM and SO…
 - `08-improvements-thinkpad-t15-follow-up` · **ThinkPad T15 Follow-Up** · in-progress _#improvements_ — Track unfinished device and host documentation for the ThinkPad T15.
@@ -620,18 +685,20 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `11-security-crypto-ransomware-hash-cracking-and-password-storage` · **hash-cracking-and-password-storage** · active _#security_ — Password security depends on slow, salted password hashing, strong user choices, MFA, and rapid credential rotation after exposure.
 - `11-security-tools-hashcat-john` · **hashcat-john** · active _#security_ — hashcat & john — offline cracking modes, rules, *2john extractors, mask attacks.
 - `11-security-exploit-dev-heap-exploitation` · **heap-exploitation** · active _#security_ — glibc/ptmalloc heap exploitation corrupts chunk metadata (bin fd/bk pointers) via overflow, UAF, or double-free to gain arbitrary allocation and arbitrary write.
-- `11-security-htb-bedsides-htb-bedsides-01-nmap` · **HTB Bedsides · 01 · Nmap service scan** · active _#htb_ — Command: `nmap -sC -sV -Pn 10.129.66.223`
-- `11-security-htb-bedsides-htb-bedsides-02-web-80` · **HTB Bedsides · 02 · Web root (port 80)** · active _#htb_ — Curl with `--resolve bedside.htb:80:10.129.66.223` (host file is read-only on this NixOS box; `--resolve`/`-H Host:` used throughout).
-- `11-security-htb-bedsides-htb-bedsides-03-fuzzing` · **HTB Bedsides · 03 · Vhost fuzzing** · active _#htb_ — Box is a minimal nix-shell: no ffuf/gobuster/feroxbuster and no local wordlists.
-- `11-security-htb-bedsides-htb-bedsides-04-research-vhost` · **HTB Bedsides · 04 · research.bedside.htb upload portal** · active _#htb_ — 1.
-- `11-security-htb-bedsides-htb-bedsides-05-upload-probe` · **HTB Bedsides · 05 · Upload behaviour + /uploads/ path** · active _#htb_ — Files are both written server-side and retrievable by name.
-- `11-security-htb-bedsides-htb-bedsides-06-zip-symlink` · **HTB Bedsides · 06 · Zip-symlink extraction test** · active _#htb_ — The synchronous upload does not extract.
-- `11-security-htb-bedsides-htb-bedsides-07-conversion` · **HTB Bedsides · 07 · Traversal + conversion behaviour** · active _#htb_ — The advertised "conversion / archive / AI-training" processing is not triggered synchronously by upload, and not by a fast cron.
-- `11-security-htb-bedsides-htb-bedsides-08-pdfminer-cve` · **HTB Bedsides · 08 · Foothold vuln = CVE-2025-64512 (pdfminer.six pickle RCE)** · active _#htb_ — Double insecure-deserialization chain: pdfminer pickle RCE → shell in a processing container; a second deserialization bug on another service → root on the hos…
-- `11-security-htb-bedsides-htb-bedsides-09-exploit-build` · **HTB Bedsides · 09 · Exploit build (pdfminer pickle RCE)** · active _#htb_ — 1.
-- `11-security-htb-bedsides-htb-bedsides-10-root` · **HTB Bedsides · 10 · Root (esm.sh/x LFI → dev SSH key → torch pickle RCE)** · active _#htb_ — Picks up from htb-bedsides-09-exploit-build: shell as `datawrangler` inside
-- `11-security-htb-cobblestone-htb-cobblestone-index` · **htb-cobblestone-index** · in-progress _#security_ — HTB Cobblestone engagement log — custom PHP app suite (Billy 1.9.2), vote SSRF/XSS reviewer lead.
-- `11-security-htb-bedsides-htb-bedsides-index` · **HTB: Bedsides — Campaign Index** · rooted _#htb_ — Step-by-step log of an authorized Hack The Box engagement.
+- `11-security-htb-htb-bedsides-htb-bedsides-01-nmap` · **HTB Bedsides · 01 · Nmap service scan** · active _#htb_ — Command: `nmap -sC -sV -Pn 10.129.66.223`
+- `11-security-htb-htb-bedsides-htb-bedsides-02-web-80` · **HTB Bedsides · 02 · Web root (port 80)** · active _#htb_ — Curl with `--resolve bedside.htb:80:10.129.66.223` (host file is read-only on this NixOS box; `--resolve`/`-H Host:` used throughout).
+- `11-security-htb-htb-bedsides-htb-bedsides-03-fuzzing` · **HTB Bedsides · 03 · Vhost fuzzing** · active _#htb_ — Box is a minimal nix-shell: no ffuf/gobuster/feroxbuster and no local wordlists.
+- `11-security-htb-htb-bedsides-htb-bedsides-04-research-vhost` · **HTB Bedsides · 04 · research.bedside.htb upload portal** · active _#htb_ — 1.
+- `11-security-htb-htb-bedsides-htb-bedsides-05-upload-probe` · **HTB Bedsides · 05 · Upload behaviour + /uploads/ path** · active _#htb_ — Files are both written server-side and retrievable by name.
+- `11-security-htb-htb-bedsides-htb-bedsides-06-zip-symlink` · **HTB Bedsides · 06 · Zip-symlink extraction test** · active _#htb_ — The synchronous upload does not extract.
+- `11-security-htb-htb-bedsides-htb-bedsides-07-conversion` · **HTB Bedsides · 07 · Traversal + conversion behaviour** · active _#htb_ — The advertised "conversion / archive / AI-training" processing is not triggered synchronously by upload, and not by a fast cron.
+- `11-security-htb-htb-bedsides-htb-bedsides-08-pdfminer-cve` · **HTB Bedsides · 08 · Foothold vuln = CVE-2025-64512 (pdfminer.six pickle RCE)** · active _#htb_ — Double insecure-deserialization chain: pdfminer pickle RCE → shell in a processing container; a second deserialization bug on another service → root on the hos…
+- `11-security-htb-htb-bedsides-htb-bedsides-09-exploit-build` · **HTB Bedsides · 09 · Exploit build (pdfminer pickle RCE)** · active _#htb_ — 1.
+- `11-security-htb-htb-bedsides-htb-bedsides-10-root` · **HTB Bedsides · 10 · Root (esm.sh/x LFI → dev SSH key → torch pickle RCE)** · active _#htb_ — Picks up from htb-bedsides-09-exploit-build: shell as `datawrangler` inside
+- `11-security-htb-htb-cap-htb-cap-index` · **htb-cap-index** · active _#security_ — Name: cap
+- `11-security-htb-htb-cobblestone-htb-cobblestone-index` · **htb-cobblestone-index** · in-progress _#security_ — HTB Cobblestone engagement log — custom PHP app suite (Billy 1.9.2), vote SSRF/XSS reviewer lead.
+- `11-security-htb-htb-management-htb-management-index` · **htb-management-index** · active _#security_ — Name: management
+- `11-security-htb-htb-bedsides-htb-bedsides-index` · **HTB: Bedsides — Campaign Index** · rooted _#htb_ — Step-by-step log of an authorized Hack The Box engagement.
 - `11-security-web-advanced-http-host-header-attacks` · **http-host-header-attacks** · active _#security_ — Abusing the Host and forwarding headers to poison links, bypass auth, or reach virtual-host routing flaws.
 - `11-security-web-advanced-http-parameter-pollution` · **http-parameter-pollution** · active _#security_ — Supplying duplicate parameters to exploit inconsistent parsing between application layers and WAFs.
 - `11-security-web-advanced-http-request-smuggling` · **http-request-smuggling** · active _#security_ — Desynchronizing how chained HTTP servers parse request boundaries so an attacker-controlled prefix is smuggled onto the next user's request, enabling credential capture, cache poisoning, and control bypass.
@@ -697,6 +764,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `11-security-techniques-persistence-patterns` · **persistence-patterns** · active _#security_ — Persistence techniques preserve adversary access across reboots, credential changes, remediation attempts, and service restarts.
 - `11-security-playbook-pivoting-tunneling` · **pivoting-tunneling** · active _#security_ — Pivoting & tunneling — reach internal hosts/ports through a foothold with SSH, chisel, ligolo, proxychains.
 - `11-security-dfir-detection-plaso-super-timeline` · **plaso-super-timeline** · active _#security_ — Plaso (log2timeline) aggregates artifacts from disk and logs into a unified super timeline for forensic sequencing.
+- `11-security-playbook-playbook-standard` · **playbook-standard** · active _#security_ — House standard for writing pentest playbook notes and per-box HTB engagement notes — layout, frontmatter, step-note decomposition, evidence, and secret handling.
 - `11-security-techniques-powershell-obfuscation-execution` · **powershell-obfuscation-execution** · active _#security_ — Executing offensive PowerShell with encoding, string mangling, and download cradles to defeat signatures and logging.
 - `11-security-techniques-process-hollowing` · **process-hollowing** · active _#security_ — Creating a suspended benign process, unmapping its image, and replacing it with malicious code to masquerade execution.
 - `11-security-techniques-process-injection` · **process-injection** · active _#security_ — Process injection hides execution inside another process to evade process-based defenses or inherit access from the target process.
@@ -764,7 +832,6 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `11-security-dfir-detection-yara-pattern-matching` · **yara-pattern-matching** · active _#security_ — YARA is a rule language for identifying and classifying malware and files by textual and binary pattern signatures.
 - `11-security-reversing-yara-rule-writing` · **yara-rule-writing** · active _#security_ — YARA rules describe malware or file traits with strings, byte patterns, modules, metadata, and boolean conditions.
 - `11-security-dfir-detection-zeek-network-monitor` · **zeek-network-monitor** · active _#security_ — Zeek observes network traffic and produces rich structured logs and scriptable events for hunting and forensics.
-- `11-security-zero-trust-architecture-nist` · **zero-trust-architecture-nist** · active _#reference_ — NIST zero trust architecture shifts access control from implicit network trust to explicit identity, device, policy, and resource-centered decisions.
 
 ## 12 Datasets
 
@@ -772,10 +839,12 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `12-datasets-ai-agent-cybersecurity-2026-autonomous-systems-tables` · **Autonomous Systems Tables** · active _#datasets_ — Data dictionary for the autonomous-systems attack tables (autonomous vehicles, robotics) in the AI Agent Cybersecurity 2026 dataset.
 - `12-datasets-ai-agent-cybersecurity-2026-core-tables` · **Core Tables** · active _#datasets_ — Data dictionary for the four curated core reference tables (attack taxonomy, framework inventory, core threat catalog, MITRE crosswalk) in the AI Agent Cybersecurity 2026 dataset.
 - `12-datasets-ai-agent-cybersecurity-2026-dataset-index` · **Dataset Index** · active _#datasets_ — Overview and index of the Kaggle AI Agent Cybersecurity Dataset 2026 — 22 CSVs across 6 categories covering AI-agent, LLM, MCP, and autonomous-system security. Provenance, structure, caveats, and how to load.
+- `12-datasets-datasets-index` · **Datasets Index** · active _#reference_ — Curated datasets with provenance, schemas, and analysis notebooks for research and ML.
 - `12-datasets-ai-agent-cybersecurity-2026-defenses-tables` · **Defenses Tables** · active _#datasets_ — Data dictionary for the defensive tables (defense mechanisms, security benchmarks, incident-response playbooks) in the AI Agent Cybersecurity 2026 dataset.
 - `12-datasets-ai-agent-cybersecurity-2026-threat-intelligence-feeds` · **Threat Intelligence Feeds** · active _#datasets_ — Data dictionary for the threat-intelligence feeds (HuggingFace prompt injections, AlienVault OTX pulses/indicators) in the AI Agent Cybersecurity 2026 dataset — the largest tables, ~21k rows.
-- `12-datasets-ai-agent-cybersecurity-2026-vulnerability-feeds` · **Vulnerability Feeds** · active _#datasets_ — Data dictionary for the vulnerability feeds (CISA KEV, NVD AI CVEs, and the enriched NVD variant) in the AI Agent Cybersecurity 2026 dataset.
 - `12-datasets-truenas-storage-capture-2026-08-01` · **TrueNAS Storage Capture 2026-08-01** · active _#datasets_ — Raw capture of the TrueNAS box's pool / dataset / snapshot / scrub / replication state, taken 2026-08-01 over SSH. Evidence behind the TrueNAS device note's Storage section.
+- `12-datasets-ai-agent-cybersecurity-2026-vulnerability-feeds` · **Vulnerability Feeds** · active _#datasets_ — Data dictionary for the vulnerability feeds (CISA KEV, NVD AI CVEs, and the enriched NVD variant) in the AI Agent Cybersecurity 2026 dataset.
+- `12-datasets-zero-trust-architecture-nist` · **zero-trust-architecture-nist** · active _#reference_ — NIST zero trust architecture shifts access control from implicit network trust to explicit identity, device, policy, and resource-centered decisions.
 
 ## 90 Templates
 
@@ -798,3 +867,4 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `vr-brain-briefings-2026-07-22` · **2026-07-22** · log _#briefing_ — Quiet, healthy constellation.
 - `vr-brain-briefings-2026-07-23` · **2026-07-23** · active _#vr-brain_ — A busy day: a whole new security wing lit up, and vr-brain itself grew a sky.
 - `vr-brain-briefings-2026-07-24` · **2026-07-24** · active _#vr-brain_ — vr-brain - Overview · vr-brain - Architecture · Host nixos
+- `vr-brain-captures-20260814-153930-bash` · **Capture - bash** · active _#vr-brain_ — !20260814-153930-bash.png

@@ -34,5 +34,5 @@ NSA's open-source software reverse-engineering suite. Free alternative to IDA â€
 
 ## Related
 
-- [Ghidra tool index](kb://11-security-tools-tools-index)
-- [Malware Analysis Workflow](kb://11-security-malware-analysis-malware-analysis-workflow)
+- [[11 Security/tools/tools-index|Ghidra tool index]]
+- [[11 Security/malware-analysis/malware-analysis-workflow|Malware Analysis Workflow]]

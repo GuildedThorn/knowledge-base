@@ -34,6 +34,6 @@ io_uring is a Linux-specific asynchronous I/O API built around submission and co
 
 ## Related
 
-- [Linux, Nix, and Systems - Index](kb://06-reference-engineering-linux-nix-systems-linux-nix-systems-index)
-- [Linux Processes, Signals, and exec](kb://06-reference-engineering-linux-nix-systems-linux-processes-signals-and-exec)
-- [Linux Filesystems, VFS, and Permissions](kb://06-reference-engineering-linux-nix-systems-linux-filesystems-vfs-and-permissions)
+- [[06 Reference/engineering/linux-nix-systems/linux-nix-systems-index|Linux, Nix, and Systems - Index]]
+- [[06 Reference/engineering/linux-nix-systems/linux-processes-signals-and-exec|Linux Processes, Signals, and exec]]
+- [[06 Reference/engineering/linux-nix-systems/linux-filesystems-vfs-and-permissions|Linux Filesystems, VFS, and Permissions]]

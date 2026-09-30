@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-vr-brain's existing notes ([High-Fidelity Planet Rendering](kb://06-reference-high-fidelity-planet-rendering-godot), [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization)) are rendering-specific. This note is the general Godot 4 engine architecture layer — scene composition, events, data, and language choice — not rendering. Compiled 2026-07-24.
+vr-brain's existing notes ([[06 Reference/High-Fidelity Planet Rendering (Godot)|High-Fidelity Planet Rendering]], [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]]) are rendering-specific. This note is the general Godot 4 engine architecture layer — scene composition, events, data, and language choice — not rendering. Compiled 2026-07-24.
 
 ## Scene Tree / Node Architecture vs ECS
 
@@ -58,7 +58,7 @@ Three idiomatic tiers, in order of complexity:
 
 1. **Enum + match/switch** in `_physics_process` — fine for 3–6 simple states with no per-state variables or enter/exit setup.
 2. **Node-based states** — each state its own node/scene (`PatrolState`, `ChaseState`, `AttackState`, `StunnedState`) as children of a `StateMachine` node, each implementing `enter()`/`exit()`/`physics_update()`. The most common idiomatic Godot pattern — inspectable live in the remote scene tree, each state's logic isolated.
-3. **`AnimationTree` state machine** — visual graph driving animation transitions directly; state = animation state, not general gameplay/AI logic (see [Character and Object Animation Development](kb://06-reference-character-and-object-animation-development)).
+3. **`AnimationTree` state machine** — visual graph driving animation transitions directly; state = animation state, not general gameplay/AI logic (see [[06 Reference/Character and Object Animation Development|Character and Object Animation Development]]).
 
 ## Current Godot 4.x Developments (2025–2026)
 
@@ -70,9 +70,9 @@ Three idiomatic tiers, in order of complexity:
 
 ## Related
 
-- [High-Fidelity Planet Rendering (Godot)](kb://06-reference-high-fidelity-planet-rendering-godot)
-- [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization)
-- [Character and Object Animation Development](kb://06-reference-character-and-object-animation-development)
-- [3D Model Creation for Games](kb://06-reference-3d-model-creation-for-games)
-- [vr-brain - Architecture](kb://07-projects-vr-brain-vr-brain-architecture)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/High-Fidelity Planet Rendering (Godot)|High-Fidelity Planet Rendering (Godot)]]
+- [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]]
+- [[06 Reference/Character and Object Animation Development|Character and Object Animation Development]]
+- [[06 Reference/3D Model Creation for Games|3D Model Creation for Games]]
+- [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
+- [[01 Maps/Reference Map]]

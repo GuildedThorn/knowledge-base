@@ -79,5 +79,5 @@ UnIoN SeLeCt              # case
 
 ## Related
 
-- [Payload Cheat Sheets — Index](kb://11-security-payloads-payloads-index)
-- [Web Application Testing](kb://11-security-playbook-web-app-testing)
+- [[11 Security/payloads/payloads-index|Payload Cheat Sheets — Index]]
+- [[11 Security/playbook/web-app-testing|Web Application Testing]]

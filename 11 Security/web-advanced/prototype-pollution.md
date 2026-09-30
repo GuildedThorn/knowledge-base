@@ -32,8 +32,8 @@ Freeze prototypes with `Object.freeze(Object.prototype)`; create map-like object
 - Lodash CVE-2019-10744 (Snyk) — https://security.snyk.io/vuln/SNYK-JS-LODASH-450202
 
 ## Related
-- [Web-Advanced — Index](kb://11-security-web-advanced-web-advanced-index)
-- [Web App Testing](kb://11-security-playbook-web-app-testing)
-- [Payload Cheat Sheets — Index](kb://11-security-payloads-payloads-index)
-- [Security Map](kb://01-maps-security-map)
-- [11-security](kb://hub-11-security)
+- [[11 Security/web-advanced/web-advanced-index|Web-Advanced — Index]]
+- [[11 Security/playbook/web-app-testing|Web App Testing]]
+- [[11 Security/payloads/payloads-index|Payload Cheat Sheets — Index]]
+- [[01 Maps/Security Map]]
+- [[01 Maps/Security Map|11-security]]

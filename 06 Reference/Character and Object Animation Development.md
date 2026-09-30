@@ -66,6 +66,6 @@ Mid-migration from monolithic single-purpose nodes to a composable `SkeletonModi
 
 ## Related
 
-- [Godot Engine Architecture and Patterns](kb://06-reference-godot-engine-architecture-and-patterns)
-- [3D Model Creation for Games](kb://06-reference-3d-model-creation-for-games)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/Godot Engine Architecture and Patterns|Godot Engine Architecture and Patterns]]
+- [[06 Reference/3D Model Creation for Games|3D Model Creation for Games]]
+- [[01 Maps/Reference Map]]

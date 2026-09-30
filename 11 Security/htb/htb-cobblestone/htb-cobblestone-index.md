@@ -39,4 +39,4 @@ Authorized Hack The Box engagement. Step log; each step tagged 🟢 lead / 🐇 
 - Inspect `skins.php` params; check for `.git`/source exposure of Billy's app.
 
 ## Methodology
-- Playbook: [Web App Testing](kb://11-security-playbook-web-app-testing) · [Recon](kb://11-security-playbook-recon-enumeration) · payload sheets: [SSRF via XSS/reviewer]→[XSS](kb://11-security-payloads-xss-payloads), [LFI](kb://11-security-payloads-lfi-payloads).
+- Playbook: [[11 Security/playbook/web-app-testing|Web App Testing]] · [[11 Security/playbook/recon-enumeration|Recon]] · payload sheets: [SSRF via XSS/reviewer]→[[11 Security/payloads/xss-payloads|XSS]], [[11 Security/payloads/lfi-payloads|LFI]].

@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-Generalized reference for multiplayer netcode patterns — the theory behind what [SkyDestroyer](kb://07-projects-skydestroyer-skydestroyer-overview)'s `BitStream`/`ConnectionManager`/`UpdateManager` already implement in practice, written down so future projects don't require re-deriving it from scratch. Compiled 2026-07-24.
+Generalized reference for multiplayer netcode patterns — the theory behind what [[07 Projects/SkyDestroyer/SkyDestroyer - Overview|SkyDestroyer]]'s `BitStream`/`ConnectionManager`/`UpdateManager` already implement in practice, written down so future projects don't require re-deriving it from scratch. Compiled 2026-07-24.
 
 ## Client-Server Authoritative Model
 
@@ -74,6 +74,6 @@ Sources: Glenn Fiedler, *Reliability, Ordering and Congestion Avoidance over UDP
 
 ## Related
 
-- [SkyDestroyer - Overview](kb://07-projects-skydestroyer-skydestroyer-overview)
-- [Reference Map](kb://01-maps-reference-map)
-- [Projects Map](kb://01-maps-projects-map)
+- [[07 Projects/SkyDestroyer/SkyDestroyer - Overview|SkyDestroyer - Overview]]
+- [[01 Maps/Reference Map]]
+- [[01 Maps/Projects Map|Projects Map]]

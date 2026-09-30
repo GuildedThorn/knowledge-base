@@ -52,6 +52,6 @@ wmic process call create "cmd /c ..."                    # spawn
 
 ## Related
 
-- [Payload Cheat Sheets — Index](kb://11-security-payloads-payloads-index)
-- [Linux Privilege Escalation](kb://11-security-playbook-linux-privesc)
-- [Windows Privilege Escalation](kb://11-security-playbook-windows-privesc)
+- [[11 Security/payloads/payloads-index|Payload Cheat Sheets — Index]]
+- [[11 Security/playbook/linux-privesc|Linux Privilege Escalation]]
+- [[11 Security/playbook/windows-privesc|Windows Privilege Escalation]]

@@ -43,6 +43,6 @@ cmdkey /list        # saved creds -> runas /savecred
 
 ## Related
 
-- [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index)
-- [Active Directory](kb://11-security-playbook-active-directory)
-- [Linux Privilege Escalation](kb://11-security-playbook-linux-privesc)
+- [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]]
+- [[11 Security/playbook/active-directory|Active Directory]]
+- [[11 Security/playbook/linux-privesc|Linux Privilege Escalation]]

@@ -57,6 +57,6 @@ socat TCP-LISTEN:8080,fork TCP:127.0.0.1:3000     # expose a bound-local port
 
 ## Related
 
-- [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index)
-- [Recon & Enumeration](kb://11-security-playbook-recon-enumeration)
-- [Active Directory](kb://11-security-playbook-active-directory)
+- [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]]
+- [[11 Security/playbook/recon-enumeration|Recon & Enumeration]]
+- [[11 Security/playbook/active-directory|Active Directory]]

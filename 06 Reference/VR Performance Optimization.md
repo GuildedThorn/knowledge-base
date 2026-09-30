@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-VR-specific performance methodology that applies regardless of what's being rendered — complements [GPU and Rendering Optimization](kb://06-reference-gpu-and-rendering-optimization) and vr-brain's own rendering notes (already at MSAA 4x/no-TAA, teleport+snap-turn, comfort vignette, ~93-145fps desktop headroom). Compiled 2026-07-24.
+VR-specific performance methodology that applies regardless of what's being rendered — complements [[06 Reference/GPU and Rendering Optimization|GPU and Rendering Optimization]] and vr-brain's own rendering notes (already at MSAA 4x/no-TAA, teleport+snap-turn, comfort vignette, ~93-145fps desktop headroom). Compiled 2026-07-24.
 
 ## Why VR Frame Budgets Are Categorically Stricter
 
@@ -61,10 +61,10 @@ Some "performance" choices are really comfort decisions that happen to also be c
 
 ## Related
 
-- [GPU and Rendering Optimization](kb://06-reference-gpu-and-rendering-optimization)
-- [Game CPU Performance and Profiling](kb://06-reference-game-cpu-performance-and-profiling)
-- [High-Fidelity Planet Rendering (Godot)](kb://06-reference-high-fidelity-planet-rendering-godot)
-- [Godot Engine Architecture and Patterns](kb://06-reference-godot-engine-architecture-and-patterns)
-- [vr-brain - Architecture](kb://07-projects-vr-brain-vr-brain-architecture)
-- [VR Setup](kb://10-hobbies-vr-setup)
-- [Reference Map](kb://01-maps-reference-map)
+- [[06 Reference/GPU and Rendering Optimization|GPU and Rendering Optimization]]
+- [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]]
+- [[06 Reference/High-Fidelity Planet Rendering (Godot)|High-Fidelity Planet Rendering (Godot)]]
+- [[06 Reference/Godot Engine Architecture and Patterns|Godot Engine Architecture and Patterns]]
+- [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
+- [[10 Hobbies/VR Setup|VR Setup]]
+- [[01 Maps/Reference Map]]

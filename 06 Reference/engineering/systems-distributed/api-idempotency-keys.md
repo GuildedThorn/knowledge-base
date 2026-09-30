@@ -40,6 +40,6 @@ Idempotency keys let clients safely retry mutating requests after network failur
 
 ## Related
 
-- [Timeouts, Retries, and Idempotency](kb://06-reference-engineering-systems-distributed-timeouts-retries-and-idempotency)
-- [Timeouts, Retries, Backoff, and Jitter](kb://06-reference-engineering-observability-sre-timeouts-retries-backoff-jitter)
-- [REST API Design](kb://06-reference-engineering-software-architecture-rest-api-design)
+- [[06 Reference/engineering/systems-distributed/timeouts-retries-and-idempotency|Timeouts, Retries, and Idempotency]]
+- [[06 Reference/engineering/observability-sre/timeouts-retries-backoff-jitter|Timeouts, Retries, Backoff, and Jitter]]
+- [[06 Reference/engineering/software-architecture/rest-api-design|REST API Design]]

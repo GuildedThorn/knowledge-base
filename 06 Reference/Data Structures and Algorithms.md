@@ -53,7 +53,7 @@ n = number of elements. Amortized costs noted where relevant.
 - **Topological sort** → CI/CD stage ordering, package-manager install order, spreadsheet recalculation order.
 - **Union-Find** → network connectivity checks (same subnet/reachable component), clustering, redundant-connection detection in infra graphs.
 - **DP** → memoizing expensive pure computations generally (incremental compilers), diff algorithms, fuzzy-match/autocomplete.
-- **Dijkstra/A*** → literal navmesh pathfinding (relevant to [vr-brain](kb://07-projects-vr-brain-vr-brain-overview)'s Earth pathing and any Godot navigation); also OSPF-style network routing.
+- **Dijkstra/A*** → literal navmesh pathfinding (relevant to [[07 Projects/vr-brain/vr-brain - Overview|vr-brain]]'s Earth pathing and any Godot navigation); also OSPF-style network routing.
 - **Trie** → autocomplete, IP routing tables (longest-prefix match), spell-checkers, IOC/domain-prefix matching in threat-intel tooling.
 - **LRU cache** → in-process caching, DB buffer pools, CDN edge caching.
 
@@ -74,11 +74,11 @@ Plain `hash(key) % N` remaps almost every key when N (node count) changes — ca
 
 Probabilistic set membership: bit array of size m + k independent hash functions. Insert sets k bits; query checks all k. **No false negatives, possible false positives** (tunable via m/k). Cannot delete (without a counting-bloom variant) or enumerate members.
 
-**Practical use case:** a fast pre-filter in front of an expensive lookup — e.g. checking whether an IP/domain/hash is *possibly* in a large threat-intel IOC feed (see [Threat Intelligence Feeds](kb://12-datasets-ai-agent-cybersecurity-2026-threat-intelligence-feeds)) before hitting the real datastore or an enrichment API. A negative is a guaranteed skip; a positive triggers the authoritative check. Also: SSTable lookups in LevelDB/Cassandra to skip disk reads for missing keys, CDN/browser cache existence checks, stream-processing dedup.
+**Practical use case:** a fast pre-filter in front of an expensive lookup — e.g. checking whether an IP/domain/hash is *possibly* in a large threat-intel IOC feed (see [[12 Datasets/AI Agent Cybersecurity 2026/Threat Intelligence Feeds|Threat Intelligence Feeds]]) before hitting the real datastore or an enrichment API. A negative is a guaranteed skip; a positive triggers the authoritative check. Also: SSTable lookups in LevelDB/Cassandra to skip disk reads for missing keys, CDN/browser cache existence checks, stream-processing dedup.
 
 ## Related
 
-- [Reference Map](kb://01-maps-reference-map)
-- [Commands Cheat Sheet](kb://06-reference-commands-cheat-sheet)
-- [High-Fidelity Planet Rendering (Godot)](kb://06-reference-high-fidelity-planet-rendering-godot)
-- [Threat Intelligence Feeds](kb://12-datasets-ai-agent-cybersecurity-2026-threat-intelligence-feeds)
+- [[01 Maps/Reference Map]]
+- [[06 Reference/Commands Cheat Sheet|Commands Cheat Sheet]]
+- [[06 Reference/High-Fidelity Planet Rendering (Godot)|High-Fidelity Planet Rendering (Godot)]]
+- [[12 Datasets/AI Agent Cybersecurity 2026/Threat Intelligence Feeds|Threat Intelligence Feeds]]

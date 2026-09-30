@@ -58,6 +58,6 @@ ArcGIS Pro is the enterprise-grade 3D GIS option: it is strongest when 3D visual
 
 ## Related
 
-- [3D Mapping Platforms - Index](kb://06-reference-3d-mapping-platforms-3d-mapping-platforms-index)
-- [Globe Data Source APIs](kb://06-reference-globe-data-source-apis)
-- [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization)
+- [[06 Reference/3d-mapping-platforms/3d-mapping-platforms-index|3D Mapping Platforms - Index]]
+- [[06 Reference/Globe Data Source APIs|Globe Data Source APIs]]
+- [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]]

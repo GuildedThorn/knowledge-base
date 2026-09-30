@@ -22,23 +22,23 @@
 
   4. Evidence is neither offsite nor immutable
 
-     Loki evidence and Prometheus backups depend on TrueNAS. There are no NAS snapshots, replication, offsite observability backup, documented Proxmox vzdump, or tested
-     restore. A NAS loss or compromise takes the historical evidence with it. /home/thorn/Documents/knowledge-base/08 Improvements/Backup and DR Strategy.md:30
+Loki evidence and Prometheus backups depend on the `granite` host (SeaweedFS S3). There are no NAS snapshots, replication, offsite observability backup, documented Proxmox vzdump, or tested
+    restore. A storage loss or compromise takes the historical evidence with it. /home/thorn/Documents/knowledge-base/08 Improvements/Backup and DR Strategy.md:30
 
   ### Visibility gaps
 
-  - Proxmox and TrueNAS are blind spots. These are precisely the systems hosting the SOC and its evidence, yet neither ships logs or metrics.
-  - DNS telemetry is missing. pfSense Unbound queries are not in Loki, removing one of the best signals for C2, DGA, and unexpected outbound behavior.
-  - pfSense filter logs are not confirmed. Perimeter Suricata arrives, but firewall allow/block decisions still need verification and proper dashboards.
+  - Proxmox and the `granite` host are blind spots. These are precisely the systems hosting the SOC and its evidence, yet neither ships logs or metrics.
+  - DNS telemetry is missing. the firewall's Unbound queries are not in Loki, removing one of the best signals for C2, DGA, and unexpected outbound behavior.
+  - firewall filter logs are not confirmed. Perimeter Suricata arrives, but firewall allow/block decisions still need verification and proper dashboards.
   - The websites Suricata sensor is thin. It exports alert, anomaly, and ssh, but not dns, tls, or flow, so it acts mainly as a signature alarm rather than a network-
     security-monitoring sensor. /home/thorn/Documents/ThornixOS/modules/services/suricata.nix:66
 
-  - There is no east-west sensor. websites sees itself and pfSense sees the perimeter, but lateral LAN traffic is largely invisible. A SPAN-port sensor and VLANs/isolated
+  - There is no east-west sensor. websites sees itself and the firewall sees the perimeter, but lateral LAN traffic is largely invisible. A SPAN-port sensor and VLANs/isolated
     segments are the structural fix. /home/thorn/Documents/knowledge-base/09 Observability/SIEM and SOC - Architecture.md:31
 
   ### Detection and response gaps
 
-  - CrowdSec is detect-only. Each host has a local LAPI, but there is no central decision point or pfSense bouncer. Nothing currently blocks automatically.
+  - CrowdSec is detect-only. Each host has a local LAPI, but there is no central decision point or firewall bouncer. Nothing currently blocks automatically.
   - Audit data is collected but underused. Identity changes, privilege execution, SSH configuration changes, module loading, and similar events reach Loki, but most are
     dashboard/review material rather than tuned alerts.
 
@@ -61,10 +61,10 @@
 
   1. External dead-man monitoring plus a second notification channel. (DONE)
   2. Fix the scheduled review and fire-drill every alert.
-  3. Add Proxmox, TrueNAS, DNS, and pfSense filter telemetry.
+  3. Add Proxmox, `granite` host, DNS, and firewall filter telemetry.
   4. Create an offsite/immutable evidence copy and perform a restore drill.
   5. Add Suricata flow/TLS/DNS telemetry and lateral-movement rules.
-  6. Centralize CrowdSec and deploy the pfSense bouncer.
+  6. Centralize CrowdSec and deploy the firewall bouncer.
   7. Introduce VLANs, a SPAN sensor, vulnerability scanning, and purple-team tests.
 
   I would not add Elastic, Wazuh, TheHive, distributed Loki, or another large appliance yet. For a one-person SOC, those add operational weight without fixing the actual

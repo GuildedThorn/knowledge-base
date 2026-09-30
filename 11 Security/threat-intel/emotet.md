@@ -52,7 +52,7 @@ Tiered architecture split across Epoch 1/2/3 clusters. HTTP-based C2 frequently 
 - Cisco Talos — Back from the dead: Emotet re-emerges (2021) — https://blog.talosintelligence.com/2021/11/emotet-back-from-the-dead.html
 
 ## Related
-- [Threat Intel — Index](kb://11-security-threat-intel-threat-intel-index)
-- [Malware Analysis Workflow](kb://11-security-malware-analysis-malware-analysis-workflow)
-- [Security Map](kb://01-maps-security-map)
-- [11-security](kb://hub-11-security)
+- [[11 Security/threat-intel/threat-intel-index|Threat Intel — Index]]
+- [[11 Security/malware-analysis/malware-analysis-workflow|Malware Analysis Workflow]]
+- [[01 Maps/Security Map]]
+- [[01 Maps/Security Map|11-security]]

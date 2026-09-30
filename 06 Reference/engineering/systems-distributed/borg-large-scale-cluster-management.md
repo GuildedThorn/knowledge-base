@@ -33,6 +33,6 @@ Borg is Google's internal cluster manager described in the 2015 EuroSys paper. I
 
 ## Related
 
-- [Systems and Distributed Computing - Index](kb://06-reference-engineering-systems-distributed-systems-distributed-index)
-- [Containers, Namespaces, and cgroups](kb://06-reference-engineering-linux-nix-systems-containers-namespaces-and-cgroups)
-- [Kubernetes Pod Security Standards](kb://06-reference-engineering-linux-nix-systems-kubernetes-pod-security-standards)
+- [[06 Reference/engineering/systems-distributed/systems-distributed-index|Systems and Distributed Computing - Index]]
+- [[06 Reference/engineering/linux-nix-systems/containers-namespaces-and-cgroups|Containers, Namespaces, and cgroups]]
+- [[06 Reference/engineering/linux-nix-systems/kubernetes-pod-security-standards|Kubernetes Pod Security Standards]]

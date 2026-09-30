@@ -1,12 +1,12 @@
 ## Summary
 
-Where vr-brain has the most room to improve, from a review of the [Architecture](kb://07-projects-vr-brain-vr-brain-architecture) doc on 2026-07-24.
+Where vr-brain has the most room to improve, from a review of the [[07 Projects/vr-brain/vr-brain - Architecture|Architecture]] doc on 2026-07-24.
 
 ## Context
 
 - Source: Claude review (in-world agent)
 - Machine: nixos
-- Project: [vr-brain](kb://07-projects-vr-brain-vr-brain-overview)
+- Project: [[07 Projects/vr-brain/vr-brain - Overview|vr-brain]]
 - Date: 2026-07-24
 
 ## Notes
@@ -18,7 +18,7 @@ Where vr-brain has the most room to improve, from a review of the [Architecture]
 
 **Intelligence**
 
-- `SemanticIndex` is still TF-IDF + cosine — the arch doc itself calls it a "drop-in for real embeddings." Swapping to a local embedding model is the single biggest relevance upgrade. Research on how to actually do this now exists: [Local Embedding Models for Semantic Search](kb://06-reference-local-embedding-models-for-semantic-search) (ONNX Runtime in-process, BGE-small/nomic-embed model choice, incremental re-embedding keyed to VaultSync content hashes, brute-force cosine at this vault's scale).
+- `SemanticIndex` is still TF-IDF + cosine — the arch doc itself calls it a "drop-in for real embeddings." Swapping to a local embedding model is the single biggest relevance upgrade. Research on how to actually do this now exists: [[06 Reference/Local Embedding Models for Semantic Search|Local Embedding Models for Semantic Search]] (ONNX Runtime in-process, BGE-small/nomic-embed model choice, incremental re-embedding keyed to VaultSync content hashes, brute-force cosine at this vault's scale).
 
 **Scale & reliability**
 
@@ -28,11 +28,11 @@ Where vr-brain has the most room to improve, from a review of the [Architecture]
 **Known gaps**
 
 - Fleet SSH consoles (ids 920+) can't detect a remote `claude` via local `/proc` — remote sessions are invisible to Shift+C.
-- Still no Proxmox/TrueNAS telemetry (see [deferred migration](kb://02-systems-nixos-host-nixos)). An interim syslog / node_exporter feed into ThreatGlobe or Fleet would close it.
+- Still no Proxmox/`granite` host telemetry (see [[02 Systems/NixOS - Host nixos|deferred migration]]). An interim syslog / node_exporter feed into ThreatGlobe or Fleet would close it.
 
 ## Code Audit — UI Panel Rendering (2026-07-24)
 
-Triggered by writing [VR and World-Space UI Design](kb://06-reference-vr-and-world-space-ui-design) and [UI Rendering Performance in Godot](kb://06-reference-ui-rendering-performance-in-godot) — went back and checked the actual `~/Downloads/vr-brain` source against the general Godot caveats surfaced by that research. Repo had ~20 files of unrelated uncommitted WIP at the time; changes below were scoped narrowly and `dotnet build` confirmed clean (0 warnings, 0 errors) before and after.
+Triggered by writing [[06 Reference/VR and World-Space UI Design|VR and World-Space UI Design]] and [[06 Reference/UI Rendering Performance in Godot|UI Rendering Performance in Godot]] — went back and checked the actual `~/Downloads/vr-brain` source against the general Godot caveats surfaced by that research. Repo had ~20 files of unrelated uncommitted WIP at the time; changes below were scoped narrowly and `dotnet build` confirmed clean (0 warnings, 0 errors) before and after.
 
 **Fixed**: none of the five SubViewport-backed quad panels (`ReaderPanel`, `TerminalPanel`, `BrowserPanel`, `SearchPanel`, `SettingsPanel`) set an explicit `TextureFilter` on their quad's `StandardMaterial3D` — all five were relying on the implicit default rather than mip-aware anisotropic sampling. Added `TextureFilter = BaseMaterial3D.TextureFilterEnum.LinearWithMipmapsAnisotropic` to all five (same one-line change, same spot: right after `AlbedoTexture = _viewport.GetTexture()`).
 
@@ -40,7 +40,7 @@ Triggered by writing [VR and World-Space UI Design](kb://06-reference-vr-and-wor
 
 - Feared: `SubViewport` 2D MSAA corrupting/freezing content (a real, documented Godot bug). Checked — nothing in the codebase sets `msaa_2d` anywhere. Never triggered. No fix needed.
 - Feared: `TerminalPanel` rebuilding its `RichTextLabel.Text` wholesale every update instead of using `append_text()`, per generic "avoid re-parsing a big RichTextLabel" advice. Checked — `TerminalPanel` implements a real terminal-grid model (cursor addressing, in-place redraw anywhere on screen, needed for vim/htop-style full-screen apps), which **cannot** be append-only by nature — `append_text()` would be actively wrong here, not an optimization. It already throttles full-buffer re-renders to a fixed interval (`RenderInterval = 0.05`, comment: "throttle full-buffer re-parse") — already correctly optimized for what it actually needs to do.
-- SubViewport update modes across all five panels were already well-chosen before this audit: `Always` on `BrowserPanel`/`ClaudeAgent`/`Fleet`/`TerminalPanel` (genuinely continuous content), `WhenVisible` on `ReaderPanel`/`SearchPanel`/`SettingsPanel`/`VrKeyboard` (event-ish content). Matches the guidance in [UI Rendering Performance in Godot](kb://06-reference-ui-rendering-performance-in-godot) already — no change made.
+- SubViewport update modes across all five panels were already well-chosen before this audit: `Always` on `BrowserPanel`/`ClaudeAgent`/`Fleet`/`TerminalPanel` (genuinely continuous content), `WhenVisible` on `ReaderPanel`/`SearchPanel`/`SettingsPanel`/`VrKeyboard` (event-ish content). Matches the guidance in [[06 Reference/UI Rendering Performance in Godot|UI Rendering Performance in Godot]] already — no change made.
 
 **Real gap, not fixed — needs the Godot editor open to verify visually**: `ViewportTexture` doesn't generate mipmaps by default in Godot (a still-open upstream limitation) — the `TextureFilter` change above makes the materials mip-*ready* but doesn't create mip data itself, so panel text may still alias/shimmer at distance or a shallow viewing angle in VR until that's addressed. A real fix needs a periodic `Image` snapshot + `generate_mipmaps()` + `ImageTexture` swap per panel (or supersampling the SubViewport as a cheaper partial workaround) — didn't attempt it blind since this session has no way to visually confirm the render actually looks right.
 
@@ -50,7 +50,7 @@ The recurring "the run ended with an error" message in the voice/agent panel had
 
 ## Code Retrofit — Desktop Keyboard InputMap (2026-07-24)
 
-Triggered by writing [Godot Input Handling and Keybind Design](kb://06-reference-godot-input-handling-and-keybind-design) and [VR Controller Input and OpenXR Action Maps](kb://06-reference-vr-controller-input-and-openxr-action-maps) — checked the real code and found the desktop side had **zero** InputMap usage: every binding was a raw `Input.IsPhysicalKeyPressed(Key.X)` or `switch (key.PhysicalKeycode)` check across `DesktopRig.cs` (movement/look/recenter/mouselook) and `Pointer.cs` (reader scroll + the whole interaction switch — dash, summon terminal/browser, search, dismiss, resync, postcard, delete). The VR-controller side already did this correctly via named OpenXR actions (`XRController3D.GetVector2("primary")`, etc.) — only desktop needed the retrofit.
+Triggered by writing [[06 Reference/Godot Input Handling and Keybind Design|Godot Input Handling and Keybind Design]] and [[06 Reference/VR Controller Input and OpenXR Action Maps|VR Controller Input and OpenXR Action Maps]] — checked the real code and found the desktop side had **zero** InputMap usage: every binding was a raw `Input.IsPhysicalKeyPressed(Key.X)` or `switch (key.PhysicalKeycode)` check across `DesktopRig.cs` (movement/look/recenter/mouselook) and `Pointer.cs` (reader scroll + the whole interaction switch — dash, summon terminal/browser, search, dismiss, resync, postcard, delete). The VR-controller side already did this correctly via named OpenXR actions (`XRController3D.GetVector2("primary")`, etc.) — only desktop needed the retrofit.
 
 **Applied**: added `src/Brain/Keybinds.cs`, a static registry (`Keybinds.RegisterDefaults()`, called once as the first line of `XRBootstrap._Ready()`) that binds one InputMap action per physical key — `move_forward`/`strafe_left`/`rise`/`sprint`/`look_up`/`recenter`/`toggle_mouselook`/etc. for `DesktopRig.cs`, `reader_line_down`/`reader_page_up`/etc. for the reader scroll, and `interact`/`search`/`dash`/`dismiss`/`resync`/`terminal_key`/`browser_key`/`goto_next_claude`/`postcard`/`delete_key` for `Pointer.cs`'s interaction switch (converted to an `if`/`else if` chain on `key.IsActionPressed(...)`). Every call site swapped 1:1 — same keys, same behavior, `dotnet build` clean before and after.
 
@@ -66,7 +66,7 @@ Went looking for real keybind conflicts across the whole codebase (not just the 
 
 ## Code Rewrite — Earth Tile LOD: shared mesh + GPU displacement (2026-07-24)
 
-Reported by voice as "fix the Earth's red" — meant the renderer, specifically the pop/holes visible moving toward or away from the globe. Root cause in `Earth.cs`: the streamed detail-tile LOD evicted a tile the instant it fell out of the `needed` set, but its replacement was fetched over the network and mesh-built at only 4/frame — so zooming showed a visible hole where the old tile vanished before the new one was ready. Confirmed against [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization) and [High-Fidelity Planet Rendering (Godot)](kb://06-reference-high-fidelity-planet-rendering-godot), several of whose fixes were flagged "researched but not yet applied" in [Earth - Geo Engine Rewrite](kb://07-projects-vr-brain-earth-geo-engine-rewrite). Chose the full rewrite over a small eviction-timing patch (per research, the "biggest win"). `dotnet build` clean (0 warnings, 0 errors) after all four changes below.
+Reported by voice as "fix the Earth's red" — meant the renderer, specifically the pop/holes visible moving toward or away from the globe. Root cause in `Earth.cs`: the streamed detail-tile LOD evicted a tile the instant it fell out of the `needed` set, but its replacement was fetched over the network and mesh-built at only 4/frame — so zooming showed a visible hole where the old tile vanished before the new one was ready. Confirmed against [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]] and [[06 Reference/High-Fidelity Planet Rendering (Godot)|High-Fidelity Planet Rendering (Godot)]], several of whose fixes were flagged "researched but not yet applied" in [[07 Projects/vr-brain/Earth - Geo Engine Rewrite]]. Chose the full rewrite over a small eviction-timing patch (per research, the "biggest win"). `dotnet build` clean (0 warnings, 0 errors) after all four changes below.
 
 **Applied**:
 - `Geo.CubeSphere.BuildTileGrid(seg)` — one shared unit-patch grid + baked skirt ring (COLOR.r flag), built once (lazily, static field on `Earth`), reused by every streamed tile at every LOD instead of a per-tile `SurfaceTool` build.
@@ -83,7 +83,7 @@ Reported by voice as "fix the Earth's red" — meant the renderer, specifically 
 
 - [ ] In-headset confirmation of the Earth tile LOD rewrite (see entry above) — fly toward/away from the globe, check for holes/pops/cracks/culling glitches
 - [ ] Scope MCP socket auth (token handshake)
-- [ ] Prototype local-embeddings swap for SemanticIndex (see [Local Embedding Models for Semantic Search](kb://06-reference-local-embedding-models-for-semantic-search))
+- [ ] Prototype local-embeddings swap for SemanticIndex (see [[06 Reference/Local Embedding Models for Semantic Search|Local Embedding Models for Semantic Search]])
 - [ ] Move secrets out of plaintext cfg into sops-nix
 - [ ] Verify the anisotropic-filter fix actually reduces UI text shimmer in-headset, then decide if the deeper mipmap-generation pipeline is worth it
 - [ ] Watch for the next ClaudeAgent failure to see what the real recurring error actually is, now that stderr surfaces
@@ -94,13 +94,13 @@ Reported by voice as "fix the Earth's red" — meant the renderer, specifically 
 
 ## Related
 
-- [vr-brain - Architecture](kb://07-projects-vr-brain-vr-brain-architecture)
-- [vr-brain - Overview](kb://07-projects-vr-brain-vr-brain-overview)
-- [VR and World-Space UI Design](kb://06-reference-vr-and-world-space-ui-design)
-- [UI Rendering Performance in Godot](kb://06-reference-ui-rendering-performance-in-godot)
-- [Godot Input Handling and Keybind Design](kb://06-reference-godot-input-handling-and-keybind-design)
-- [VR Controller Input and OpenXR Action Maps](kb://06-reference-vr-controller-input-and-openxr-action-maps)
-- [Terrain Rendering Optimization](kb://06-reference-terrain-rendering-optimization)
-- [High-Fidelity Planet Rendering (Godot)](kb://06-reference-high-fidelity-planet-rendering-godot)
-- [Earth - Geo Engine Rewrite](kb://07-projects-vr-brain-earth-geo-engine-rewrite)
-- [Inbox Processing](kb://00-inbox-inbox-processing)
+- [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
+- [[07 Projects/vr-brain/vr-brain - Overview|vr-brain - Overview]]
+- [[06 Reference/VR and World-Space UI Design|VR and World-Space UI Design]]
+- [[06 Reference/UI Rendering Performance in Godot|UI Rendering Performance in Godot]]
+- [[06 Reference/Godot Input Handling and Keybind Design|Godot Input Handling and Keybind Design]]
+- [[06 Reference/VR Controller Input and OpenXR Action Maps|VR Controller Input and OpenXR Action Maps]]
+- [[06 Reference/Terrain Rendering Optimization|Terrain Rendering Optimization]]
+- [[06 Reference/High-Fidelity Planet Rendering (Godot)|High-Fidelity Planet Rendering (Godot)]]
+- [[07 Projects/vr-brain/Earth - Geo Engine Rewrite]]
+- [[00 Inbox/Inbox Processing|Inbox Processing]]

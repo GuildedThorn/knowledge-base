@@ -21,7 +21,7 @@ None of the items below are built. This is a brainstorm/backlog, not a status re
 
 ### Remote Access
 
-- [x] Decide the VPN approach — resolved: **WireGuard** is the road-warrior VPN in use (documented in [[05 Network/WireGuard - Road Warrior|WireGuard - Road Warrior]]), and **OpenVPN** also runs on pfSense (`OPT3` / `ThornVPN`, UDP 1194 — see [[05 Network/Host & IP Inventory|Host & IP Inventory]]). **Tailscale is not used.** The stale `pfproxmox.ovpn` reference from the pre-rewrite `nix-config` layout is dropped.
+- [x] Decide the VPN approach — resolved: **WireGuard** is the road-warrior VPN in use (documented in [[05 Network/WireGuard - Road Warrior|WireGuard - Road Warrior]]), and **OpenVPN** also runs on the firewall (`OPT3` / `ThornVPN`, UDP 1194 — see [[05 Network/Host & IP Inventory|Host & IP Inventory]]). **Tailscale is not used.** The stale `pfproxmox.ovpn` reference from the pre-rewrite `nix-config` layout is dropped.
 
 ### Backup and Disaster Recovery
 
@@ -40,4 +40,4 @@ Graduated to its own note — see [[08 Improvements/Backup and DR Strategy|Backu
 - [[08 Improvements/Improvements Tracker|Improvements Tracker]]
 - [[08 Improvements/Ideas Backlog|Ideas Backlog]]
 - [[08 Improvements/NixOS Improvements|NixOS Improvements]]
-- [[03 Devices/TrueNAS|TrueNAS]]
+- [[03 Devices/granite|granite]]

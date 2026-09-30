@@ -27,7 +27,7 @@ NixOS and Proxmox VE hypervisor for ThornCloud services.
 - `enp9s0` is attached to `vmbr0`; `vmbr0` carries the host management address and guest traffic.
 - `enp10s0` is unused.
 - `vmbr1` and `vmbr2` are empty bridges.
-- There are no VLANs and pfSense is a separate physical router, not a VM on this host.
+- There are no VLANs and the firewall is a separate physical router, not a VM on this host.
 
 ## Hosted Workloads
 

@@ -1,6 +1,6 @@
 ## Purpose
 
-Reference for the protocol vr-brain's own [McpServer.cs](kb://07-projects-vr-brain-vr-brain-architecture) implements a custom subset of — the standard MCP is a much fuller spec than the raw-TCP JSON-RPC bridge vr-brain runs today. Compiled 2026-07-24, checked against the [2026-07-28 MCP spec release candidate](https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/).
+Reference for the protocol vr-brain's own [[07 Projects/vr-brain/vr-brain - Architecture|McpServer.cs]] implements a custom subset of — the standard MCP is a much fuller spec than the raw-TCP JSON-RPC bridge vr-brain runs today. Compiled 2026-07-24, checked against the [2026-07-28 MCP spec release candidate](https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/).
 
 ## Core model
 
@@ -17,7 +17,7 @@ Reference for the protocol vr-brain's own [McpServer.cs](kb://07-projects-vr-bra
 - **Extensions framework** — a formal mechanism for vendor/experimental capabilities without forking the core spec (where features like elicitation and sampling started).
 - **Tasks** — long-running operations get first-class status/cancellation instead of every tool call being assumed synchronous. Directly relevant to anything like vr-brain's `open_terminal`/long shell commands, which today just block the JSON-RPC call until done.
 - **MCP Apps** — a UI-surfacing extension so a server can ship an interactive widget, not just text/JSON results.
-- **Authorization hardening + a formal deprecation policy** — MCP originally shipped with minimal auth guidance; this closes that gap for remote (HTTP) servers. Not relevant to a loopback-only server like vr-brain's, but load-bearing if `McpServer.cs` ever listens on more than `127.0.0.1` (flagged as a real risk in [vr-brain Improvement Areas](kb://00-inbox-vr-brain-improvement-areas): "unauthenticated JSON-RPC over localhost TCP... one misbind exposes the whole agent + browser surface").
+- **Authorization hardening + a formal deprecation policy** — MCP originally shipped with minimal auth guidance; this closes that gap for remote (HTTP) servers. Not relevant to a loopback-only server like vr-brain's, but load-bearing if `McpServer.cs` ever listens on more than `127.0.0.1` (flagged as a real risk in [[00 Inbox/vr-brain Improvement Areas]]: "unauthenticated JSON-RPC over localhost TCP... one misbind exposes the whole agent + browser surface").
 
 ## Design implications for vr-brain
 
@@ -26,8 +26,8 @@ Reference for the protocol vr-brain's own [McpServer.cs](kb://07-projects-vr-bra
 
 ## Related
 
-- [vr-brain - Overview](kb://07-projects-vr-brain-vr-brain-overview)
-- [vr-brain Improvement Areas](kb://00-inbox-vr-brain-improvement-areas)
+- [[07 Projects/vr-brain/vr-brain - Overview|vr-brain - Overview]]
+- [[00 Inbox/vr-brain Improvement Areas]]
 
 Sources:
 - [Architecture overview - Model Context Protocol](https://modelcontextprotocol.io/docs/learn/architecture)

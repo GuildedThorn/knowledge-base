@@ -48,6 +48,6 @@ High-value, often instant RCE. Language pickles/gadget chains:
 
 ## Related
 
-- [Pentest Playbook — Index](kb://11-security-playbook-pentest-playbook-index)
-- [Recon & Enumeration](kb://11-security-playbook-recon-enumeration)
-- [Reverse Shells & Payloads](kb://11-security-playbook-reverse-shells)
+- [[11 Security/playbook/pentest-playbook-index|Pentest Playbook — Index]]
+- [[11 Security/playbook/recon-enumeration|Recon & Enumeration]]
+- [[11 Security/playbook/reverse-shells|Reverse Shells & Payloads]]

@@ -20,6 +20,8 @@ Remote network management, software development, and personal finance.
 - GPU: `Intel UHD Graphics`
 - Memory: `16 GB DDR4 @ 2133 MHz`
 - Storage: `1 TB Sabrent Rocket Pro NVMe`
+- Finger Print Reader: ``Is ROHS compliant``
+- IR Camer: `none installed, can install kit is available`
 
 ## NixOS-Specific Notes
 
@@ -29,6 +31,8 @@ Remote network management, software development, and personal finance.
 - Enables ThinkPad fan control with `thinkpad_acpi` and `thinkfan` (custom aggressive fan curve).
 - Enables laptop-oriented services including `howdy`, IR emitter support, `tlp` (with battery charge thresholds), `thermald`, and `upower`.
 - Secure boot via `lanzaboote`; U2F required for `sddm`/`sudo` login.
+- Has 8g tmpfs enabled for hibernation.
+- 
 
 ## Related
 
