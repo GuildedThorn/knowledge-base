@@ -1,3 +1,9 @@
+---
+summary: Index for reusable references, commands, templates, and research libraries.
+status: active
+tags: [reference, map]
+---
+
 Use this note as the index for reusable references, commands, and templates.
 
 ## Commands and References
@@ -79,144 +85,6 @@ Use this note as the index for reusable references, commands, and templates.
 - [[02 Systems/ThornixOS Graphics Profiles|ThornixOS Graphics Profiles]] — AMD/Intel/NVIDIA GPU configs
 - [[02 Systems/ThornixOS Home Manager Modules - Complete Index|ThornixOS Home Manager Index]] — 20 user-space modules
 
-## Related
-
-- [[01 Maps/Software Map|Software Map]]
-- [[01 Maps/Projects Map|Projects Map]]
-- [[01 Maps/Improvements Map|Improvements Map]]
-- [[01 Maps/Security Map]]
-## ThornixOS Infrastructure
-
-- [[02 Systems/ThornixOS Fleet Architecture|ThornixOS Fleet Architecture]] -- 36-host fleet, service catalog, backup catalog
-- [[02 Systems/ThornixOS GitOps Deployment|ThornixOS GitOps Deployment]] -- Hydra -> Forge -> comin pipeline
-- [[02 Systems/ThornixOS Secrets Strategy|ThornixOS Secrets Strategy]] -- sops-nix, age, PKI/step-ca, ACME
-- [[02 Systems/ThornixOS Hardware Profiles|ThornixOS Hardware Profiles]] -- 7 hardware + 2 processor + 4 graphics + 4 desktop
-- [[02 Systems/ThornixOS Platform Services|ThornixOS Platform Services]] -- Hydra/Forge, comin, pixie, proxmox, netbox, DNS, SeaweedFS, backup, mail, ntfy, n8n
-- [[02 Systems/ThornixOS Security Services|ThornixOS Security Services]] -- 19 security modules: suricata, zeek, velociraptor, greenbone, etc.
-- [[02 Systems/ThornixOS Home Manager Services|ThornixOS Home Manager Services]] -- 20 user-space modules: hyprland, nixvim, firefox, obsidian, etc.
-- [[02 Systems/ThornixOS Services - Complete Index|ThornixOS Services Index]] -- all 61 service modules
-- [[02 Systems/ThornixOS Hosts - Complete Index|ThornixOS Hosts Index]] -- all 31 host configurations
-- [[02 Systems/ThornixOS Audio Service|Audio Service]] -- PipeWire, WirePlumber, rtkit
-- [[02 Systems/ThornixOS Authentik Service|Authentik]] -- Identity provider, OIDC/SAML/LDAP
-- [[02 Systems/ThornixOS Capture Card Service|Capture Card]] -- Elgato 4K Pro, sc0710 firmware
-- [[02 Systems/ThornixOS Codex Service|Codex]] -- SearXNG, Miniflux, RSS-Bridge, news API
-- [[02 Systems/ThornixOS Forgejo Service|Forgejo]] -- Git forge, SQLite, shared ACME cert
-- [[02 Systems/ThornixOS Immich Service|Immich]] -- Photos, podman, PostgreSQL, Valkey, ML
-- [[02 Systems/ThornixOS Jellyfin Service|Jellyfin]] -- Media server, platter dataset, Forgejo cert
-- [[02 Systems/ThornixOS Media Arr Stack|Media *arr Stack]] -- qBittorrent, Prowlarr, Sonarr, Radarr, Seerr, FlareSolverr
-- [[02 Systems/ThornixOS MongoDB Service|MongoDB]] -- Podman on `granite`, `platter` dataset, host networking
-- [[02 Systems/ThornixOS Ollama Service|Ollama]] -- LLM serving, Open WebUI, restricted gateway
-- [[02 Systems/ThornixOS OpenCTI Service|OpenCTI]] -- Threat intel platform, Docker Compose stack
-- [[02 Systems/ThornixOS VMware Virtualization|VMware]] -- Workstation host, guest module, macOS guests
-- [[02 Systems/ThornixOS VR Service|VR/WiVRn]] -- OpenXR runtime, SteamVR, kernel patch
-- [[02 Systems/ThornixOS Casebook TheHive|Casebook (TheHive)]] -- IR platform, Cassandra/ES/TheHive
-- [[02 Systems/ThornixOS Greenbone Service|Greenbone]] -- OpenVAS/GVM, 20+ containers
-- [[02 Systems/ThornixOS Lure OpenCanary|Lure (OpenCanary)]] -- Deception sensor, honeypot
-- [[02 Systems/ThornixOS RetroArch Service|RetroArch]] -- Emulation, Libretro cores
-- [[02 Systems/ThornixOS SDR Service|SDR]] -- HackRF, RTL-SDR, GNU Radio
-- [[02 Systems/ThornixOS Spicetify Service|Spicetify]] -- Spotify theming, extensions, snippets
-- [[02 Systems/ThornixOS SSH Service|SSH]] -- Hardening, key-only, per-host firewall
-- [[02 Systems/ThornixOS Steam Service|Steam]] -- Gamescope, gamemode, mangohud
-- [[02 Systems/ThornixOS Suricata IDS|Suricata]] -- IDS, af-packet, EVE JSON, GeoIP
-- [[02 Systems/ThornixOS Tablet Service|Tablet]] -- Wacom/Huion, OpenTabletDriver
-- [[02 Systems/ThornixOS TheHive Service|TheHive]] -- Casebook IR platform
-- [[02 Systems/ThornixOS ThornBot Service|ThornBot]] -- Discord bot, RabbitMQ, .NET
-- [[02 Systems/ThornixOS ThornCloud ACME|ThornCloud ACME]] -- Internal ACME, step-ca, 24hr certs
-- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] -- Bitwarden-compatible, SQLite, IP-restricted admin
-- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor]] -- EDR/DFIR, 10yr CA, admin bootstrap
-- [[02 Systems/ThornixOS Zeek Service|Zeek]] -- Passive sensor, JSON logs, topology exporter
-- [[02 Systems/ThornixOS GitOps Deployment|GitOps Deployment]] -- Hydra/Forge/comin pipeline
-- [[02 Systems/ThornixOS Audio Service|Audio Service]] -- PipeWire, WirePlumber, rtkit
-- [[02 Systems/ThornixOS Authentik Service|Authentik Service]] -- Identity provider
-- [[02 Systems/ThornixOS Capture Card Service|Capture Card Service]] -- Elgato 4K Pro
-- [[02 Systems/ThornixOS Codex Service|Codex Service]] -- Personal info stack
-- [[02 Systems/ThornixOS Forgejo Service|Forgejo Service]] -- Git forge
-- [[02 Systems/ThornixOS Immich Service|Immich Service]] -- Photo management
-- [[02 Systems/ThornixOS Jellyfin Service|Jellyfin Service]] -- Media streaming
-- [[02 Systems/ThornixOS Media Arr Stack|Media Arr Stack]] -- *arr stack
-- [[02 Systems/ThornixOS MongoDB Service|MongoDB Service]] -- MongoDB on `granite` (`platter` dataset)
-- [[02 Systems/ThornixOS Ollama Service|Ollama Service]] -- LLM serving
-- [[02 Systems/ThornixOS OpenCTI Service|OpenCTI Service]] -- Threat intel
-- [[02 Systems/ThornixOS VMware Virtualization|VMware Virtualization]] -- Workstation/guest
-- [[02 Systems/ThornixOS VR Service|VR Service]] -- WiVRn, OpenXR
-- [[02 Systems/ThornixOS Casebook TheHive|Casebook Service]] -- Incident response
-- [[02 Systems/ThornixOS Greenbone Service|Greenbone Service]] -- Vulnerability scanner
-- [[02 Systems/ThornixOS Lure OpenCanary|Lure Service]] -- Deception sensor
-- [[02 Systems/ThornixOS RetroArch Service|RetroArch Service]] -- Emulation
-- [[02 Systems/ThornixOS SDR Service|SDR Service]] -- SDR hardware
-- [[02 Systems/ThornixOS Spicetify Service|Spicetify Service]] -- Spotify theming
-- [[02 Systems/ThornixOS SSH Service|SSH Service]] -- SSH hardening
-- [[02 Systems/ThornixOS Steam Service|Steam Service]] -- Gaming
-- [[02 Systems/ThornixOS Suricata IDS|Suricata IDS]] -- Network IDS
-- [[02 Systems/ThornixOS Tablet Service|Tablet Service]] -- Drawing tablets
-- [[02 Systems/ThornixOS TheHive Service|TheHive Service]] -- Incident response
-- [[02 Systems/ThornixOS ThornBot Service|ThornBot Service]] -- Discord bot
-- [[02 Systems/ThornixOS ThornCloud ACME|ThornCloud ACME]] -- Internal CA
-- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden Service]] -- Password manager
-- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor Service]] -- EDR/DFIR
-- [[02 Systems/ThornixOS Zeek Service|Zeek Service]] -- Network sensor
-- [[02 Systems/ThornixOS GitOps Deployment|GitOps Deployment]] -- CI/CD pipeline
-- [[02 Systems/ThornixOS Audio Service|Audio]] -- PipeWire stack
-- [[02 Systems/ThornixOS Authentik Service|Authentik]] -- Identity
-- [[02 Systems/ThornixOS Capture Card Service|Capture Card]] -- Elgato
-- [[02 Systems/ThornixOS Codex Service|Codex]] -- Personal info
-- [[02 Systems/ThornixOS Forgejo Service|Forgejo]] -- Git forge
-- [[02 Systems/ThornixOS Immich Service|Immich]] -- Photos
-- [[02 Systems/ThornixOS Jellyfin Service|Jellyfin]] -- Media
-- [[02 Systems/ThornixOS Media Arr Stack|Media *arr]] -- Automation
-- [[02 Systems/ThornixOS MongoDB Service|MongoDB]] -- Database
-- [[02 Systems/ThornixOS Ollama Service|Ollama]] -- LLMs
-- [[02 Systems/ThornixOS OpenCTI Service|OpenCTI]] -- Threat intel
-- [[02 Systems/ThornixOS VMware Virtualization|VMware]] -- Virtualization
-- [[02 Systems/ThornixOS VR Service|VR]] -- WiVRn
-- [[02 Systems/ThornixOS Casebook TheHive|Casebook]] -- IR
-- [[02 Systems/ThornixOS Greenbone Service|Greenbone]] -- OpenVAS
-- [[02 Systems/ThornixOS Lure OpenCanary|Lure]] -- Honeypot
-- [[02 Systems/ThornixOS RetroArch Service|RetroArch]] -- Emulation
-- [[02 Systems/ThornixOS SDR Service|SDR]] -- Radio
-- [[02 Systems/ThornixOS Spicetify Service|Spicetify]] -- Spotify
-- [[02 Systems/ThornixOS SSH Service|SSH]] -- Hardening
-- [[02 Systems/ThornixOS Steam Service|Steam]] -- Gaming
-- [[02 Systems/ThornixOS Suricata IDS|Suricata]] -- IDS
-- [[02 Systems/ThornixOS Tablet Service|Tablet]] -- Tablets
-- [[02 Systems/ThornixOS TheHive Service|TheHive]] -- IR
-- [[02 Systems/ThornixOS ThornBot Service|ThornBot]] -- Discord bot
-- [[02 Systems/ThornixOS ThornCloud ACME|ThornCloud ACME]] -- ACME
-- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] -- Passwords
-- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor]] -- EDR
-- [[02 Systems/ThornixOS Zeek Service|Zeek]] -- Zeek
-- [[02 Systems/ThornixOS GitOps Deployment|GitOps]] -- Deployment
-- [[02 Systems/ThornixOS Audio Service|Audio]] -- PipeWire
-- [[02 Systems/ThornixOS Authentik Service|Authentik]] -- Identity
-- [[02 Systems/ThornixOS Capture Card Service|Capture Card]] -- Elgato
-- [[02 Systems/ThornixOS Codex Service|Codex]] -- Personal info
-- [[02 Systems/ThornixOS Forgejo Service|Forgejo]] -- Git forge
-- [[02 Systems/ThornixOS Immich Service|Immich]] -- Photos
-- [[02 Systems/ThornixOS Jellyfin Service|Jellyfin]] -- Media
-- [[02 Systems/ThornixOS Media Arr Stack|Media *arr]] -- *arr
-- [[02 Systems/ThornixOS MongoDB Service|MongoDB]] -- Database
-- [[02 Systems/ThornixOS Ollama Service|Ollama]] -- LLMs
-- [[02 Systems/ThornixOS OpenCTI Service|OpenCTI]] -- Threat intel
-- [[02 Systems/ThornixOS VMware Virtualization|VMware]] -- VMware
-- [[02 Systems/ThornixOS VR Service|VR]] -- WiVRn
-- [[02 Systems/ThornixOS Casebook TheHive|Casebook]] -- IR
-- [[02 Systems/ThornixOS Greenbone Service|Greenbone]] -- OpenVAS
-- [[02 Systems/ThornixOS Lure OpenCanary|Lure]] -- Honeypot
-- [[02 Systems/ThornixOS RetroArch Service|RetroArch]] -- Emulation
-- [[02 Systems/ThornixOS SDR Service|SDR]] -- Radio
-- [[02 Systems/ThornixOS Spicetify Service|Spicetify]] -- Spotify
-- [[02 Systems/ThornixOS SSH Service|SSH]] -- SSH
-- [[02 Systems/ThornixOS Steam Service|Steam]] -- Steam
-- [[02 Systems/ThornixOS Suricata IDS|Suricata]] -- Suricata
-- [[02 Systems/ThornixOS Tablet Service|Tablet]] -- Tablets
-- [[02 Systems/ThornixOS TheHive Service|TheHive]] -- TheHive
-- [[02 Systems/ThornixOS ThornBot Service|ThornBot]] -- ThornBot
-- [[02 Systems/ThornixOS ThornCloud ACME|ThornCloud ACME]] -- ACME
-- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] -- Vaultwarden
-- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor]] -- Velociraptor
-- [[02 Systems/ThornixOS Zeek Service|Zeek]] -- Zeek
-- [[02 Systems/ThornixOS GitOps Deployment|GitOps]] -- GitOps
-
 ## ThornixOS Service Modules (Alphabetical)
 
 - [[02 Systems/ThornixOS Audio Service|Audio Service]] -- PipeWire, WirePlumber, rtkit
@@ -228,6 +96,7 @@ Use this note as the index for reusable references, commands, and templates.
 - [[02 Systems/ThornixOS DisplayLink Service|DisplayLink Service]] -- Thunderbolt/USB-C docks
 - [[02 Systems/ThornixOS Fingerprint Service|Fingerprint Service]] -- ThinkPad T15 biometrics
 - [[02 Systems/ThornixOS Forgejo Service|Forgejo Service]] -- Git forge, SQLite
+- [[02 Systems/ThornixOS GitOps Deployment|GitOps Deployment]] -- Hydra/Forge/comin
 - [[02 Systems/ThornixOS Immich Service|Immich Service]] -- Photo management
 - [[02 Systems/ThornixOS Jellyfin Service|Jellyfin Service]] -- Media streaming
 - [[02 Systems/ThornixOS KSM Service|KSM Service]] -- Kernel Same-page Merging
@@ -236,7 +105,7 @@ Use this note as the index for reusable references, commands, and templates.
 - [[02 Systems/ThornixOS Ollama Service|Ollama Service]] -- LLM serving
 - [[02 Systems/ThornixOS OpenCTI Service|OpenCTI Service]] -- Threat intelligence
 - [[02 Systems/ThornixOS OBS Service|OBS Service]] -- Streaming/recording
-- [[02 Systems/ThornixOS RetroArch Service|RetroArch]] -- Emulation, Libretro
+- [[02 Systems/ThornixOS RetroArch|RetroArch]] -- Emulation, Libretro
 - [[02 Systems/ThornixOS SeaweedFS Service|SeaweedFS Service]] -- S3 object storage
 - [[02 Systems/ThornixOS Security Workflow Service|Security Workflow]] -- n8n automation
 - [[02 Systems/ThornixOS SDR Service|SDR Service]] -- HackRF, RTL-SDR
@@ -250,4 +119,11 @@ Use this note as the index for reusable references, commands, and templates.
 - [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden Service]] -- Password manager
 - [[02 Systems/ThornixOS Velociraptor Service|Velociraptor Service]] -- EDR/DFIR
 - [[02 Systems/ThornixOS Zeek Service|Zeek Service]] -- Network sensor
-- [[02 Systems/ThornixOS GitOps Deployment|GitOps Deployment]] -- Hydra/Forge/comin
+
+## Related
+
+- [[01 Maps/NixOS Map|NixOS Map]]
+- [[01 Maps/Software Map|Software Map]]
+- [[01 Maps/Projects Map|Projects Map]]
+- [[01 Maps/Improvements Map|Improvements Map]]
+- [[01 Maps/Security Map|Security Map]]

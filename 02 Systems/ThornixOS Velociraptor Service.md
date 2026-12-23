@@ -35,10 +35,6 @@ Velociraptor server on `hound` (172.16.25.57, endpoint-response role) — EDR/DF
             └───────────────┘ └──────────────┘
 ```
 
-## Module: `modules/services/velociraptor.nix`
-
-**Host**: hound (172.16.25.57, endpoint-response, production)
-
 ## Binary
 
 ```nix

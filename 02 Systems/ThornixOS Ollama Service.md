@@ -142,7 +142,7 @@ Configured via `services.ollama.package` (commented examples):
 
 Currently commented (defaults to auto). Uncomment for explicit GPU backend.
 
-## Preloaded Models
+## Preloaded Models (Nix Config)
 
 ```nix
 loadModels = [

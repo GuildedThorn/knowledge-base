@@ -50,7 +50,7 @@ OpenTabletDriver is an open-source, cross-platform tablet driver supporting 100+
 - Button mapping
 - Tilt support (where hardware supports)
 
-## Configuration
+## OpenTabletDriver Configuration
 
 ```bash
 # Launch GUI configurator
