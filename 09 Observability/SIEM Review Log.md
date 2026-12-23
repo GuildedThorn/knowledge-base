@@ -1,3 +1,9 @@
+---
+summary: Chronological SIEM/SOC review log and alert review notes.
+status: active
+tags: [observability, siem, log]
+---
+
 ## Purpose
 
 Append-only log of the scheduled SIEM review passes. A systemd user timer on the workstation (`siem-review.timer`, 3x daily at 06:52 / 14:52 / 22:52) runs `~/.local/bin/siem-review.sh`, which pulls the last 9 hours from Loki and Prometheus on `soc` and has Claude review it like a tier-1 analyst. Non-OK verdicts also raise a desktop notification.

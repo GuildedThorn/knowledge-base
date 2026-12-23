@@ -1,3 +1,9 @@
+---
+summary: Reference notes on Google Earth 3D photogrammetry API behavior and usage.
+status: active
+tags: [reference, geospatial, 3d]
+---
+
 ## Purpose
 
 Scoping reference for a possible high-fidelity terrain/building-mesh source for the [[07 Projects/vr-brain/Earth - Geo Engine Rewrite]], from [retroplasma/earth-reverse-engineering](https://github.com/retroplasma/earth-reverse-engineering) (archived 2022, read-only, MIT-style license). It decodes Google Earth's undocumented 3D satellite-mode API — actual textured photogrammetry meshes (terrain **and** buildings), not a heightmap-displaced grid like the current AWS Terrarium pipeline. Live-checked 2026-07-24: `kh.google.com/rt/earth/PlanetoidMetadata` still returns a real `application/x-protobuffer` response, so the endpoint is alive despite the client repo being unmaintained for ~4 years.

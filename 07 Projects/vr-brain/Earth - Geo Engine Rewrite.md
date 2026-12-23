@@ -1,3 +1,9 @@
+---
+summary: Design/notes for the Earth geo engine rewrite in the vr-brain/Celestial project.
+status: active
+tags: [projects, vr-brain, geo]
+---
+
 ## Purpose
 
 Rewrite the vr-brain Earth "from the bottom up" for the highest fidelity practical in Godot 4 C#, with a pluggable data-layer framework so any geospatial dataset can be added, usable on both desktop and VR. Decided 2026-07-24.

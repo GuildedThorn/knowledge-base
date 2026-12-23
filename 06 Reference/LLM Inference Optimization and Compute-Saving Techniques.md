@@ -1,3 +1,9 @@
+---
+summary: Reference on LLM inference optimization and compute-saving techniques.
+status: active
+tags: [reference, ai, llm, performance]
+---
+
 ## Purpose
 
 Survey of techniques for cutting LLM compute/token cost — model-level, serving-level, and application-level — plus what's directly applicable to how this vault's AI-driven systems ([[07 Projects/vr-brain/vr-brain - Overview|vr-brain - Overview]], [[07 Projects/ThornBot/ThornBot - Overview|ThornBot - Overview]]) and day-to-day Claude Code usage spend tokens. Compiled 2026-07-24, deepened same day with agentic-context-management specifics, RAG-vs-long-context numbers, PEFT fine-tuning, and known failure modes. Complements [[06 Reference/Local Embedding Models for Semantic Search|Local Embedding Models for Semantic Search]] (running embeddings locally rather than via API).

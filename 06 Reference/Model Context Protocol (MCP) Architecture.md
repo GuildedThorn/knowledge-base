@@ -1,3 +1,9 @@
+---
+summary: Reference notes on Model Context Protocol architecture and integration patterns.
+status: active
+tags: [reference, ai, mcp]
+---
+
 ## Purpose
 
 Reference for the protocol vr-brain's own [[07 Projects/vr-brain/vr-brain - Architecture|McpServer.cs]] implements a custom subset of — the standard MCP is a much fuller spec than the raw-TCP JSON-RPC bridge vr-brain runs today. Compiled 2026-07-24, checked against the [2026-07-28 MCP spec release candidate](https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/).

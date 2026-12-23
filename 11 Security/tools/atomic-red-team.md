@@ -1,3 +1,9 @@
+---
+summary: Notes for using Atomic Red Team to validate ATT&CK-mapped detections.
+status: active
+tags: [security, tools, purple-team]
+---
+
 # Atomic Red Team
 
 Small, portable **detection tests** mapped 1:1 to [MITRE ATT&CK](https://attack.mitre.org/) techniques — Red Canary's [atomic-red-team](https://github.com/redcanaryco/atomic-red-team). Each "atomic" is a single technique executed in isolation so you can answer one question: *when T1059.001 runs on this host, does my pipeline see it?* This is the purple-team bridge between the offensive side ([[11 Security/tools/tools-index|Tools Index]]) and the blue side ([[09 Observability/SIEM and SOC - Architecture|SIEM/SOC Architecture]]) — it exists to **validate detections**, not to gain access.

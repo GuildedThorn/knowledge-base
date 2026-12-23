@@ -1,5 +1,12 @@
+---
+summary: Assessment of ThornCloud SOC gaps, priorities, and implementation order.
+status: active
+tags: [security, observability, soc, planning]
+---
 
-• The short version: you already have the SIEM core. What’s missing is independent resilience, broader visibility, behavioral detection, and automatic response—not Elastic
+# SOC Gap Assessment
+
+The short version: you already have the SIEM core. What’s missing is independent resilience, broader visibility, behavioral detection, and automatic response—not Elastic
   or Wazuh.
 
   ### Highest-priority gaps

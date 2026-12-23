@@ -1,3 +1,9 @@
+---
+summary: Index of security tools, usage notes, and per-tool references.
+status: active
+tags: [security, tools, index]
+---
+
 # Offensive Tools — Index
 
 Per-tool references: the flags and invocations you actually reach for. Methodology lives in the [[11 Security/playbook/pentest-playbook-index|Pentest Playbook]]; this is the "how do I drive the tool" layer.

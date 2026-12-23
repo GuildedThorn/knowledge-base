@@ -1,3 +1,9 @@
+---
+summary: Notes on game AI compute optimization and bot performance techniques.
+status: active
+tags: [reference, game-dev, ai, performance]
+---
+
 ## Purpose
 
 Compute-saving techniques for game/bot AI (pathfinding, decision-making, per-tick updates) applicable to a dedicated server ticking many simultaneous agents. Compiled 2026-07-24 for direct application to [[07 Projects/SkyDestroyer/SkyDestroyer - Overview|SkyDestroyer - Overview]], whose bot AI (`NavGraph.cs`, `BotObject.cs`, `MasterAI.cs`, `CtfMasterAI.cs`, `CnhMasterAI.cs`, `BotManager.cs`, `PathKeeper.cs`) is ported byte-faithfully from the original C++ and ticks every game-mode bot every server frame. Complements [[06 Reference/Game CPU Performance and Profiling|Game CPU Performance and Profiling]] (general CPU/GC discipline) — this note is specific to AI decision/pathing cost.

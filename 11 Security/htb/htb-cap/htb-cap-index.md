@@ -1,3 +1,8 @@
+---
+summary: Campaign index for HTB Cap engagement notes.
+status: in-progress
+tags: [security, htb, campaign, index]
+---
 
 
 Name: cap

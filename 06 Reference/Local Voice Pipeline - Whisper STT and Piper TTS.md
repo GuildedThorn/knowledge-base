@@ -1,3 +1,9 @@
+---
+summary: Reference for a local voice pipeline using Whisper STT and Piper TTS.
+status: active
+tags: [reference, ai, voice, stt, tts]
+---
+
 ## Purpose
 
 Reference for offline speech I/O — the exact stack vr-brain's `VoiceInput.cs`/`Tts.cs` already run, plus the streaming upgrade path neither uses yet. Compiled 2026-07-24.

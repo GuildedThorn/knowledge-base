@@ -1,3 +1,9 @@
+---
+summary: Improvement backlog and code-audit notes for vr-brain/Celestial.
+status: inbox
+tags: [inbox, vr-brain]
+---
+
 ## Summary
 
 Where vr-brain has the most room to improve, from a review of the [[07 Projects/vr-brain/vr-brain - Architecture|Architecture]] doc on 2026-07-24.
