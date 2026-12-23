@@ -1,0 +1,28 @@
+name: KB Lint & Index Freshness
+
+on:
+  push:
+    paths:
+      - "**.md"
+      - ".claude/kb-lint.py"
+      - ".claude/gen-index.py"
+  pull_request:
+    paths:
+      - "**.md"
+      - ".claude/kb-lint.py"
+      - ".claude/gen-index.py"
+
+jobs:
+  kb-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lint vault links, frontmatter, and map duplicates
+        run: python3 .claude/kb-lint.py
+      - name: Verify generated index is up to date
+        run: |
+          python3 .claude/gen-index.py
+          git diff --exit-code -- INDEX.md .claude/index.json
