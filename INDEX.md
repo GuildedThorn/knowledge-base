@@ -5,37 +5,37 @@
 
 A one-file catalog of every note. **Read this first** to see the whole vault, then `read_note` the `slug` of only what you need — no folder scans.
 
-- **810 notes** · active: 779 · archived: 1 · in-progress: 13 · inbox: 3 · log: 2 · owned: 1 · planned: 2 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 3 · unactive: 1
+- **815 notes** · active: 780 · archived: 1 · in-progress: 15 · inbox: 3 · log: 4 · owned: 1 · planned: 2 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 3 · unactive: 1
 - Status: `active` (current) · `in-progress` (open work) · `log` · `inbox` · `template` · `superseded`/`archived` (history — usually skip).
 
 ## (root)
 
 - `agent` · **AGENT** · active _#root_ — Short operating contract for generating and updating notes in this vault.
 - `readme` · **README** · active _#root_ — Front door to the ThornCloud Obsidian knowledge base — start at INDEX.md or Welcome.
-- `soc` · **SOC** · active _#(root)_ — • The short version: you already have the SIEM core.
-- `start-here` · **Start Here** · active _#(root)_ — This vault uses a Map → Index → Notes hierarchy.
+- `soc` · **SOC** · active _#security_ — Assessment of ThornCloud SOC gaps, priorities, and implementation order.
+- `start-here` · **Start Here** · active _#root_ — Front door for navigating the vault by maps, indexes, and topic notes.
 - `welcome` · **Welcome** · active _#root_ — This is the working knowledge base for ThornCloud: networks, devices, software, operating systems, and the setup notes that keep all of it running.
 
 ## 00 Inbox
 
 - `00-inbox-inbox-processing` · **Inbox Processing** · inbox _#inbox_ — Process rough notes from `00 Inbox` into the correct long-term location.
-- `00-inbox-test` · **test** · inbox _#inbox_ — The same IP address appears in:
-- `00-inbox-vr-brain-improvement-areas` · **vr-brain Improvement Areas** · inbox _#inbox_ — Where vr-brain has the most room to improve, from a review of the Architecture doc on 2026-07-24.
+- `00-inbox-test` · **test** · inbox _#inbox_ — Captured ThornixOS refactoring audit and implementation plan (inbox scratch, deduplicated).
+- `00-inbox-vr-brain-improvement-areas` · **vr-brain Improvement Areas** · inbox _#inbox_ — Improvement backlog and code-audit notes for vr-brain/Celestial.
 
 ## 01 Maps
 
-- `01-maps-datasets-map` · **Datasets Map** · active _#maps_ — Use this note as the index for curated datasets, data dictionaries, and analysis entry points.
-- `01-maps-devices-map` · **Devices Map** · active _#maps_ — Use this note as the index for hardware inventory, device configurations, and software stacks.
-- `01-maps-hobbies-map` · **Hobbies Map** · active _#maps_ — Use this note as the index for personal hobby projects, research, and references.
-- `01-maps-improvements-map` · **Improvements Map** · active _#maps_ — Use this note as the index for tracking and planning infrastructure, security, and workflow improvements.
-- `01-maps-intelligence-map` · **Intelligence Map** · active _#maps_ — Use this note as the index for threat intelligence briefings and dossiers.
-- `01-maps-network-map` · **Network Map** · active _#maps_ — Use this note as the index for network infrastructure, topology, and access.
-- `01-maps-nixos-map` · **NixOS Map** · active _#maps_ — Use this note as the index for the NixOS fleet: 28 hosts across desktop, infrastructure, security, and lab roles.
-- `01-maps-observability-map` · **Observability Map** · active _#maps_ — Use this note as the index for monitoring, logging, alerting, and SOC operations.
-- `01-maps-projects-map` · **Projects Map** · active _#maps_ — Use this note as the index for active and archived projects with links to their architecture and implementation notes.
-- `01-maps-reference-map` · **Reference Map** · active _#maps_ — Use this note as the index for reusable references, commands, and templates.
-- `01-maps-security-map` · **Security Map** · active _#maps_ — Use this note as the index for security work — both offensive methodology (reusable pentest methodology, per-tool and per-payload references, live HTB/CTF camp…
-- `01-maps-software-map` · **Software Map** · active _#maps_ — Use this note as the index for software tools, configurations, and package management across devices.
+- `01-maps-datasets-map` · **Datasets Map** · active _#datasets_ — Index for curated dataset notes, provenance, and data dictionaries.
+- `01-maps-devices-map` · **Devices Map** · active _#devices_ — Index for hardware/device inventory and device-specific notes.
+- `01-maps-hobbies-map` · **Hobbies Map** · active _#hobbies_ — Index for hobby and maker projects (3D printing, SDR, emulation, music, VR, vehicles).
+- `01-maps-improvements-map` · **Improvements Map** · active _#improvements_ — Index for infrastructure, security, and workflow improvement trackers.
+- `01-maps-intelligence-map` · **Intelligence Map** · active _#intelligence_ — Index for intelligence briefings, threat actor dossiers, and threat intel notes.
+- `01-maps-network-map` · **Network Map** · active _#network_ — Index for network topology, segmentation, routing, DNS, VPN, and access notes.
+- `01-maps-nixos-map` · **NixOS Map** · active _#nixos_ — Index for the ThornixOS/NixOS fleet, hosts, modules, secrets, and deployment notes.
+- `01-maps-observability-map` · **Observability Map** · active _#observability_ — Index for SIEM/SOC, monitoring, dashboards, logging, and alerting notes.
+- `01-maps-projects-map` · **Projects Map** · active _#projects_ — Index for active and archived projects and their implementation notes.
+- `01-maps-reference-map` · **Reference Map** · active _#reference_ — Index for reusable references, commands, templates, and research libraries.
+- `01-maps-security-map` · **Security Map** · active _#security_ — Index for offensive/defensive security methodology, campaigns, tooling, and ThornixOS security services.
+- `01-maps-software-map` · **Software Map** · active _#software_ — Index for software tools, configs, and ThornixOS service notes across the fleet.
 
 ## 02 Systems
 
@@ -64,7 +64,6 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `02-systems-thornixos-authentik-service` · **ThornixOS Authentik Service** · active _#reference_ — Authentik identity provider on identity host: PostgreSQL 16, custom Python 3.14 with Django package fixes, systemd hardening, first-boot secret generation, backup integration, Nginx TLS termination.
 - `02-systems-thornixos-bluetooth-service` · **ThornixOS Bluetooth Service** · active _#reference_ — Bluetooth on nixos: BlueZ with blueman, auto-enable, fast connect, experimental features, privacy=device, game controller support (hid-sony), uinput, blueman GUI.
 - `02-systems-thornixos-capture-card-service` · **ThornixOS Capture Card Service** · active _#reference_ — Elgato 4K Pro capture card preview service on nixos/viewfinder: PCIe card detection via udev, Hyprland headless output, mpv fullscreen preview, uaccess permissions.
-- `02-systems-thornixos-casebook-thehive` · **ThornixOS Casebook TheHive** · active _#reference_ — Casebook (TheHive) incident response on casebook host: Docker Compose (Cassandra 4.1, Elasticsearch 8.19, TheHive 5.7.3), SHA256-pinned, admin bootstrap, health checks, ACME cert.
 - `02-systems-thornixos-clamav-service` · **ThornixOS ClamAV Service** · active _#reference_ — ClamAV antivirus on nixos/scout: daemon + freshclam updater, signature database auto-update, manual scan via clamscan.
 - `02-systems-thornixos-codex-service` · **ThornixOS Codex Service** · active _#reference_ — Codex personal information stack on codex host: SearXNG private search, Miniflux RSS reader, RSS-Bridge (GitHub), custom news API with read-only Miniflux access, PostgreSQL 16, ACME certs, seed feeds.
 - `02-systems-thornixos-desktop-profiles` · **ThornixOS Desktop Profiles** · active _#reference_ — ThornixOS desktop profiles: 4 modules for desktop configuration.
@@ -120,18 +119,24 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `03-devices-devices-index` · **Devices Index** · active _#reference_ — Hardware inventory, device-specific research, and software stacks across the homelab and workstations.
 - `03-devices-docks-and-displays` · **Docks and Displays** · active _#devices_ — Document DisplayLink dock/monitor handling across the fleet.
 - `03-devices-04-software-firefox` · **Firefox** · active _#software_ — Document the Firefox setup declared in `modules/home-manager/firefox.nix`.
+- `03-devices-04-software-firewall-software` · **firewall Software** · active _#software_ — Verified software stack for the NixOS edge firewall (`firewall`): nftables, Suricata, WireGuard, Unbound/Kea exporters, sshguard, health watchdogs.
 - `03-devices-04-software-ghosttty` · **GhostTTY** · active _#software_ — Document the Ghostty terminal setup declared in `modules/home-manager/ghostty.nix`.
 - `03-devices-04-software-glance` · **Glance** · active _#software_ — Document the Glance dashboard setup, managed by `modules/users/thorn-glance.nix` in `ThornixOS`.
 - `03-devices-granite` · **granite** · active _#devices_ — `granite` host (172.16.25.4): NixOS storage host running `platter` ZFS pool, NFS exports. Services: Jellyfin, MongoDB, Immich, SeaweedFS, Media Arr stack as Podman containers. No TrueNAS.
+- `03-devices-04-software-granite-software` · **granite Software** · active _#software_ — Verified software stack for `granite` (172.16.25.4): ZFS `platter`, NFS, Forgejo, Jellyfin, Immich, SeaweedFS, MongoDB, Media *arr, Harmonia Nix cache, Kiwix wiki.
 - `03-devices-hp-mini-pc` · **HP Mini PC** · active _#devices_ — Service host for NGINX reverse proxying, internal web services, DNS, and supporting network infrastructure workloads.
+- `03-devices-04-software-hp-mini-pc-software` · **HP Mini PC Software** · active _#software_ — Software inventory for the HP Mini PC (`mitm`): NGINX reverse proxy, disabled SearXNG, shared SSH/ClamAV/Bluetooth modules; note on missing host in current ThornixOS inventory.
 - `03-devices-mac-pro-5-1` · **Mac Pro 5,1** · active _#devices_ — Mac Pro 5,1 NixOS and Proxmox hypervisor hosting the websites and SOC virtual machines on ThornCloud OPT1.
+- `03-devices-04-software-mac-pro-software` · **Mac Pro Software** · active _#software_ — Verified software stack for the Mac Pro / Proxmox hypervisor (`mac`): Proxmox VE, Zeek, KSM, ClamAV, canary, and XFCE+i3 user profile.
 - `03-devices-main-pc` · **Main PC** · active _#devices_ — Primary workstation for software development, VMware-based development VMs, finance, gaming, and general desktop use.
+- `03-devices-04-software-main-pc-software` · **Main PC Software** · active _#software_ — Verified software stack for the Main PC (`nixos`): desktop apps, dev/AI tooling, gaming/VR/SDR, security modules, and Home Manager programs.
 - `03-devices-04-software-matcha` · **Matcha** · active _#software_ — Track the Matcha terminal email client setup, managed by the `thorn.programs.matcha` Home Manager module (`modules/home-manager/matcha.nix` in `ThornixOS`).
 - `03-devices-nixos-edge-firewall` · **NixOS Edge Firewall** · active _#devices_ — ThornixOS edge firewall host: NixOS server at 172.16.25.1 running thorn-headless with Suricata IDS, manual nftables firewall, WireGuard/OpenVPN, and hardware monitoring.
 - `03-devices-04-software-nixvim` · **NixVim** · active _#software_ — Track the NixVim setup managed by `modules/home-manager/nixvim/` in `ThornixOS` — since split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymap…
 - `03-devices-04-software-obsidian` · **Obsidian** · active _#software_ — Track plugins, sync decisions, workflow habits, and vault conventions for this knowledge base itself.
 - `03-devices-04-software-shell-environment` · **Shell Environment** · active _#software_ — Document the shared shell/CLI tooling declared in `modules/home-manager/base.nix`, previously only mentioned in passing from other notes.
 - `03-devices-04-software-software-index` · **Software Index** · active _#reference_ — Installed software, package versions, and configuration notes across all managed devices.
+- `03-devices-04-software-thinkpad-software` · **ThinkPad Software** · active _#software_ — Verified software stack for the ThinkPad T15 (`scout`): Hyprland, ThinkPad power/fan tooling, WireGuard road-warrior, and laptop desktop apps.
 - `03-devices-thinkpad-t15` · **ThinkPad T15** · active _#devices_ — Remote network management, software development, and personal finance.
 - `03-devices-truenas` · **TrueNAS** · active _#devices_ — TrueNAS has been completely removed. The `granite` host (172.16.25.4) now runs NixOS directly managing the `platter` ZFS pool, NFS exports, and all services as Podman containers.
 - `03-devices-04-software-typst` · **Typst** · planned _#software_ — Typst markup-based typesetting system and its typst.app web editor — a candidate tool, not yet declared in ThornixOS.
@@ -144,7 +149,6 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 
 - `05-network-dns` · **DNS** · active _#network_ — Document DNS design, upstream resolvers, local DNS services, and host-specific resolution behavior across ThornCloud.
 - `05-network-firewall-mitm` · **Firewall - mitm** · active _#network_ — Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud NixOS edge firewall router.
-- `05-network-host-26-ip-inventory` · **Host %26 IP Inventory** · active _#network_
 - `05-network-host-ip-inventory` · **Host & IP Inventory** · active _#network_ — Single source of truth for ThornCloud subnets, firewall interfaces, host IPs, and service endpoints.
 - `05-network-network-index` · **Network Index** · active _#reference_ — Physical and logical network topology, VLANs, routing, VPN, and access infrastructure.
 - `05-network-nixos-edge-firewall` · **NixOS Edge Firewall** · active _#network_ — NixOS edge firewall policy: interface separation, nftables rules, Suricata IDS, WireGuard/OpenVPN, inter-zone routing, and validation procedures for the ThornCloud firewall host.
@@ -303,7 +307,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-databases-storage-foundationdb-unbundled-transactional-kv` · **foundationdb-unbundled-transactional-kv** · active _#reference_ — FoundationDB is a distributed transactional key-value store with a disaggregated transaction, log, and storage architecture.
 - `06-reference-engineering-observability-sre-four-golden-signals` · **four-golden-signals** · active _#reference_ — Google SRE guidance to monitor latency, traffic, errors, and saturation as the core signals of a user-facing system's health.
 - `06-reference-engineering-graphics-vr-compute-frustum-occlusion-culling` · **frustum-occlusion-culling** · active _#reference_ — Rejecting geometry outside the view frustum or hidden behind other objects before it reaches the rasterizer.
-- `06-reference-game-ai-compute-optimization-and-bot-performance` · **Game AI Compute Optimization and Bot Performance** · active _#reference_ — Compute-saving techniques for game/bot AI (pathfinding, decision-making, per-tick updates) applicable to a dedicated server ticking many simultaneous agents.
+- `06-reference-game-ai-compute-optimization-and-bot-performance` · **Game AI Compute Optimization and Bot Performance** · active _#reference_ — Notes on game AI compute optimization and bot performance techniques.
 - `06-reference-game-cpu-performance-and-profiling` · **Game CPU Performance and Profiling** · active _#reference_ — CPU-side game performance — profiling methodology, Godot's built-in tools, C#/.NET GC behavior, marshalling overhead, multithreading, physics tuning.
 - `06-reference-game-networking-and-netcode-patterns` · **Game Networking and Netcode Patterns** · active _#reference_ — Canonical multiplayer netcode patterns — client-server prediction/reconciliation, lag compensation, snapshot compression, rollback, tick rate, reliable UDP.
 - `06-reference-engineering-csharp-dotnet-garbage-collection-and-allocation` · **garbage-collection-and-allocation** · active _#reference_ — .NET GC trades automatic memory management for allocation patterns, pause behavior, generations, and large-object-heap concerns.
@@ -313,7 +317,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-godot-engine-architecture-and-patterns` · **Godot Engine Architecture and Patterns** · active _#reference_ — General Godot 4 engine architecture — scene tree vs ECS, signals, autoloads, Resources, GDScript vs C#, groups, performance patterns, gameplay state machines.
 - `06-reference-godot-input-handling-and-keybind-design` · **Godot Input Handling and Keybind Design** · active _#reference_ — Godot's InputMap/Action system vs raw keycode checks, retrofit path, and keybind UX conventions for UI-heavy spatial tools like vr-brain.
 - `06-reference-godot-ui-architecture-and-control-nodes` · **Godot UI Architecture and Control Nodes** · active _#reference_ — Professional Godot 4 UI development — Control layout/anchors/containers, the Theme/StyleBox system, focus navigation, and MVVM-style decoupling from game state.
-- `06-reference-google-earth-3d-photogrammetry-api-kh-google-com` · **Google Earth 3D Photogrammetry API (kh.google.com)** · active _#reference_ — Scoping reference for a possible high-fidelity terrain/building-mesh source for the 07 Projects/vr-brain/Earth - Geo Engine Rewrite, from retroplasma/earth-rev…
+- `06-reference-google-earth-3d-photogrammetry-api-kh-google-com` · **Google Earth 3D Photogrammetry API (kh.google.com)** · active _#reference_ — Reference notes on Google Earth 3D photogrammetry API behavior and usage.
 - `06-reference-engineering-systems-distributed-google-file-system` · **google-file-system** · active _#reference_ — GFS is a distributed file system designed for large files, sequential workloads, chunk replication, and commodity-machine failure.
 - `06-reference-3d-mapping-platforms-google-maps-platform-photorealistic-3d-tiles` · **google-maps-platform-photorealistic-3d-tiles** · active _#reference_ — Google Maps Platform Photorealistic 3D Tiles exposes Google's textured 3D real-world mesh through the Map Tiles API for compatible 3D Tiles renderers.
 - `06-reference-engineering-systems-distributed-gossip-protocols` · **gossip-protocols** · active _#reference_ — Gossip protocols disseminate information and detect membership by randomized periodic peer-to-peer exchange resembling epidemic spread.
@@ -383,13 +387,13 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-linux-nix-systems-linux-process-scheduler` · **linux-process-scheduler** · active _#reference_ — How the Linux kernel picks which runnable task runs next, from CFS virtual runtime to the EEVDF replacement scheduler.
 - `06-reference-engineering-linux-nix-systems-linux-processes-signals-and-exec` · **linux-processes-signals-and-exec** · active _#reference_ — Linux process control centers on fork/clone, exec, wait, signals, file descriptors, and exit status.
 - `06-reference-engineering-linux-nix-systems-linux-scheduler-cgroups-and-priority` · **linux-scheduler-cgroups-and-priority** · active _#reference_ — Linux scheduling uses policies, priorities, CPU affinity, cgroups, and pressure signals to allocate CPU under contention.
-- `06-reference-llm-inference-optimization-and-compute-saving-techniques` · **LLM Inference Optimization and Compute-Saving Techniques** · active _#reference_ — Survey of techniques for cutting LLM compute/token cost — model-level, serving-level, and application-level — plus what's directly applicable to how this vault…
+- `06-reference-llm-inference-optimization-and-compute-saving-techniques` · **LLM Inference Optimization and Compute-Saving Techniques** · active _#reference_ — Reference on LLM inference optimization and compute-saving techniques.
 - `06-reference-engineering-ai-ml-systems-llm-inference-kv-cache-and-quantization` · **llm-inference-kv-cache-and-quantization** · active _#reference_ — LLM inference performance is dominated by prefill/decode phases, KV cache memory, batching, quantization, and memory bandwidth.
 - `06-reference-engineering-ai-ml-systems-llm-serving-pagedattention-flashattention-tensorrt` · **llm-serving-pagedattention-flashattention-tensorrt** · active _#reference_ — Modern LLM serving improves throughput and latency with KV-cache management, IO-aware attention kernels, batching, quantization, and GPU-specific runtimes.
 - `06-reference-engineering-software-architecture-llvm-compiler-pipeline` · **llvm-compiler-pipeline** · active _#reference_ — LLVM-based compilers typically lex, parse, build an AST, emit LLVM IR, optimize, JIT or lower to object code, and attach debug information.
 - `06-reference-engineering-networking-protocols-load-balancing-and-reverse-proxies` · **load-balancing-and-reverse-proxies** · active _#reference_ — Load balancers and reverse proxies route traffic, terminate TLS, enforce policy, perform health checks, and shape failure behavior.
 - `06-reference-local-embedding-models-for-semantic-search` · **Local Embedding Models for Semantic Search** · active _#reference_ — Running local text embedding models from C#/.NET via ONNX Runtime — model choice, incremental re-embedding, brute-force cosine similarity at vault scale. Direct path to vr-brain's flagged SemanticIndex upgrade.
-- `06-reference-local-voice-pipeline-whisper-stt-and-piper-tts` · **Local Voice Pipeline - Whisper STT and Piper TTS** · active _#reference_ — Reference for offline speech I/O — the exact stack vr-brain's `VoiceInput.cs`/`Tts.cs` already run, plus the streaming upgrade path neither uses yet.
+- `06-reference-local-voice-pipeline-whisper-stt-and-piper-tts` · **Local Voice Pipeline - Whisper STT and Piper TTS** · active _#reference_ — Reference for a local voice pipeline using Whisper STT and Piper TTS.
 - `06-reference-engineering-systems-distributed-logical-clocks-and-vector-clocks` · **logical-clocks-and-vector-clocks** · active _#reference_ — Logical clocks capture ordering without relying on synchronized wall clocks; vector clocks detect causality and concurrency.
 - `06-reference-engineering-observability-sre-logs-loki-and-structured-logging` · **logs-loki-and-structured-logging** · active _#reference_ — Structured logs preserve event details for investigation while label/index choices determine cost and query performance.
 - `06-reference-engineering-ai-ml-systems-lora-fine-tuning` · **lora-fine-tuning** · active _#reference_ — Low-rank adapter matrices injected into frozen weights to fine-tune large models with a fraction of trainable parameters.
@@ -408,7 +412,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-algorithms-cs-minimum-spanning-tree` · **minimum-spanning-tree** · active _#reference_ — Lowest-total-weight tree connecting all graph vertices, built greedily by Kruskal's or Prim's algorithm.
 - `06-reference-engineering-ai-ml-systems-mixture-of-experts` · **mixture-of-experts** · active _#reference_ — Sparsely-activated expert layers with a learned router that scale parameter count without proportional compute per token.
 - `06-reference-engineering-ai-ml-systems-mlops-data-versioning` · **mlops-data-versioning** · active _#reference_ — MLOps coordinates datasets, features, training code, model artifacts, evaluation, deployment, monitoring, and rollback.
-- `06-reference-model-context-protocol-mcp-architecture` · **Model Context Protocol (MCP) Architecture** · active _#reference_ — Reference for the protocol vr-brain's own McpServer.cs implements a custom subset of — the standard MCP is a much fuller spec than the raw-TCP JSON-RPC bridge …
+- `06-reference-model-context-protocol-mcp-architecture` · **Model Context Protocol (MCP) Architecture** · active _#reference_ — Reference notes on Model Context Protocol architecture and integration patterns.
 - `06-reference-engineering-ai-ml-systems-model-serving-patterns` · **model-serving-patterns** · active _#reference_ — Model serving turns trained artifacts into reliable APIs with batching, autoscaling, versioning, monitoring, and rollback.
 - `06-reference-engineering-graphics-vr-compute-monte-carlo-path-tracing` · **monte-carlo-path-tracing** · active _#reference_ — Solving the rendering equation by stochastically sampling light-transport paths with importance sampling.
 - `06-reference-engineering-networking-protocols-mpls` · **mpls** · active _#reference_ — Forwarding architecture that switches packets by short labels along label-switched paths, enabling traffic engineering and VPNs.
@@ -569,7 +573,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 ## 07 Projects
 
 - `07-projects-ci4k-ci4k-overview` · **CI4k - Overview** · active _#projects_ — Document the architecture and purpose of the `CI4k` project.
-- `07-projects-vr-brain-earth-geo-engine-rewrite` · **Earth - Geo Engine Rewrite** · active _#projects_ — Rewrite the vr-brain Earth "from the bottom up" for the highest fidelity practical in Godot 4 C, with a pluggable data-layer framework so any geospatial datase…
+- `07-projects-vr-brain-earth-geo-engine-rewrite` · **Earth - Geo Engine Rewrite** · active _#projects_ — Design/notes for the Earth geo engine rewrite in the vr-brain/Celestial project.
 - `07-projects-vr-brain-earth-national-map-viewer-target` · **Earth - National Map Viewer Target** · active _#project_ — Design target for making vr-brain Earth behave like an immersive National Map-style viewer: searchable layers, elevation inspection, measurement, terrain profiles, and official USGS data sources.
 - `07-projects-guildedthorn-com-guildedthorn-com-api-and-services` · **GuildedThorn.com - API and Services** · active _#projects_ — Provide a compact API and integration reference for GuildedThorn.com.
 - `07-projects-guildedthorn-com-guildedthorn-com-backend` · **GuildedThorn.com - Backend** · active _#projects_ — Describe the ASP.NET Core backend structure for GuildedThorn.com.
@@ -598,6 +602,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `08-improvements-ideas-backlog` · **Ideas Backlog** · log _#improvements_ — A single brainstorm of things this vault will likely grow into, based on everything documented so far — a starting point to accept, reject, or reprioritize, no…
 - `08-improvements-improvements-index` · **Improvements Index** · active _#reference_ — Tracking and planning for infrastructure, security, and workflow improvements across the fleet.
 - `08-improvements-improvements-tracker` · **Improvements Tracker** · in-progress _#improvements_ — Use this note as the index for things that still need work, cleanup, or completion.
+- `08-improvements-kb-content-audit` · **KB Content Audit** · active _#improvements_ — Results of a vault-wide content audit — duplicates resolved, merge/archive proposals, and lint/CI wiring.
 - `08-improvements-main-pc-follow-up` · **Main PC Follow-Up** · in-progress _#improvements_ — Track unfinished device and host documentation for the main workstation.
 - `08-improvements-network-improvements` · **Network Improvements** · in-progress _#improvements_ — Track unfinished network work across routing, firewalling, DNS, remote access, and documentation.
 - `08-improvements-nixos-improvements` · **NixOS Improvements** · in-progress _#improvements_ — Track unfinished work around host config, secrets, deployment flow, and documentation for `ThornixOS`.
@@ -609,7 +614,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 
 - `09-observability-grafana` · **Grafana** · active _#observability_ — Document Grafana usage across ThornCloud for dashboards and SIEM visualization.
 - `09-observability-siem-and-soc-architecture` · **SIEM and SOC - Architecture** · active _#observability_ — Architecture of ThornCloud's SIEM/SOC.
-- `09-observability-siem-review-log` · **SIEM Review Log** · active _#observability_ — Append-only log of the scheduled SIEM review passes.
+- `09-observability-siem-review-log` · **SIEM Review Log** · active _#observability_ — Chronological SIEM/SOC review log and alert review notes.
 - `09-observability-soc-live-status` · **SOC Live Status** · active _#observability_ — The in-world anchor for ThornCloud's SOC — a persistent orb you fly to instead of a floating Grafana tab.
 
 ## 10 Hobbies
@@ -634,7 +639,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `11-security-mobile-hardware-apple-platform-security-ios` · **apple-platform-security-ios** · active _#security_ — Apple platform security layers hardware roots of trust, secure boot, code signing, sandboxing, data protection, and privacy controls.
 - `11-security-threat-intel-apt29-midnight-blizzard` · **apt29-midnight-blizzard** · active _#security_ — APT29 is a Russian SVR-attributed cluster associated with stealthy espionage, cloud identity abuse, and supply-chain compromise.
 - `11-security-techniques-as-rep-roasting` · **as-rep-roasting** · active _#security_ — Abusing accounts with Kerberos pre-authentication disabled to obtain crackable AS-REP responses without any prior credentials.
-- `11-security-tools-atomic-red-team` · **atomic-red-team** · active _#security_ — Small, portable detection tests mapped 1:1 to MITRE ATT&CK techniques — Red Canary's atomic-red-team.
+- `11-security-tools-atomic-red-team` · **atomic-red-team** · active _#security_ — Notes for using Atomic Red Team to validate ATT&CK-mapped detections.
 - `11-security-cloud-container-aws-iam-privilege-escalation` · **aws-iam-privilege-escalation** · active _#security_ — AWS IAM privilege escalation abuses dangerous permission combinations to create, pass, update, or assume more powerful access.
 - `11-security-web-advanced-blind-sql-injection` · **blind-sql-injection** · active _#security_ — SQL injection recovered without visible output using boolean-conditional, error-based, and time-delay inference channels.
 - `11-security-tools-bloodhound` · **bloodhound** · active _#security_ — BloodHound — collect AD data (SharpHound/bloodhound-python), map shortest path to Domain Admin.
@@ -695,9 +700,9 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `11-security-htb-htb-bedsides-htb-bedsides-08-pdfminer-cve` · **HTB Bedsides · 08 · Foothold vuln = CVE-2025-64512 (pdfminer.six pickle RCE)** · active _#htb_ — Double insecure-deserialization chain: pdfminer pickle RCE → shell in a processing container; a second deserialization bug on another service → root on the hos…
 - `11-security-htb-htb-bedsides-htb-bedsides-09-exploit-build` · **HTB Bedsides · 09 · Exploit build (pdfminer pickle RCE)** · active _#htb_ — 1.
 - `11-security-htb-htb-bedsides-htb-bedsides-10-root` · **HTB Bedsides · 10 · Root (esm.sh/x LFI → dev SSH key → torch pickle RCE)** · active _#htb_ — Picks up from htb-bedsides-09-exploit-build: shell as `datawrangler` inside
-- `11-security-htb-htb-cap-htb-cap-index` · **htb-cap-index** · active _#security_ — Name: cap
+- `11-security-htb-htb-cap-htb-cap-index` · **htb-cap-index** · in-progress _#security_ — Campaign index for HTB Cap engagement notes.
 - `11-security-htb-htb-cobblestone-htb-cobblestone-index` · **htb-cobblestone-index** · in-progress _#security_ — HTB Cobblestone engagement log — custom PHP app suite (Billy 1.9.2), vote SSRF/XSS reviewer lead.
-- `11-security-htb-htb-management-htb-management-index` · **htb-management-index** · active _#security_ — Name: management
+- `11-security-htb-htb-management-htb-management-index` · **htb-management-index** · in-progress _#security_ — Campaign index for HTB Management engagement notes.
 - `11-security-htb-htb-bedsides-htb-bedsides-index` · **HTB: Bedsides — Campaign Index** · rooted _#htb_ — Step-by-step log of an authorized Hack The Box engagement.
 - `11-security-web-advanced-http-host-header-attacks` · **http-host-header-attacks** · active _#security_ — Abusing the Host and forwarding headers to poison links, bypass auth, or reach virtual-host routing flaws.
 - `11-security-web-advanced-http-parameter-pollution` · **http-parameter-pollution** · active _#security_ — Supplying duplicate parameters to exploit inconsistent parsing between application layers and WAFs.
@@ -808,7 +813,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `11-security-techniques-techniques-index` · **techniques-index** · active _#security_ — Index of reusable ATT&CK-style technique notes for defensive research, hunting, and detection design.
 - `11-security-dfir-detection-threat-informed-defense-d3fend` · **threat-informed-defense-d3fend** · active _#security_ — Threat-informed defense maps real adversary behavior to defensive controls, using ATT&CK for behavior and D3FEND for countermeasure vocabulary.
 - `11-security-threat-intel-threat-intel-index` · **threat-intel-index** · active _#security_ — Index of malware-family, threat-actor, and campaign digests in the security research library.
-- `11-security-tools-tools-index` · **tools-index** · active _#security_ — Per-tool references: the flags and invocations you actually reach for.
+- `11-security-tools-tools-index` · **tools-index** · active _#security_ — Index of security tools, usage notes, and per-tool references.
 - `11-security-threat-intel-trickbot-qakbot` · **trickbot-qakbot** · active _#security_ — TrickBot and QakBot are modular banking-trojan loader ecosystems that evolved into ransomware delivery infrastructure.
 - `11-security-techniques-uac-bypass` · **uac-bypass** · active _#security_ — Elevating from medium to high integrity without a prompt by abusing auto-elevating binaries and hijacked registry paths.
 - `11-security-mobile-hardware-uefi-bootkits-and-secure-boot` · **uefi-bootkits-and-secure-boot** · active _#security_ — UEFI bootkits persist below the operating system by modifying boot components, weakening trust in startup and endpoint remediation.
@@ -865,6 +870,6 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 ## VR Brain
 
 - `vr-brain-briefings-2026-07-22` · **2026-07-22** · log _#briefing_ — Quiet, healthy constellation.
-- `vr-brain-briefings-2026-07-23` · **2026-07-23** · active _#vr-brain_ — A busy day: a whole new security wing lit up, and vr-brain itself grew a sky.
-- `vr-brain-briefings-2026-07-24` · **2026-07-24** · active _#vr-brain_ — vr-brain - Overview · vr-brain - Architecture · Host nixos
+- `vr-brain-briefings-2026-07-23` · **2026-07-23** · log _#vr-brain_ — VR Brain daily briefing for 2026-07-23.
+- `vr-brain-briefings-2026-07-24` · **2026-07-24** · log _#vr-brain_ — VR Brain daily briefing for 2026-07-24.
 - `vr-brain-captures-20260814-153930-bash` · **Capture - bash** · active _#vr-brain_ — !20260814-153930-bash.png

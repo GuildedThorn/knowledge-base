@@ -28,9 +28,12 @@
     "folder": "(root)",
     "status": "active",
     "tags": [
-      "(root)"
+      "security",
+      "observability",
+      "soc",
+      "planning"
     ],
-    "summary": "• The short version: you already have the SIEM core."
+    "summary": "Assessment of ThornCloud SOC gaps, priorities, and implementation order."
   },
   {
     "slug": "start-here",
@@ -39,9 +42,10 @@
     "folder": "(root)",
     "status": "active",
     "tags": [
-      "(root)"
+      "root",
+      "navigation"
     ],
-    "summary": "This vault uses a Map → Index → Notes hierarchy."
+    "summary": "Front door for navigating the vault by maps, indexes, and topic notes."
   },
   {
     "slug": "welcome",
@@ -72,9 +76,11 @@
     "folder": "00 Inbox",
     "status": "inbox",
     "tags": [
-      "inbox"
+      "inbox",
+      "thornixos",
+      "refactoring"
     ],
-    "summary": "The same IP address appears in:"
+    "summary": "Captured ThornixOS refactoring audit and implementation plan (inbox scratch, deduplicated)."
   },
   {
     "slug": "00-inbox-vr-brain-improvement-areas",
@@ -83,9 +89,10 @@
     "folder": "00 Inbox",
     "status": "inbox",
     "tags": [
-      "inbox"
+      "inbox",
+      "vr-brain"
     ],
-    "summary": "Where vr-brain has the most room to improve, from a review of the Architecture doc on 2026-07-24."
+    "summary": "Improvement backlog and code-audit notes for vr-brain/Celestial."
   },
   {
     "slug": "01-maps-datasets-map",
@@ -94,9 +101,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "datasets",
+      "map"
     ],
-    "summary": "Use this note as the index for curated datasets, data dictionaries, and analysis entry points."
+    "summary": "Index for curated dataset notes, provenance, and data dictionaries."
   },
   {
     "slug": "01-maps-devices-map",
@@ -105,9 +113,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "devices",
+      "map"
     ],
-    "summary": "Use this note as the index for hardware inventory, device configurations, and software stacks."
+    "summary": "Index for hardware/device inventory and device-specific notes."
   },
   {
     "slug": "01-maps-hobbies-map",
@@ -116,9 +125,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "hobbies",
+      "map"
     ],
-    "summary": "Use this note as the index for personal hobby projects, research, and references."
+    "summary": "Index for hobby and maker projects (3D printing, SDR, emulation, music, VR, vehicles)."
   },
   {
     "slug": "01-maps-improvements-map",
@@ -127,9 +137,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "improvements",
+      "map"
     ],
-    "summary": "Use this note as the index for tracking and planning infrastructure, security, and workflow improvements."
+    "summary": "Index for infrastructure, security, and workflow improvement trackers."
   },
   {
     "slug": "01-maps-intelligence-map",
@@ -138,9 +149,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "intelligence",
+      "map"
     ],
-    "summary": "Use this note as the index for threat intelligence briefings and dossiers."
+    "summary": "Index for intelligence briefings, threat actor dossiers, and threat intel notes."
   },
   {
     "slug": "01-maps-network-map",
@@ -149,9 +161,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "network",
+      "map"
     ],
-    "summary": "Use this note as the index for network infrastructure, topology, and access."
+    "summary": "Index for network topology, segmentation, routing, DNS, VPN, and access notes."
   },
   {
     "slug": "01-maps-nixos-map",
@@ -160,9 +173,11 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "nixos",
+      "systems",
+      "map"
     ],
-    "summary": "Use this note as the index for the NixOS fleet: 28 hosts across desktop, infrastructure, security, and lab roles."
+    "summary": "Index for the ThornixOS/NixOS fleet, hosts, modules, secrets, and deployment notes."
   },
   {
     "slug": "01-maps-observability-map",
@@ -171,9 +186,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "observability",
+      "map"
     ],
-    "summary": "Use this note as the index for monitoring, logging, alerting, and SOC operations."
+    "summary": "Index for SIEM/SOC, monitoring, dashboards, logging, and alerting notes."
   },
   {
     "slug": "01-maps-projects-map",
@@ -182,9 +198,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "projects",
+      "map"
     ],
-    "summary": "Use this note as the index for active and archived projects with links to their architecture and implementation notes."
+    "summary": "Index for active and archived projects and their implementation notes."
   },
   {
     "slug": "01-maps-reference-map",
@@ -193,9 +210,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "reference",
+      "map"
     ],
-    "summary": "Use this note as the index for reusable references, commands, and templates."
+    "summary": "Index for reusable references, commands, templates, and research libraries."
   },
   {
     "slug": "01-maps-security-map",
@@ -204,9 +222,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "security",
+      "map"
     ],
-    "summary": "Use this note as the index for security work — both offensive methodology (reusable pentest methodology, per-tool and per-payload references, live HTB/CTF camp…"
+    "summary": "Index for offensive/defensive security methodology, campaigns, tooling, and ThornixOS security services."
   },
   {
     "slug": "01-maps-software-map",
@@ -215,9 +234,10 @@
     "folder": "01 Maps",
     "status": "active",
     "tags": [
-      "maps"
+      "software",
+      "map"
     ],
-    "summary": "Use this note as the index for software tools, configurations, and package management across devices."
+    "summary": "Index for software tools, configs, and ThornixOS service notes across the fleet."
   },
   {
     "slug": "02-systems-nixos-base-install",
@@ -537,25 +557,6 @@
       "pcie"
     ],
     "summary": "Elgato 4K Pro capture card preview service on nixos/viewfinder: PCIe card detection via udev, Hyprland headless output, mpv fullscreen preview, uaccess permissions."
-  },
-  {
-    "slug": "02-systems-thornixos-casebook-thehive",
-    "title": "ThornixOS Casebook TheHive",
-    "path": "02 Systems/ThornixOS Casebook TheHive.md",
-    "folder": "02 Systems",
-    "status": "active",
-    "tags": [
-      "reference",
-      "systems",
-      "thornixos",
-      "thehive",
-      "casbook",
-      "incident-response",
-      "cassandra",
-      "elasticsearch",
-      "docker-compose"
-    ],
-    "summary": "Casebook (TheHive) incident response on casebook host: Docker Compose (Cassandra 4.1, Elasticsearch 8.19, TheHive 5.7.3), SHA256-pinned, admin bootstrap, health checks, ACME cert."
   },
   {
     "slug": "02-systems-thornixos-clamav-service",
@@ -1458,6 +1459,21 @@
     "summary": "Document the Firefox setup declared in `modules/home-manager/firefox.nix`."
   },
   {
+    "slug": "03-devices-04-software-firewall-software",
+    "title": "firewall Software",
+    "path": "03 Devices/04 Software/firewall Software.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "firewall",
+      "network",
+      "security"
+    ],
+    "summary": "Verified software stack for the NixOS edge firewall (`firewall`): nftables, Suricata, WireGuard, Unbound/Kea exporters, sshguard, health watchdogs."
+  },
+  {
     "slug": "03-devices-04-software-ghosttty",
     "title": "GhostTTY",
     "path": "03 Devices/04 Software/GhostTTY.md",
@@ -1496,6 +1512,21 @@
     "summary": "`granite` host (172.16.25.4): NixOS storage host running `platter` ZFS pool, NFS exports. Services: Jellyfin, MongoDB, Immich, SeaweedFS, Media Arr stack as Podman containers. No TrueNAS."
   },
   {
+    "slug": "03-devices-04-software-granite-software",
+    "title": "granite Software",
+    "path": "03 Devices/04 Software/granite Software.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "granite",
+      "zfs",
+      "podman"
+    ],
+    "summary": "Verified software stack for `granite` (172.16.25.4): ZFS `platter`, NFS, Forgejo, Jellyfin, Immich, SeaweedFS, MongoDB, Media *arr, Harmonia Nix cache, Kiwix wiki."
+  },
+  {
     "slug": "03-devices-hp-mini-pc",
     "title": "HP Mini PC",
     "path": "03 Devices/HP Mini PC.md",
@@ -1505,6 +1536,21 @@
       "devices"
     ],
     "summary": "Service host for NGINX reverse proxying, internal web services, DNS, and supporting network infrastructure workloads."
+  },
+  {
+    "slug": "03-devices-04-software-hp-mini-pc-software",
+    "title": "HP Mini PC Software",
+    "path": "03 Devices/04 Software/HP Mini PC Software.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "hp-mini-pc",
+      "mitm",
+      "legacy"
+    ],
+    "summary": "Software inventory for the HP Mini PC (`mitm`): NGINX reverse proxy, disabled SearXNG, shared SSH/ClamAV/Bluetooth modules; note on missing host in current ThornixOS inventory."
   },
   {
     "slug": "03-devices-mac-pro-5-1",
@@ -1518,6 +1564,20 @@
     "summary": "Mac Pro 5,1 NixOS and Proxmox hypervisor hosting the websites and SOC virtual machines on ThornCloud OPT1."
   },
   {
+    "slug": "03-devices-04-software-mac-pro-software",
+    "title": "Mac Pro Software",
+    "path": "03 Devices/04 Software/Mac Pro Software.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "mac-pro",
+      "proxmox"
+    ],
+    "summary": "Verified software stack for the Mac Pro / Proxmox hypervisor (`mac`): Proxmox VE, Zeek, KSM, ClamAV, canary, and XFCE+i3 user profile."
+  },
+  {
     "slug": "03-devices-main-pc",
     "title": "Main PC",
     "path": "03 Devices/Main PC.md",
@@ -1527,6 +1587,20 @@
       "devices"
     ],
     "summary": "Primary workstation for software development, VMware-based development VMs, finance, gaming, and general desktop use."
+  },
+  {
+    "slug": "03-devices-04-software-main-pc-software",
+    "title": "Main PC Software",
+    "path": "03 Devices/04 Software/Main PC Software.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "main-pc",
+      "nixos"
+    ],
+    "summary": "Verified software stack for the Main PC (`nixos`): desktop apps, dev/AI tooling, gaming/VR/SDR, security modules, and Home Manager programs."
   },
   {
     "slug": "03-devices-04-software-matcha",
@@ -1600,6 +1674,20 @@
       "index"
     ],
     "summary": "Installed software, package versions, and configuration notes across all managed devices."
+  },
+  {
+    "slug": "03-devices-04-software-thinkpad-software",
+    "title": "ThinkPad Software",
+    "path": "03 Devices/04 Software/ThinkPad Software.md",
+    "folder": "03 Devices",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "thinkpad",
+      "nixos"
+    ],
+    "summary": "Verified software stack for the ThinkPad T15 (`scout`): Hyprland, ThinkPad power/fan tooling, WireGuard road-warrior, and laptop desktop apps."
   },
   {
     "slug": "03-devices-thinkpad-t15",
@@ -1706,17 +1794,6 @@
       "network"
     ],
     "summary": "Document firewall policy, interface separation, NAT behavior, VPN exposure, and validation steps for the ThornCloud NixOS edge firewall router."
-  },
-  {
-    "slug": "05-network-host-26-ip-inventory",
-    "title": "Host %26 IP Inventory",
-    "path": "05 Network/Host %26 IP Inventory.md",
-    "folder": "05 Network",
-    "status": "active",
-    "tags": [
-      "network"
-    ],
-    "summary": ""
   },
   {
     "slug": "05-network-host-ip-inventory",
@@ -4009,9 +4086,12 @@
     "folder": "06 Reference",
     "status": "active",
     "tags": [
-      "reference"
+      "reference",
+      "game-dev",
+      "ai",
+      "performance"
     ],
-    "summary": "Compute-saving techniques for game/bot AI (pathfinding, decision-making, per-tick updates) applicable to a dedicated server ticking many simultaneous agents."
+    "summary": "Notes on game AI compute optimization and bot performance techniques."
   },
   {
     "slug": "06-reference-game-cpu-performance-and-profiling",
@@ -4148,9 +4228,11 @@
     "folder": "06 Reference",
     "status": "active",
     "tags": [
-      "reference"
+      "reference",
+      "geospatial",
+      "3d"
     ],
-    "summary": "Scoping reference for a possible high-fidelity terrain/building-mesh source for the 07 Projects/vr-brain/Earth - Geo Engine Rewrite, from retroplasma/earth-rev…"
+    "summary": "Reference notes on Google Earth 3D photogrammetry API behavior and usage."
   },
   {
     "slug": "06-reference-engineering-systems-distributed-google-file-system",
@@ -5199,9 +5281,12 @@
     "folder": "06 Reference",
     "status": "active",
     "tags": [
-      "reference"
+      "reference",
+      "ai",
+      "llm",
+      "performance"
     ],
-    "summary": "Survey of techniques for cutting LLM compute/token cost — model-level, serving-level, and application-level — plus what's directly applicable to how this vault…"
+    "summary": "Reference on LLM inference optimization and compute-saving techniques."
   },
   {
     "slug": "06-reference-engineering-ai-ml-systems-llm-inference-kv-cache-and-quantization",
@@ -5283,9 +5368,13 @@
     "folder": "06 Reference",
     "status": "active",
     "tags": [
-      "reference"
+      "reference",
+      "ai",
+      "voice",
+      "stt",
+      "tts"
     ],
-    "summary": "Reference for offline speech I/O — the exact stack vr-brain's `VoiceInput.cs`/`Tts.cs` already run, plus the streaming upgrade path neither uses yet."
+    "summary": "Reference for a local voice pipeline using Whisper STT and Piper TTS."
   },
   {
     "slug": "06-reference-engineering-systems-distributed-logical-clocks-and-vector-clocks",
@@ -5562,9 +5651,11 @@
     "folder": "06 Reference",
     "status": "active",
     "tags": [
-      "reference"
+      "reference",
+      "ai",
+      "mcp"
     ],
-    "summary": "Reference for the protocol vr-brain's own McpServer.cs implements a custom subset of — the standard MCP is a much fuller spec than the raw-TCP JSON-RPC bridge …"
+    "summary": "Reference notes on Model Context Protocol architecture and integration patterns."
   },
   {
     "slug": "06-reference-engineering-ai-ml-systems-model-serving-patterns",
@@ -7926,9 +8017,11 @@
     "folder": "07 Projects",
     "status": "active",
     "tags": [
-      "projects"
+      "projects",
+      "vr-brain",
+      "geo"
     ],
-    "summary": "Rewrite the vr-brain Earth \"from the bottom up\" for the highest fidelity practical in Godot 4 C, with a pluggable data-layer framework so any geospatial datase…"
+    "summary": "Design/notes for the Earth geo engine rewrite in the vr-brain/Celestial project."
   },
   {
     "slug": "07-projects-vr-brain-earth-national-map-viewer-target",
@@ -8254,6 +8347,20 @@
     "summary": "Use this note as the index for things that still need work, cleanup, or completion."
   },
   {
+    "slug": "08-improvements-kb-content-audit",
+    "title": "KB Content Audit",
+    "path": "08 Improvements/KB Content Audit.md",
+    "folder": "08 Improvements",
+    "status": "active",
+    "tags": [
+      "improvements",
+      "kb",
+      "maintenance",
+      "audit"
+    ],
+    "summary": "Results of a vault-wide content audit — duplicates resolved, merge/archive proposals, and lint/CI wiring."
+  },
+  {
     "slug": "08-improvements-main-pc-follow-up",
     "title": "Main PC Follow-Up",
     "path": "08 Improvements/Main PC Follow-Up.md",
@@ -8348,9 +8455,11 @@
     "folder": "09 Observability",
     "status": "active",
     "tags": [
-      "observability"
+      "observability",
+      "siem",
+      "log"
     ],
-    "summary": "Append-only log of the scheduled SIEM review passes."
+    "summary": "Chronological SIEM/SOC review log and alert review notes."
   },
   {
     "slug": "09-observability-soc-live-status",
@@ -8589,9 +8698,11 @@
     "folder": "11 Security",
     "status": "active",
     "tags": [
-      "security"
+      "security",
+      "tools",
+      "purple-team"
     ],
-    "summary": "Small, portable detection tests mapped 1:1 to MITRE ATT&CK techniques — Red Canary's atomic-red-team."
+    "summary": "Notes for using Atomic Red Team to validate ATT&CK-mapped detections."
   },
   {
     "slug": "11-security-cloud-container-aws-iam-privilege-escalation",
@@ -9448,11 +9559,14 @@
     "title": "htb-cap-index",
     "path": "11 Security/htb/htb-cap/htb-cap-index.md",
     "folder": "11 Security",
-    "status": "active",
+    "status": "in-progress",
     "tags": [
-      "security"
+      "security",
+      "htb",
+      "campaign",
+      "index"
     ],
-    "summary": "Name: cap"
+    "summary": "Campaign index for HTB Cap engagement notes."
   },
   {
     "slug": "11-security-htb-htb-cobblestone-htb-cobblestone-index",
@@ -9473,11 +9587,14 @@
     "title": "htb-management-index",
     "path": "11 Security/htb/htb-management/htb-management-index.md",
     "folder": "11 Security",
-    "status": "active",
+    "status": "in-progress",
     "tags": [
-      "security"
+      "security",
+      "htb",
+      "campaign",
+      "index"
     ],
-    "summary": "Name: management"
+    "summary": "Campaign index for HTB Management engagement notes."
   },
   {
     "slug": "11-security-htb-htb-bedsides-htb-bedsides-index",
@@ -11057,9 +11174,11 @@
     "folder": "11 Security",
     "status": "active",
     "tags": [
-      "security"
+      "security",
+      "tools",
+      "index"
     ],
-    "summary": "Per-tool references: the flags and invocations you actually reach for."
+    "summary": "Index of security tools, usage notes, and per-tool references."
   },
   {
     "slug": "11-security-threat-intel-trickbot-qakbot",
@@ -11605,22 +11724,26 @@
     "title": "2026-07-23",
     "path": "VR Brain/Briefings/2026-07-23.md",
     "folder": "VR Brain",
-    "status": "active",
+    "status": "log",
     "tags": [
-      "vr-brain"
+      "vr-brain",
+      "briefing",
+      "log"
     ],
-    "summary": "A busy day: a whole new security wing lit up, and vr-brain itself grew a sky."
+    "summary": "VR Brain daily briefing for 2026-07-23."
   },
   {
     "slug": "vr-brain-briefings-2026-07-24",
     "title": "2026-07-24",
     "path": "VR Brain/Briefings/2026-07-24.md",
     "folder": "VR Brain",
-    "status": "active",
+    "status": "log",
     "tags": [
-      "vr-brain"
+      "vr-brain",
+      "briefing",
+      "log"
     ],
-    "summary": "vr-brain - Overview · vr-brain - Architecture · Host nixos"
+    "summary": "VR Brain daily briefing for 2026-07-24."
   },
   {
     "slug": "vr-brain-captures-20260814-153930-bash",
