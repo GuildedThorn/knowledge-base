@@ -26,4 +26,4 @@ Dedicated, minimal firewall box.
 
 - [[01 Maps/NixOS Map|NixOS Map]]
 - [[01 Maps/Network Map|Network Map]]
-- [[05 Network/Firewall - firewall|Firewall - firewall]]
+- [[05 Network/NixOS Edge Firewall|NixOS Edge Firewall]]

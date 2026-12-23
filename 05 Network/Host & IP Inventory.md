@@ -36,13 +36,13 @@ Details: [[03 Devices/NixOS Edge Firewall|NixOS Edge Firewall]] · [[05 Network/
 | Host | `.arpa` | IP | Subnet | Role |
 |---|---|---|---|---|
 | NixOS Edge Firewall | `firewall` | `192.168.1.1` / `.74` / `172.16.25.1` | edge | Router / firewall / VPN — see above |
-| nixos | — | `192.168.1.6` | LAN | Main NixOS workstation. [[02 Systems/NixOS - Host nixos\|Host nixos]] |
-| mac / Proxmox | `proxmox` | `172.16.25.3` | OPT1 | Mac Pro 5,1 hypervisor hosting `websites` and `soc`. [[03 Devices/Mac Pro 5,1\|Mac Pro 5,1]] |
-| websites | `websites` | `172.16.25.50` | OPT1 | Public web VM (Cloudflare tunnel); Suricata sensor. [[02 Systems/NixOS - Host websites\|Host websites]] |
-| soc | `soc` | `172.16.25.51/24` | OPT1 | SIEM/SOC VM — Loki/Prometheus/Grafana. [[02 Systems/NixOS - Host soc\|Host soc]] |
-| mitm | `mitm` | `172.16.25.2` | OPT1 | Inline proxy / SearXNG host; referenced as `websites`' upstream gateway + DNS (role slightly ambiguous — confirm). [[02 Systems/NixOS - Host mitm\|Host mitm]] |
-| `granite` | `granite` | `172.16.25.4` | OPT1 | NixOS storage — NFS media, SeaweedFS S3 (Loki/backups), Jellyfin `:8096`. [[03 Devices/granite\|granite]] |
-| scout | — | `10.10.10.3/32` (WireGuard) | VPN | Roaming laptop. [[02 Systems/NixOS - Host scout\|Host scout]] |
+| nixos | — | `192.168.1.6` | LAN | Main NixOS workstation. [[02 Systems/NixOS - Host nixos]] |
+| mac / Proxmox | `proxmox` | `172.16.25.3` | OPT1 | Mac Pro 5,1 hypervisor hosting `websites` and `soc`. [[03 Devices/Mac Pro 5,1]] |
+| websites | `websites` | `172.16.25.50` | OPT1 | Public web VM (Cloudflare tunnel); Suricata sensor. [[02 Systems/NixOS - Host websites]] |
+| soc | `soc` | `172.16.25.51/24` | OPT1 | SIEM/SOC VM — Loki/Prometheus/Grafana. [[02 Systems/NixOS - Host soc]] |
+| mitm | `mitm` | `172.16.25.2` | OPT1 | Inline proxy / SearXNG host; referenced as `websites`' upstream gateway + DNS (role slightly ambiguous — confirm). [[02 Systems/NixOS - Host mitm]] |
+| granite | `granite` | `172.16.25.4` | OPT1 | NixOS storage — NFS media, SeaweedFS S3 (Loki/backups), Jellyfin `:8096`. [[03 Devices/granite]] |
+| scout | — | `10.10.10.3/32` (WireGuard) | VPN | Roaming laptop. [[02 Systems/NixOS - Host scout]] |
 
 ## Physical distribution
 

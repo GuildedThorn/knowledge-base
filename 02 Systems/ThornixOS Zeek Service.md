@@ -284,14 +284,11 @@ redef CaptureLoss::minimum_acks = 0;  # no false alerts on quiet periods
 
 ## Related
 
-- [[02 Systems/ThornixOS Security Services|Security Services]] (zeek module)
-- [[02 Systems/ThornixOS Security Services|Suricata IDS]] (correlation via Community ID)
-- [[02 Systems/ThornixOS Platform Services|Platform Services]] (Alloy, Loki, Prometheus)
-- [[02 Systems/ThornixOS GeoIP Service|GeoIP Service]] (MMDB databases)
-- [[02 Systems/ThornixOS Hardware Profiles|Hardware Profiles]] (firewall/mitm hardware)
-- [[01 Maps/Network Map|Network Map]]
+- [[02 Systems/ThornixOS Fleet Architecture|Fleet Architecture]] (Zeek role per host)
+- [[02 Systems/ThornixOS Platform Services|Platform Services]] (Alloy/Loki shipping context)
+- [[09 Observability/SIEM and SOC - Architecture|SIEM and SOC - Architecture]] (full SIEM stack)
+- [[01 Maps/Observability Map|Observability Map]]
 - [[01 Maps/Security Map|Security Map]]
-- [[02 Systems/ThornixOS Hardware Profiles|Firewall hardware]]
 
 ---
 

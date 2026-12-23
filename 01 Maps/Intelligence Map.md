@@ -1,3 +1,9 @@
+---
+summary: Index for intelligence briefings, threat actor dossiers, and threat intel notes.
+status: active
+tags: [intelligence, map]
+---
+
 # Intelligence Map
 
 Use this note as the index for threat intelligence briefings and dossiers.

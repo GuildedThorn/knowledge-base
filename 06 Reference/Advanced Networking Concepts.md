@@ -7,7 +7,7 @@ private: false
 
 ## Purpose
 
-ThornCloud's own network is documented in [[01 Maps/Network Map|Network Map]] (flat /24s on NixOS Edge Firewall, no VLANs, static routing, WireGuard road-warrior). This note is the general/advanced reference layer for concepts *not* currently in use there — useful for understanding larger networks (enterprise, cloud, ISP-scale) or as a reference if the home-lab ever grows into them. Compiled 2026-07-24.
+ThornCloud's own network is documented in [[01 Maps/Network Map|Network Map]] (flat /24s on the NixOS edge firewall, no VLANs, static routing, WireGuard road-warrior). This note is the general/advanced reference layer for concepts *not* currently in use there — useful for understanding larger networks (enterprise, cloud, ISP-scale) or as a reference if the home-lab ever grows into them. Compiled 2026-07-24.
 
 ## Dynamic Routing: OSPF vs BGP
 
@@ -67,5 +67,5 @@ Separates the **control plane** (routing/policy decisions) from the **data plane
 - [[05 Network/VLANs|VLANs]]
 - [[05 Network/Routing|Routing]]
 - [[05 Network/WireGuard - Road Warrior|WireGuard - Road Warrior]]
-- [[05 Network/Firewall - firewall|Firewall - firewall]]
+- [[05 Network/NixOS Edge Firewall|NixOS Edge Firewall]]
 - [[01 Maps/Reference Map]]

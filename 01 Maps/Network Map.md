@@ -1,3 +1,9 @@
+---
+summary: Index for network topology, segmentation, routing, DNS, VPN, and access notes.
+status: active
+tags: [network, map]
+---
+
 # Network Map
 
 Use this note as the index for network infrastructure, topology, and access.
@@ -12,7 +18,7 @@ Use this note as the index for network infrastructure, topology, and access.
 - [[05 Network/WireGuard - Road Warrior.md|WireGuard Road Warrior]] — remote access: peers, allowed IPs, split tunnel, MTU.
 - [[05 Network/SSH Access.md|SSH Access]] — jump host, bastion, Ed25519 keys, FIDO2, ssh-agent forwarding policy.
 - [[05 Network/Serial Console Setup.md|Serial Console]] — Cyclades console server, USB-serial, BIOS/UEFI access.
-- [[05 Network/Firewall - firewall.md|NixOS Edge Firewall]] — rule philosophy, aliases, NAT, traffic shaping, Carp HA.
+- [[05 Network/NixOS Edge Firewall.md|NixOS Edge Firewall]] — rule philosophy, aliases, NAT, traffic shaping, Carp HA.
 - [[05 Network/Firewall - mitm.md|MITM Firewall]] — TLS inspection, certificate pinning exceptions, privacy zones.
 - [[05 Network/Host & IP Inventory.md|Host & IP Inventory]] — static leases, DHCP ranges, reserved IPs, documentation.
 - [[05 Network/Remote Recovery.md|Remote Recovery]] — IPMI/KVM, Redfish, serial-over-LAN, disaster access procedures.

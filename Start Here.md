@@ -1,3 +1,9 @@
+---
+summary: Front door for navigating the vault by maps, indexes, and topic notes.
+status: active
+tags: [root, navigation]
+---
+
 # Start Here — Vault Orientation
 
 This vault uses a **Map → Index → Notes** hierarchy. Start at a Map, drill into an Index, then open individual notes.
@@ -24,9 +30,9 @@ This vault uses a **Map → Index → Notes** hierarchy. Start at a Map, drill i
 - **Maps** (`01 Maps/*.md`) — top-level navigation, link to Index notes
 - **Indexes** (`*/*-index.md` or `*/Index.md`) — domain hubs, link to individual notes
 - **Notes** — atomic, one-topic-per-note, frontmatter with `summary`, `status`, `tags`
-- **Images** — `![[20260828-175512-web.png]]` embeds, stored alongside notes
+- **Images** — store images in `91 Images/` and embed with Obsidian wikilinks when needed
 - **Links** — use `[[06 Reference/Commands Cheat Sheet|Commands Cheat Sheet]]` (Obsidian-native, VR Brain compatible)
-- **No `kb://` links** — converted to wikilinks; slug scheme preserved in index.json
+- **No `kb://` links** — converted to wikilinks; slug scheme preserved in `.claude/index.json`
 
 ## Key Conventions (from AGENT.md)
 
@@ -38,20 +44,28 @@ This vault uses a **Map → Index → Notes** hierarchy. Start at a Map, drill i
 
 ## Current Status
 
-- **758 notes**, all linked via wikilinks (Obsidian graph fully connected)
-- **5 isolated** (expected): `SOC.md`, `Untitled.md`, `00 Inbox/test.md`, 2 VR Brain auto-captures
-- **191 map links** — all resolve
+- **815 notes** cataloged in `INDEX.md`; all wikilinks resolve
 - **Zero `kb://` links** remaining
+- **kb-lint clean** (broken links, frontmatter, duplicate map entries) — see [[08 Improvements/KB Content Audit|KB Content Audit]] for resolved duplicates and archive proposals
 
 ## Useful Commands
 
 ```bash
 # Regenerate index after changes
-nix-shell -p python3 --run "python3 .claude/gen-index.py"
+python3 .claude/gen-index.py
 
-# Check for broken links / orphans
-nix-shell -p python3 --run "python3 /tmp/opencode/kb-orphans.py"
+# Lint links, frontmatter, and map duplicates
+python3 .claude/kb-lint.py
+
+# Enable the repo's pre-commit hook (auto-refresh index + lint warning)
+git config core.hooksPath .githooks
 ```
+
+## Maintenance Notes
+
+- `INDEX.md` and `.claude/index.json` are generated; avoid hand-editing them.
+- Pre-commit runs `kb-lint.py` as a warning by default; set `KB_LINT_STRICT=1` to block commits on lint failures. CI enforces both lint and index freshness.
+- If a link is intentionally external to the vault, prefer plain text or a URL instead of a wikilink.
 
 ---
 

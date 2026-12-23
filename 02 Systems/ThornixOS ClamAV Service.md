@@ -71,7 +71,6 @@ Enabled when `thorn.securityTools.enable = true` (part of `thorn-headless` / `th
 ## Related
 
 - [[02 Systems/ThornixOS Security Services|Security Services]] (clamav module)
-- [[02 Systems/ThornixOS Security Tools|Security Tools]] (malware analysis tools)
 - [[11 Security/tools/tools-index|Tools Index]]
 - [[01 Maps/Security Map|Security Map]]
 

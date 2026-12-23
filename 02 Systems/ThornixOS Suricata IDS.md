@@ -168,12 +168,11 @@ systemd.services.suricata.serviceConfig.TimeoutStartSec = "5min";
 
 ## Related
 
-- [[02 Systems/ThornixOS Security Services|Security Services]] (suricata module)
-- [[02 Systems/ThornixOS Platform Services|Platform Services]] (Alloy, Loki)
-- [[02 Systems/ThornixOS Security Services|Observability]] (Loki, Grafana)
-- [[02 Systems/ThornixOS GeoIP Service|GeoIP Service]] (MMDB databases)
+- [[02 Systems/ThornixOS Fleet Architecture|Fleet Architecture]] (Suricata role per host)
+- [[02 Systems/ThornixOS Platform Services|Platform Services]] (Alloy/Loki shipping context)
+- [[09 Observability/SIEM and SOC - Architecture|SIEM and SOC - Architecture]] (full SIEM stack)
+- [[01 Maps/Observability Map|Observability Map]]
 - [[01 Maps/Security Map|Security Map]]
-- [[01 Maps/Network Map|Network Map]]
 
 ---
 

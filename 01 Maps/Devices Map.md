@@ -1,3 +1,9 @@
+---
+summary: Index for hardware/device inventory and device-specific notes.
+status: active
+tags: [devices, map]
+---
+
 # Devices Map
 
 Use this note as the index for hardware inventory, device configurations, and software stacks.

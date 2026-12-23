@@ -10,7 +10,7 @@ Track unfinished network work across routing, firewalling, DNS, remote access, a
 
 ## Current State
 
-- `NixOS Edge Firewall` and `Firewall - firewall` exist as baseline notes.
+- [[05 Network/NixOS Edge Firewall|NixOS Edge Firewall]] is the baseline firewall note.
 - [[05 Network/Physical Topology|Physical Topology]] now records the known physical links, switches, hosts, and Proxmox guests.
 - [[05 Network/Host & IP Inventory|Host & IP Inventory]] is the canonical address inventory.
 - The firewall documentation is currently based on a status snapshot, not interface/rule exports.
@@ -36,7 +36,7 @@ Track unfinished network work across routing, firewalling, DNS, remote access, a
 
 - [[08 Improvements/Improvements Tracker|Improvements Tracker]]
 - [[01 Maps/Network Map|Network Map]]
-- [[Firewall - firewall|Firewall - firewall]]
+- [[05 Network/NixOS Edge Firewall|NixOS Edge Firewall]]
 - [[05 Network/DNS|DNS]]
 - [[02 Systems/NixOS - Host mitm|Host mitm]]
 - [[02 Systems/NixOS - Host nixos|Host nixos]]

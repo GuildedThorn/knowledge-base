@@ -1,3 +1,9 @@
+---
+summary: Index for the ThornixOS/NixOS fleet, hosts, modules, secrets, and deployment notes.
+status: active
+tags: [nixos, systems, map]
+---
+
 # NixOS Map
 
 Use this note as the index for the NixOS fleet: 28 hosts across desktop, infrastructure, security, and lab roles.

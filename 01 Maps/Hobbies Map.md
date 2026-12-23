@@ -1,3 +1,9 @@
+---
+summary: Index for hobby and maker projects (3D printing, SDR, emulation, music, VR, vehicles).
+status: active
+tags: [hobbies, map]
+---
+
 # Hobbies Map
 
 Use this note as the index for personal hobby projects, research, and references.

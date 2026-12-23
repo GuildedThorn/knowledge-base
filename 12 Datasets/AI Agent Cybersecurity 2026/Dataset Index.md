@@ -21,12 +21,12 @@ Kaggle dataset **`chuneeb/ai-agent-cybersecurity-dataset-2026`** — a security 
 
 | Category | Note | Files | Rows |
 |---|---|---|---|
-| Core reference | [[12 Datasets/AI Agent Cybersecurity 2026/Core Tables\|Core Tables]] | 4 | ~97 |
-| Agent security | [[12 Datasets/AI Agent Cybersecurity 2026/Agent Security Tables\|Agent Security Tables]] | 5 | ~65 |
-| Autonomous systems | [[12 Datasets/AI Agent Cybersecurity 2026/Autonomous Systems Tables\|Autonomous Systems Tables]] | 2 | ~22 |
-| Defenses | [[12 Datasets/AI Agent Cybersecurity 2026/Defenses Tables\|Defenses Tables]] | 3 | ~87 |
-| Threat intelligence | [[12 Datasets/AI Agent Cybersecurity 2026/Threat Intelligence Feeds\|Threat Intelligence Feeds]] | 4 | ~21,300 |
-| Vulnerabilities | [[12 Datasets/AI Agent Cybersecurity 2026/Vulnerability Feeds\|Vulnerability Feeds]] | 3 | ~3,170 |
+| Core reference | [[12 Datasets/AI Agent Cybersecurity 2026/Core Tables|Core Tables]] | 4 | ~97 |
+| Agent security | [[12 Datasets/AI Agent Cybersecurity 2026/Agent Security Tables|Agent Security Tables]] | 5 | ~65 |
+| Autonomous systems | [[12 Datasets/AI Agent Cybersecurity 2026/Autonomous Systems Tables|Autonomous Systems Tables]] | 2 | ~22 |
+| Defenses | [[12 Datasets/AI Agent Cybersecurity 2026/Defenses Tables|Defenses Tables]] | 3 | ~87 |
+| Threat intelligence | [[12 Datasets/AI Agent Cybersecurity 2026/Threat Intelligence Feeds|Threat Intelligence Feeds]] | 4 | ~21,300 |
+| Vulnerabilities | [[12 Datasets/AI Agent Cybersecurity 2026/Vulnerability Feeds|Vulnerability Feeds]] | 3 | ~3,170 |
 | **Master (consolidated)** | *this note, below* | 1 | 147 |
 
 ## Master consolidated table

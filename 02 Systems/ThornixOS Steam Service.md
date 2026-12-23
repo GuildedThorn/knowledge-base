@@ -142,11 +142,11 @@ programs.steam.package = pkgs.steam.override {
 
 ## Related
 
-- [[03 Devices/Main PC.md|Main PC]] (nixos host, gaming)
-- [[03 Devices/Steam Deck.md|Steam Deck]] (deck host)
+- [[03 Devices/Main PC|Main PC]] (nixos host, gaming)
+- Deck host (Steam Deck; no dedicated device note yet)
 - [[02 Systems/ThornixOS VR Service|VR Service]] (WiVRn, OpenXR)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (Steam, gamescope)
-- [[01 Maps/Hobbies Map|Hobbies Map]] (Gaming, Steam Deck)
+- [[01 Maps/Hobbies Map|Hobbies Map]] (gaming)
 - [[01 Maps/Devices Map|Devices Map]]
 
 ---

@@ -1,3 +1,11 @@
+---
+summary: Index for offensive/defensive security methodology, campaigns, tooling, and ThornixOS security services.
+status: active
+tags: [security, map]
+---
+
+# Security Map
+
 Use this note as the index for security work — both offensive methodology (reusable pentest methodology, per-tool and per-payload references, live HTB/CTF campaign logs, malware analysis) and defensive/blue-team detection engineering. Offensive scope is **authorized** engagements only — targets you own or are explicitly permitted to test.
 
 ## Reference layer
@@ -34,84 +42,39 @@ Use this note as the index for security work — both offensive methodology (reu
 
 ## ThornixOS Security Infrastructure
 
-- [[02 Systems/ThornixOS Security Services|ThornixOS Security Services]] — 19 security modules: security-tools, observability, velociraptor, suricata, zeek, crowdsec, audit, canary, opencanary, anvil-ca, thorncloud-acme, geoip, greenbone, hashtopolis, flare-agent, security-workflow
+- [[02 Systems/ThornixOS Security Services|ThornixOS Security Services]] — security module overview (Suricata, Zeek, Velociraptor, CrowdSec, audit, canary, etc.)
+- [[02 Systems/ThornixOS Suricata IDS|Suricata IDS]] — af-packet IDS, EVE JSON, GeoIP
+- [[02 Systems/ThornixOS Zeek Service|Zeek Network Sensor]] — passive sensor, Community ID, topology
+- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor Server]] — EDR/DFIR, 10yr CA, client enrollment
+- [[02 Systems/ThornixOS Greenbone Service|Greenbone (OpenVAS)]] — vulnerability scanner
+- [[02 Systems/ThornixOS Lure OpenCanary|Lure (OpenCanary)]] — deception sensor / honeypot
+- [[02 Systems/ThornixOS TheHive Service|TheHive (Casebook)]] — incident response platform
+- [[02 Systems/ThornixOS ThornBot Service|ThornBot]] — Discord bot, RabbitMQ
+- [[02 Systems/ThornixOS ThornCloud ACME|ThornCloud ACME]] — internal ACME / step-ca
 - [[02 Systems/ThornixOS Secrets Strategy|ThornixOS Secrets Strategy]] — sops-nix, age, PKI/step-ca, ACME, rotation
-
-## Related
-
-- [[01 Maps/Observability Map|Observability Map]]
-- [[01 Maps/Network Map|Network Map]]
-- [[01 Maps/Reference Map]]
-
-## ThornixOS Security Services
-
-- [[02 Systems/ThornixOS Security Services|ThornixOS Security Services]] -- 19 security modules overview
-- [[02 Systems/ThornixOS Suricata IDS|Suricata IDS]] -- af-packet IDS, EVE JSON, GeoIP
-- [[02 Systems/ThornixOS Zeek Service|Zeek Network Sensor]] -- passive sensor, Community ID, topology
-- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor Server]] -- EDR/DFIR, 10yr CA, client enrollment
-- [[02 Systems/ThornixOS Greenbone Service|Greenbone (OpenVAS)]] -- vulnerability scanner, Docker Compose
-- [[02 Systems/ThornixOS Lure OpenCanary|Lure (OpenCanary)]] -- deception sensor, honeypot
-- [[02 Systems/ThornixOS TheHive Service|TheHive (Casebook)]] -- incident response, Cassandra/ES
-- [[02 Systems/ThornixOS ThornBot Service|ThornBot]] -- Discord bot, RabbitMQ
-- [[02 Systems/ThornixOS ThornCloud ACME|ThornCloud ACME]] -- internal ACME, step-ca
-- [[02 Systems/ThornixOS Casebook TheHive|Casebook (TheHive)]] -- IR platform
-- [[02 Systems/ThornixOS Greenbone Service|Greenbone]] -- OpenVAS/GVM
-- [[02 Systems/ThornixOS Lure OpenCanary|Lure]] -- honeypot
-- [[02 Systems/ThornixOS TheHive Service|TheHive]] -- incident response
-- [[02 Systems/ThornixOS ThornBot Service|ThornBot]] -- Discord bot
-- [[02 Systems/ThornixOS ThornCloud ACME|ThornCloud ACME]] -- internal ACME
-- [[02 Systems/ThornixOS Casebook TheHive|Casebook]] -- IR platform
-- [[02 Systems/ThornixOS Greenbone Service|Greenbone]] -- vulnerability scanner
-- [[02 Systems/ThornixOS Lure OpenCanary|Lure]] -- honeypot
-- [[02 Systems/ThornixOS TheHive Service|TheHive]] -- IR platform
-- [[02 Systems/ThornixOS ThornBot Service|ThornBot]] -- Discord bot
-- [[02 Systems/ThornixOS ThornCloud ACME|ThornCloud ACME]] -- internal CA
 
 ## Network Security
 
-- [[02 Systems/ThornixOS NixOS Edge Firewall|NixOS Edge Firewall]] -- nftables, Suricata, WireGuard
-- [[05 Network/NixOS Edge Firewall|NixOS Edge Firewall Policy]] -- nftables, Suricata, VPN
-- [[05 Network/SSH Access|SSH Access]] -- jump host, FIDO2, hardening
-- [[05 Network/WireGuard - Road Warrior|WireGuard Road Warrior]] -- road warrior VPN
-- [[05 Network/Firewall - mitm|MITM Firewall]] -- TLS inspection
-- [[02 Systems/ThornixOS SSH Service|SSH Hardening]] -- key-only, per-host firewall
-- [[02 Systems/ThornixOS SSH Service|SSH]] -- key-only auth
-- [[02 Systems/ThornixOS SSH Service|SSH]] -- hardening
+- [[05 Network/NixOS Edge Firewall|NixOS Edge Firewall]] — nftables, Suricata, WireGuard
+- [[05 Network/SSH Access|SSH Access]] — jump host, FIDO2, hardening
+- [[05 Network/WireGuard - Road Warrior|WireGuard Road Warrior]] — road warrior VPN
+- [[05 Network/Firewall - mitm|MITM Firewall]] — TLS inspection
+- [[02 Systems/ThornixOS SSH Service|SSH Service]] — key-only auth, per-host firewall
 
-## Endpoint Security
+## Endpoint & Identity
 
-- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor]] -- EDR/DFIR
-- [[02 Systems/ThornixOS ClamAV Service|ClamAV]] -- antivirus daemon
-- [[02 Systems/ThornixOS CrowdSec|CrowdSec]] -- collaborative IPS
-- [[02 Systems/ThornixOS Audit|Auditd]] -- auditd + auditbeat
-- [[02 Systems/ThornixOS Canary|Canary]] -- canary tokens
-- [[02 Systems/ThornixOS OpenCanary|OpenCanary]] -- honeypot
-- [[02 Systems/ThornixOS Fingerprint Service|Fingerprint]] -- biometric auth
-- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor]] -- EDR
-- [[02 Systems/ThornixOS ClamAV Service|ClamAV]] -- antivirus
-- [[02 Systems/ThornixOS CrowdSec|CrowdSec]] -- IPS
-- [[02 Systems/ThornixOS Audit|Audit]] -- auditd
-- [[02 Systems/ThornixOS Canary|Canary]] -- tokens
-- [[02 Systems/ThornixOS Fingerprint Service|Fingerprint]] -- biometrics
-
-## Identity & Access
-
-- [[02 Systems/ThornixOS Authentik Service|Authentik]] -- SSO, OIDC, LDAP proxy
-- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] -- password manager
-- [[02 Systems/ThornixOS Keybase Service|Keybase]] -- encrypted chat/fs/git
-- [[02 Systems/ThornixOS Authentik Service|Authentik]] -- identity
-- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] -- passwords
-- [[02 Systems/ThornixOS Keybase Service|Keybase]] -- encrypted
+- [[02 Systems/ThornixOS ClamAV Service|ClamAV]] — antivirus daemon
+- [[02 Systems/ThornixOS Fingerprint Service|Fingerprint]] — biometric auth
+- [[02 Systems/ThornixOS Authentik Service|Authentik]] — SSO, OIDC, LDAP proxy
+- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] — password manager
+- [[02 Systems/ThornixOS Keybase Service|Keybase]] — encrypted chat/fs/git
 
 ## Threat Intelligence
 
-- [[02 Systems/ThornixOS OpenCTI Service|OpenCTI]] -- threat intel platform
-- [[11 Security/Threat Intel/threat-intel-index|Threat Intel Index]] -- ingested writeups
-- [[Intelligence/Dossiers/|Intelligence Dossiers]] -- threat actor dossiers
-- [[Intelligence/Briefings/|Daily Briefings]] -- CVE/KEV updates
-- [[02 Systems/ThornixOS OpenCTI Service|OpenCTI]] -- threat intel
-- [[Intelligence/Dossiers/|Dossiers]] -- threat actors
-- [[Intelligence/Briefings/|Briefings]] -- daily
+- [[02 Systems/ThornixOS OpenCTI Service|OpenCTI]] — threat intel platform
+- [[11 Security/Threat Intel/threat-intel-index|Threat Intel Index]] — ingested writeups
+- [[Intelligence/Dossiers/]] — threat actor dossiers
+- [[Intelligence/Briefings/]] — daily briefings
 
 ## Related
 

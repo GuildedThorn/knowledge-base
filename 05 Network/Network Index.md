@@ -20,7 +20,7 @@ Complete network documentation: topology, segmentation, routing protocols, VPN, 
 - [[05 Network/WireGuard - Road Warrior.md|WireGuard Road Warrior]] — remote access VPN, peers, and split tunneling.
 - [[05 Network/SSH Access.md|SSH Access]] — jump hosts, bastion, key management, and MFA.
 - [[05 Network/Serial Console Setup.md|Serial Console]] — out-of-band management via console servers.
-- [[05 Network/Firewall - firewall.md|NixOS Edge Firewall]] — rule sets, aliases, NAT, and traffic shaping.
+- [[05 Network/NixOS Edge Firewall.md|NixOS Edge Firewall]] — rule sets, aliases, NAT, and traffic shaping.
 - [[05 Network/Firewall - mitm.md|MITM Firewall]] — inspection, TLS termination, and policy.
 - [[05 Network/Host & IP Inventory.md|Host & IP Inventory]] — static assignments, DHCP ranges, and reservations.
 - [[05 Network/Remote Recovery.md|Remote Recovery]] — KVM/IPMI, serial-over-LAN, and disaster access.

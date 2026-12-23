@@ -1,3 +1,9 @@
+---
+summary: Index for infrastructure, security, and workflow improvement trackers.
+status: active
+tags: [improvements, map]
+---
+
 # Improvements Map
 
 Use this note as the index for tracking and planning infrastructure, security, and workflow improvements.

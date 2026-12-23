@@ -1,3 +1,9 @@
+---
+summary: Index for SIEM/SOC, monitoring, dashboards, logging, and alerting notes.
+status: active
+tags: [observability, map]
+---
+
 # Observability Map
 
 Use this note as the index for monitoring, logging, alerting, and SOC operations.

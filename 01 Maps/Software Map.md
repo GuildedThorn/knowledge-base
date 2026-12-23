@@ -1,3 +1,9 @@
+---
+summary: Index for software tools, configs, and ThornixOS service notes across the fleet.
+status: active
+tags: [software, map]
+---
+
 # Software Map
 
 Use this note as the index for software tools, configurations, and package management across devices.
@@ -18,73 +24,42 @@ Use this note as the index for software tools, configurations, and package manag
 - [[03 Devices/04 Software/WeeChat.md|WeeChat]] — IRC/Slack/Discord relay, scripts, relay.
 - [[03 Devices/04 Software/Yazi.md|Yazi]] — terminal file manager, plugins, image preview.
 
-## Related
+## ThornixOS Infrastructure & Apps
 
-- [[01 Maps/Devices Map|Devices Map]]
-- [[01 Maps/NixOS Map|NixOS Map]]
-- [[01 Maps/Network Map|Network Map]]
-## ThornixOS Infrastructure Software
-
-- [[02 Systems/ThornixOS Forgejo Service|Forgejo]] -- Git forge, SQLite
-- [[02 Systems/ThornixOS n8n Service|n8n]] -- Workflow automation, MCP
-- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] -- Password manager
-- [[02 Systems/ThornixOS Keybase Service|Keybase]] -- Encrypted chat/fs/git
-- [[02 Systems/ThornixOS Authentik Service|Authentik]] -- Identity provider
-- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] -- Bitwarden-compatible
-- [[02 Systems/ThornixOS Keybase Service|Keybase]] -- Encrypted chat
-- [[02 Systems/ThornixOS Authentik Service|Authentik]] -- SSO/OIDC/LDAP
+- [[02 Systems/ThornixOS Forgejo Service|Forgejo]] — Git forge, SQLite
+- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] — password manager
+- [[02 Systems/ThornixOS Keybase Service|Keybase]] — encrypted chat/fs/git
+- [[02 Systems/ThornixOS Authentik Service|Authentik]] — identity provider / SSO
+- [[02 Systems/ThornixOS Codex Service|Codex]] — SearXNG, Miniflux, RSS-Bridge
+- [[02 Systems/ThornixOS Ollama Service|Ollama]] — local LLM serving
+- n8n — workflow automation (no dedicated note yet)
 
 ## Media & Streaming
 
-- [[02 Systems/ThornixOS Jellyfin Service|Jellyfin]] -- Media server
-- [[02 Systems/ThornixOS Immich Service|Immich]] -- Photo management
-- [[02 Systems/ThornixOS OBS Service|OBS Studio]] -- Streaming/recording
-- [[02 Systems/ThornixOS Steam Service|Steam]] -- Gaming platform
-- [[02 Systems/ThornixOS Spicetify Service|Spicetify]] -- Spotify theming
-- [[02 Systems/ThornixOS Jellyfin Service|Jellyfin]] -- Media server
-- [[02 Systems/ThornixOS Immich Service|Immich]] -- Photos
-- [[02 Systems/ThornixOS OBS Service|OBS]] -- Streaming
-- [[02 Systems/ThornixOS Steam Service|Steam]] -- Gaming
-- [[02 Systems/ThornixOS Spicetify Service|Spicetify]] -- Spotify
+- [[02 Systems/ThornixOS Jellyfin Service|Jellyfin]] — media server
+- [[02 Systems/ThornixOS Immich Service|Immich]] — photo management
+- [[02 Systems/ThornixOS OBS Service|OBS Studio]] — streaming/recording
+- [[02 Systems/ThornixOS Steam Service|Steam]] — gaming platform
+- [[02 Systems/ThornixOS Spicetify Service|Spicetify]] — Spotify theming
 
-## Development & AI
+## Security & Operations Software
 
-- [[02 Systems/ThornixOS Codex Service|Codex]] -- SearXNG, Miniflux, RSS-Bridge
-- [[02 Systems/ThornixOS Ollama Service|Ollama]] -- Local LLM serving
-- [[02 Systems/ThornixOS n8n Service|n8n]] -- Workflow automation
-- [[02 Systems/ThornixOS Forgejo Service|Forgejo]] -- Git forge
-- [[02 Systems/ThornixOS Codex Service|Codex]] -- Personal info
-- [[02 Systems/ThornixOS Ollama Service|Ollama]] -- LLMs
-- [[02 Systems/ThornixOS n8n Service|n8n]] -- Automation
-- [[02 Systems/ThornixOS Forgejo Service|Forgejo]] -- Git
-
-## Security Tools
-
-- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor]] -- EDR/DFIR
-- [[02 Systems/ThornixOS OpenCTI Service|OpenCTI]] -- Threat intel
-- [[02 Systems/ThornixOS Greenbone Service|Greenbone]] -- Vulnerability scanner
-- [[02 Systems/ThornixOS TheHive Service|TheHive]] -- Incident response
-- [[02 Systems/ThornixOS ThornBot Service|ThornBot]] -- Discord bot
-- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] -- Password manager
-- [[02 Systems/ThornixOS Keybase Service|Keybase]] -- Encrypted chat
-- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor]] -- EDR
-- [[02 Systems/ThornixOS OpenCTI Service|OpenCTI]] -- Threat intel
-- [[02 Systems/ThornixOS Greenbone Service|Greenbone]] -- OpenVAS
-- [[02 Systems/ThornixOS TheHive Service|TheHive]] -- IR
-- [[02 Systems/ThornixOS ThornBot Service|ThornBot]] -- Bot
-- [[02 Systems/ThornixOS Vaultwarden Service|Vaultwarden]] -- Vaultwarden
-- [[02 Systems/ThornixOS Keybase Service|Keybase]] -- Keybase
+- [[02 Systems/ThornixOS Velociraptor Service|Velociraptor]] — EDR/DFIR
+- [[02 Systems/ThornixOS OpenCTI Service|OpenCTI]] — threat intel
+- [[02 Systems/ThornixOS Greenbone Service|Greenbone]] — vulnerability scanner
+- [[02 Systems/ThornixOS TheHive Service|TheHive]] — incident response
+- [[02 Systems/ThornixOS ThornBot Service|ThornBot]] — Discord bot
 
 ## Hardware & Peripherals
 
-- [[02 Systems/ThornixOS Capture Card Service|Elgato 4K Pro]] -- Capture card
-- [[02 Systems/ThornixOS Tablet Service|Drawing Tablets]] -- Wacom/Huion
-- [[02 Systems/ThornixOS DisplayLink Service|DisplayLink]] -- Dock support
-- [[02 Systems/ThornixOS Fingerprint Service|Fingerprint]] -- Biometric auth
-- [[02 Systems/ThornixOS Capture Card Service|Capture Card]] -- Elgato
-- [[02 Systems/ThornixOS Tablet Service|Tablets]] -- Drawing
-- [[02 Systems/ThornixOS DisplayLink Service|DisplayLink]] -- Docks
-- [[02 Systems/ThornixOS Fingerprint Service|Fingerprint]] -- Biometrics
+- [[02 Systems/ThornixOS Capture Card Service|Capture Card]] — Elgato 4K Pro
+- [[02 Systems/ThornixOS Tablet Service|Tablet]] — Wacom/Huion drawing tablets
+- [[02 Systems/ThornixOS DisplayLink Service|DisplayLink]] — dock support
+- [[02 Systems/ThornixOS Fingerprint Service|Fingerprint]] — biometric auth
+
+## Emulation & Retro Gaming
+
+- [[02 Systems/ThornixOS RetroArch|RetroArch]] — Libretro cores (PS2, PS1, Genesis, SNES)
 
 ## Related
 
@@ -93,8 +68,3 @@ Use this note as the index for software tools, configurations, and package manag
 - [[01 Maps/Reference Map|Reference Map]]
 - [[01 Maps/NixOS Map|NixOS Map]]
 - [[01 Maps/Projects Map|Projects Map]]
-
-## Emulation & Retro Gaming
-
-- [[02 Systems/ThornixOS RetroArch.md|RetroArch]] -- Libretro cores (PS2, PS1, Genesis, SNES)
-- [[02 Systems/ThornixOS RetroArch.md|RetroArch]] -- Emulation

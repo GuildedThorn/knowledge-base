@@ -14,7 +14,7 @@ Project catalog with status, tech stack, and links to implementation notes.
 ## Collections
 
 - [[07 Projects/vr-brain/vr-brain - Architecture|VR Brain Architecture]] — Godot 4 spatial computing platform, XR, and knowledge graph.
-- [[07 Projects/GuildedThorn.com/GuildedThorn.com - Architecture|GuildedThorn.com Architecture]] — Astro + React + Tailwind static site with MDX content pipeline.
+- [[07 Projects/GuildedThorn.com/GuildedThorn.com - Overview|GuildedThorn.com Overview]] — Astro + React + Tailwind static site with MDX content pipeline.
 - [[07 Projects/SkyDestroyer/SkyDestroyer - Overview|SkyDestroyer]] — Godot 4 space combat prototype, ECS, and netcode.
 - [[07 Projects/ThornBot/ThornBot - Overview|ThornBot]] — Discord bot with modular command framework.
 - [[07 Projects/Tribes-Website/Tribes-Website - Overview|Tribes Website]] — React + Vite community platform.

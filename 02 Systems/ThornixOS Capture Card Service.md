@@ -107,8 +107,8 @@ Requires `hardware-sc0710-firmware` module (ECP5 FPGA config for Elgato 4K Pro):
 
 ## Related
 
-- [[03 Devices/Main PC.md|Main PC]] (nixos host)
-- [[03 Devices/Viewfinder Capture.md|Viewfinder]] (capture workstation)
+- [[03 Devices/Main PC|Main PC]] (nixos host)
+- Viewfinder capture workstation (no dedicated device note yet)
 - [[02 Systems/ThornixOS Hardware Profiles|Hardware Profiles]] (sc0710 firmware)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (Hyprland rules)
 

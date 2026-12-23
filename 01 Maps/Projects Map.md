@@ -1,3 +1,9 @@
+---
+summary: Index for active and archived projects and their implementation notes.
+status: active
+tags: [projects, map]
+---
+
 # Projects Map
 
 Use this note as the index for active and archived projects with links to their architecture and implementation notes.
