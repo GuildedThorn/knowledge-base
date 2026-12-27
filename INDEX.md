@@ -5,12 +5,11 @@
 
 A one-file catalog of every note. **Read this first** to see the whole vault, then `read_note` the `slug` of only what you need — no folder scans.
 
-- **901 notes** · active: 836 · archived: 1 · draft: 1 · in-progress: 17 · inbox: 3 · log: 4 · owned: 1 · planned: 26 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 6 · unactive: 1
+- **900 notes** · active: 835 · archived: 1 · draft: 1 · in-progress: 17 · inbox: 3 · log: 4 · owned: 1 · planned: 26 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 6 · unactive: 1
 - Status: `active` (current) · `in-progress` (open work) · `log` · `inbox` · `template` · `superseded`/`archived` (history — usually skip).
 
 ## (root)
 
-- `2026-11-19` · **2026-11-19** · active _#(root)_
 - `agent` · **AGENT** · active _#root_ — Short operating contract for generating and updating notes in this vault.
 - `readme` · **README** · active _#root_ — Front door to the ThornCloud Obsidian knowledge base — start at INDEX.md or Welcome.
 - `soc` · **SOC** · active _#security_ — Assessment of ThornCloud SOC gaps, priorities, and implementation order.
