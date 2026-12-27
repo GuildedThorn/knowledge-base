@@ -105,7 +105,7 @@ Bluetooth audio routed through PipeWire/WirePlumber.
 
 ## Related
 
-- [[03 Devices/Main PC.md|Main PC]] (nixos host, Bluetooth headsets, controllers)
+- [[Main PC|Main PC]] (nixos host, Bluetooth headsets, controllers)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (yubikey-manager, gpg-agent)
 - [[01 Maps/Devices Map|Devices Map]]
 

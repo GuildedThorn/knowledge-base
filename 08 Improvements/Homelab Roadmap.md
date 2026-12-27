@@ -33,11 +33,11 @@ Graduated to its own note — see [[08 Improvements/Backup and DR Strategy|Backu
 
 ### SearXNG
 
-- [ ] Reconcile the discrepancy flagged in [[04 Software/Glance|Glance]] — it's monitored as if live but currently `enable = false` on `mitm`.
+- [ ] Reconcile the discrepancy flagged in [[Glance|Glance]] — it's monitored as if live but currently `enable = false` on `mitm`.
 
 ## Related
 
 - [[08 Improvements/Improvements Tracker|Improvements Tracker]]
 - [[08 Improvements/Ideas Backlog|Ideas Backlog]]
 - [[08 Improvements/NixOS Improvements|NixOS Improvements]]
-- [[03 Devices/granite|granite]]
+- [[granite|granite]]

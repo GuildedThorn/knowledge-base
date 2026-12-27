@@ -13,17 +13,17 @@ Catalog of physical and virtual devices with their configurations, firmware rese
 
 ## Collections
 
-- [[03 Devices/04 Software/Software Index|Software Index]] — installed packages, versions, and configuration notes across devices.
-- [[03 Devices/Main PC.md|Main PC]] — primary workstation hardware, GPU, storage, and OS.
-- [[03 Devices/Mac Pro 5,1.md|Mac Pro 5,1]] — 2012 Mac Pro upgrades, GPU flashing, and macOS/Linux dual-boot.
-- [[03 Devices/ThinkPad T15.md|ThinkPad T15]] — laptop specs, dock, and NixOS configuration.
-- [[03 Devices/HP Mini PC.md|HP Mini PC]] — homelab server hardware and Proxmox host.
-- [[03 Devices/granite.md|granite]] — NixOS storage host, ZFS pool `platter`, NFS exports, Podman services.
-- [[03 Devices/NixOS Edge Firewall.md|NixOS Edge Firewall]] — firewall appliance, interfaces, and rule philosophy.
-- [[03 Devices/Arris BGW210-700 Root and OpenWrt Research.md|Arris BGW210-700]] — ISP gateway root access and OpenWrt port.
-- [[03 Devices/Cudy LT700 OpenWrt Research.md|Cudy LT700]] — 4G/5G router OpenWrt research.
-- [[03 Devices/Docks and Displays.md|Docks & Displays]] — Thunderbolt/USB-C dock compatibility and monitor configs.
-- [[03 Devices/USB Serial Adapters.md|USB Serial Adapters]] — console cables, chipset notes, and driver quirks.
+- [[Software Index|Software Index]] — installed packages, versions, and configuration notes across devices.
+- [[Main PC|Main PC]] — primary workstation hardware, GPU, storage, and OS.
+- [[Mac Pro 5,1|Mac Pro 5,1]] — 2012 Mac Pro upgrades, GPU flashing, and macOS/Linux dual-boot.
+- [[ThinkPad T15|ThinkPad T15]] — laptop specs, dock, and NixOS configuration.
+- [[HP Mini PC|HP Mini PC]] — homelab server hardware and Proxmox host.
+- [[granite|granite]] — NixOS storage host, ZFS pool `platter`, NFS exports, Podman services.
+- [[03 Devices/NixOS Edge Firewall|NixOS Edge Firewall]] — firewall appliance, interfaces, and rule philosophy.
+- [[Arris BGW210-700 Root and OpenWrt Research|Arris BGW210-700]] — ISP gateway root access and OpenWrt port.
+- [[Cudy LT700 OpenWrt Research|Cudy LT700]] — 4G/5G router OpenWrt research.
+- [[Docks and Displays|Docks & Displays]] — Thunderbolt/USB-C dock compatibility and monitor configs.
+- [[USB Serial Adapters|USB Serial Adapters]] — console cables, chipset notes, and driver quirks.
 
 ## Related
 

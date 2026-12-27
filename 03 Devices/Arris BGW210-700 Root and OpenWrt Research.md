@@ -111,4 +111,4 @@ Practical choices:
 
 - [[01 Maps/Devices Map|Devices Map]]
 - [[05 Network/Routing|Routing]]
-- [[03 Devices/Cudy LT700 OpenWrt Research|Cudy LT700 OpenWrt Research]]
+- [[Cudy LT700 OpenWrt Research|Cudy LT700 OpenWrt Research]]

@@ -1,5 +1,16 @@
 [
   {
+    "slug": "2026-11-19",
+    "title": "2026-11-19",
+    "path": "2026-11-19.md",
+    "folder": "(root)",
+    "status": "active",
+    "tags": [
+      "(root)"
+    ],
+    "summary": ""
+  },
+  {
     "slug": "agent",
     "title": "AGENT",
     "path": "AGENT.md",
@@ -93,6 +104,18 @@
       "vr-brain"
     ],
     "summary": "Improvement backlog and code-audit notes for vr-brain/Celestial."
+  },
+  {
+    "slug": "01-maps-content-creation-map",
+    "title": "Content Creation Map",
+    "path": "01 Maps/Content Creation Map.md",
+    "folder": "01 Maps",
+    "status": "active",
+    "tags": [
+      "content",
+      "map"
+    ],
+    "summary": "Dedicated navigation for videos, podcasts, production guides, templates, and content projects."
   },
   {
     "slug": "01-maps-datasets-map",
@@ -190,6 +213,18 @@
       "map"
     ],
     "summary": "Index for SIEM/SOC, monitoring, dashboards, logging, and alerting notes."
+  },
+  {
+    "slug": "01-maps-programming-languages-map",
+    "title": "Programming Languages Map",
+    "path": "01 Maps/Programming Languages Map.md",
+    "folder": "01 Maps",
+    "status": "active",
+    "tags": [
+      "maps",
+      "programming"
+    ],
+    "summary": "Entry point for programming language courses and practical systems programming."
   },
   {
     "slug": "01-maps-projects-map",
@@ -873,6 +908,22 @@
     "summary": "KSM (Kernel Same-page Merging) on mac (Proxmox host): adaptive scan-time advisor, CPU quota, smart scan, per-VM memory deduplication."
   },
   {
+    "slug": "02-systems-thornixos-live-sports-service",
+    "title": "ThornixOS Live Sports Service",
+    "path": "02 Systems/ThornixOS Live Sports Service.md",
+    "folder": "02 Systems",
+    "status": "planned",
+    "tags": [
+      "systems",
+      "thornixos",
+      "media",
+      "sports",
+      "streaming",
+      "granite"
+    ],
+    "summary": "Prepared Live Sports deployment beside Jellyfin on granite; activation awaits SSH identity verification and DNS readiness."
+  },
+  {
     "slug": "02-systems-thornixos-lure-opencanary",
     "title": "ThornixOS Lure OpenCanary",
     "path": "02 Systems/ThornixOS Lure OpenCanary.md",
@@ -1382,17 +1433,6 @@
     "summary": "Zeek network sensor on firewall/mitm: passive monitoring, JSON logs, Community ID for Suricata correlation, TLS trust anchor for private CA, topology exporter to Prometheus, Alloy to Loki with GeoIP."
   },
   {
-    "slug": "03-devices-04-software-ai-coding-tools",
-    "title": "AI Coding Tools",
-    "path": "03 Devices/04 Software/AI Coding Tools.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Document which AI coding tools are actually in use across the fleet, since they show up scattered as package references with no home of their own."
-  },
-  {
     "slug": "03-devices-arris-bgw210-700-root-and-openwrt-research",
     "title": "Arris BGW210-700 Root and OpenWrt Research",
     "path": "03 Devices/Arris BGW210-700 Root and OpenWrt Research.md",
@@ -1448,54 +1488,6 @@
     "summary": "Document DisplayLink dock/monitor handling across the fleet."
   },
   {
-    "slug": "03-devices-04-software-firefox",
-    "title": "Firefox",
-    "path": "03 Devices/04 Software/Firefox.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Document the Firefox setup declared in `modules/home-manager/firefox.nix`."
-  },
-  {
-    "slug": "03-devices-04-software-firewall-software",
-    "title": "firewall Software",
-    "path": "03 Devices/04 Software/firewall Software.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software",
-      "devices",
-      "firewall",
-      "network",
-      "security"
-    ],
-    "summary": "Verified software stack for the NixOS edge firewall (`firewall`): nftables, Suricata, WireGuard, Unbound/Kea exporters, sshguard, health watchdogs."
-  },
-  {
-    "slug": "03-devices-04-software-ghosttty",
-    "title": "GhostTTY",
-    "path": "03 Devices/04 Software/GhostTTY.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Document the Ghostty terminal setup declared in `modules/home-manager/ghostty.nix`."
-  },
-  {
-    "slug": "03-devices-04-software-glance",
-    "title": "Glance",
-    "path": "03 Devices/04 Software/Glance.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Document the Glance dashboard setup, managed by `modules/users/thorn-glance.nix` in `ThornixOS`."
-  },
-  {
     "slug": "03-devices-granite",
     "title": "granite",
     "path": "03 Devices/granite.md",
@@ -1512,21 +1504,6 @@
     "summary": "`granite` host (172.16.25.4): NixOS storage host running `platter` ZFS pool, NFS exports. Services: Jellyfin, MongoDB, Immich, SeaweedFS, Media Arr stack as Podman containers. No TrueNAS."
   },
   {
-    "slug": "03-devices-04-software-granite-software",
-    "title": "granite Software",
-    "path": "03 Devices/04 Software/granite Software.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software",
-      "devices",
-      "granite",
-      "zfs",
-      "podman"
-    ],
-    "summary": "Verified software stack for `granite` (172.16.25.4): ZFS `platter`, NFS, Forgejo, Jellyfin, Immich, SeaweedFS, MongoDB, Media *arr, Harmonia Nix cache, Kiwix wiki."
-  },
-  {
     "slug": "03-devices-hp-mini-pc",
     "title": "HP Mini PC",
     "path": "03 Devices/HP Mini PC.md",
@@ -1536,21 +1513,6 @@
       "devices"
     ],
     "summary": "Service host for NGINX reverse proxying, internal web services, DNS, and supporting network infrastructure workloads."
-  },
-  {
-    "slug": "03-devices-04-software-hp-mini-pc-software",
-    "title": "HP Mini PC Software",
-    "path": "03 Devices/04 Software/HP Mini PC Software.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software",
-      "devices",
-      "hp-mini-pc",
-      "mitm",
-      "legacy"
-    ],
-    "summary": "Software inventory for the HP Mini PC (`mitm`): NGINX reverse proxy, disabled SearXNG, shared SSH/ClamAV/Bluetooth modules; note on missing host in current ThornixOS inventory."
   },
   {
     "slug": "03-devices-mac-pro-5-1",
@@ -1564,20 +1526,6 @@
     "summary": "Mac Pro 5,1 NixOS and Proxmox hypervisor hosting the websites and SOC virtual machines on ThornCloud OPT1."
   },
   {
-    "slug": "03-devices-04-software-mac-pro-software",
-    "title": "Mac Pro Software",
-    "path": "03 Devices/04 Software/Mac Pro Software.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software",
-      "devices",
-      "mac-pro",
-      "proxmox"
-    ],
-    "summary": "Verified software stack for the Mac Pro / Proxmox hypervisor (`mac`): Proxmox VE, Zeek, KSM, ClamAV, canary, and XFCE+i3 user profile."
-  },
-  {
     "slug": "03-devices-main-pc",
     "title": "Main PC",
     "path": "03 Devices/Main PC.md",
@@ -1587,31 +1535,6 @@
       "devices"
     ],
     "summary": "Primary workstation for software development, VMware-based development VMs, finance, gaming, and general desktop use."
-  },
-  {
-    "slug": "03-devices-04-software-main-pc-software",
-    "title": "Main PC Software",
-    "path": "03 Devices/04 Software/Main PC Software.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software",
-      "devices",
-      "main-pc",
-      "nixos"
-    ],
-    "summary": "Verified software stack for the Main PC (`nixos`): desktop apps, dev/AI tooling, gaming/VR/SDR, security modules, and Home Manager programs."
-  },
-  {
-    "slug": "03-devices-04-software-matcha",
-    "title": "Matcha",
-    "path": "03 Devices/04 Software/Matcha.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Track the Matcha terminal email client setup, managed by the `thorn.programs.matcha` Home Manager module (`modules/home-manager/matcha.nix` in `ThornixOS`)."
   },
   {
     "slug": "03-devices-nixos-edge-firewall",
@@ -1627,67 +1550,6 @@
       "network"
     ],
     "summary": "ThornixOS edge firewall host: NixOS server at 172.16.25.1 running thorn-headless with Suricata IDS, manual nftables firewall, WireGuard/OpenVPN, and hardware monitoring."
-  },
-  {
-    "slug": "03-devices-04-software-nixvim",
-    "title": "NixVim",
-    "path": "03 Devices/04 Software/NixVim.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Track the NixVim setup managed by `modules/home-manager/nixvim/` in `ThornixOS` — since split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymap…"
-  },
-  {
-    "slug": "03-devices-04-software-obsidian",
-    "title": "Obsidian",
-    "path": "03 Devices/04 Software/Obsidian.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Track plugins, sync decisions, workflow habits, and vault conventions for this knowledge base itself."
-  },
-  {
-    "slug": "03-devices-04-software-shell-environment",
-    "title": "Shell Environment",
-    "path": "03 Devices/04 Software/Shell Environment.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software"
-    ],
-    "summary": "Document the shared shell/CLI tooling declared in `modules/home-manager/base.nix`, previously only mentioned in passing from other notes."
-  },
-  {
-    "slug": "03-devices-04-software-software-index",
-    "title": "Software Index",
-    "path": "03 Devices/04 Software/Software Index.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "reference",
-      "software",
-      "packages",
-      "index"
-    ],
-    "summary": "Installed software, package versions, and configuration notes across all managed devices."
-  },
-  {
-    "slug": "03-devices-04-software-thinkpad-software",
-    "title": "ThinkPad Software",
-    "path": "03 Devices/04 Software/ThinkPad Software.md",
-    "folder": "03 Devices",
-    "status": "active",
-    "tags": [
-      "software",
-      "devices",
-      "thinkpad",
-      "nixos"
-    ],
-    "summary": "Verified software stack for the ThinkPad T15 (`scout`): Hyprland, ThinkPad power/fan tooling, WireGuard road-warrior, and laptop desktop apps."
   },
   {
     "slug": "03-devices-thinkpad-t15",
@@ -1719,17 +1581,6 @@
     "summary": "TrueNAS has been completely removed. The `granite` host (172.16.25.4) now runs NixOS directly managing the `platter` ZFS pool, NFS exports, and all services as Podman containers."
   },
   {
-    "slug": "03-devices-04-software-typst",
-    "title": "Typst",
-    "path": "03 Devices/04 Software/Typst.md",
-    "folder": "03 Devices",
-    "status": "planned",
-    "tags": [
-      "software"
-    ],
-    "summary": "Typst markup-based typesetting system and its typst.app web editor — a candidate tool, not yet declared in ThornixOS."
-  },
-  {
     "slug": "03-devices-usb-serial-adapters",
     "title": "USB Serial Adapters",
     "path": "03 Devices/USB Serial Adapters.md",
@@ -1741,10 +1592,210 @@
     "summary": "Track chipsets, cable types, pinouts, and adapter-specific quirks."
   },
   {
-    "slug": "03-devices-04-software-vesktop",
+    "slug": "04-software-ai-coding-tools",
+    "title": "AI Coding Tools",
+    "path": "04 Software/AI Coding Tools.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Document which AI coding tools are actually in use across the fleet, since they show up scattered as package references with no home of their own."
+  },
+  {
+    "slug": "04-software-firefox",
+    "title": "Firefox",
+    "path": "04 Software/Firefox.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Document the Firefox setup declared in `modules/home-manager/firefox.nix`."
+  },
+  {
+    "slug": "04-software-firewall-software",
+    "title": "firewall Software",
+    "path": "04 Software/firewall Software.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "firewall",
+      "network",
+      "security"
+    ],
+    "summary": "Verified software stack for the NixOS edge firewall (`firewall`): nftables, Suricata, WireGuard, Unbound/Kea exporters, sshguard, health watchdogs."
+  },
+  {
+    "slug": "04-software-ghosttty",
+    "title": "GhostTTY",
+    "path": "04 Software/GhostTTY.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Document the Ghostty terminal setup declared in `modules/home-manager/ghostty.nix`."
+  },
+  {
+    "slug": "04-software-glance",
+    "title": "Glance",
+    "path": "04 Software/Glance.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Document the Glance dashboard setup, managed by `modules/users/thorn-glance.nix` in `ThornixOS`."
+  },
+  {
+    "slug": "04-software-granite-software",
+    "title": "granite Software",
+    "path": "04 Software/granite Software.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "granite",
+      "zfs",
+      "podman"
+    ],
+    "summary": "Verified software stack for `granite` (172.16.25.4): ZFS `platter`, NFS, Forgejo, Jellyfin, Immich, SeaweedFS, MongoDB, Media *arr, Harmonia Nix cache, Kiwix wiki."
+  },
+  {
+    "slug": "04-software-hp-mini-pc-software",
+    "title": "HP Mini PC Software",
+    "path": "04 Software/HP Mini PC Software.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "hp-mini-pc",
+      "mitm",
+      "legacy"
+    ],
+    "summary": "Software inventory for the HP Mini PC (`mitm`): NGINX reverse proxy, disabled SearXNG, shared SSH/ClamAV/Bluetooth modules; note on missing host in current ThornixOS inventory."
+  },
+  {
+    "slug": "04-software-mac-pro-software",
+    "title": "Mac Pro Software",
+    "path": "04 Software/Mac Pro Software.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "mac-pro",
+      "proxmox"
+    ],
+    "summary": "Verified software stack for the Mac Pro / Proxmox hypervisor (`mac`): Proxmox VE, Zeek, KSM, ClamAV, canary, and XFCE+i3 user profile."
+  },
+  {
+    "slug": "04-software-main-pc-software",
+    "title": "Main PC Software",
+    "path": "04 Software/Main PC Software.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "main-pc",
+      "nixos"
+    ],
+    "summary": "Verified software stack for the Main PC (`nixos`): desktop apps, dev/AI tooling, gaming/VR/SDR, security modules, and Home Manager programs."
+  },
+  {
+    "slug": "04-software-matcha",
+    "title": "Matcha",
+    "path": "04 Software/Matcha.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Track the Matcha terminal email client setup, managed by the `thorn.programs.matcha` Home Manager module (`modules/home-manager/matcha.nix` in `ThornixOS`)."
+  },
+  {
+    "slug": "04-software-nixvim",
+    "title": "NixVim",
+    "path": "04 Software/NixVim.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Track the NixVim setup managed by `modules/home-manager/nixvim/` in `ThornixOS` — since split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymap…"
+  },
+  {
+    "slug": "04-software-obsidian",
+    "title": "Obsidian",
+    "path": "04 Software/Obsidian.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Track plugins, sync decisions, workflow habits, and vault conventions for this knowledge base itself."
+  },
+  {
+    "slug": "04-software-shell-environment",
+    "title": "Shell Environment",
+    "path": "04 Software/Shell Environment.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software"
+    ],
+    "summary": "Document the shared shell/CLI tooling declared in `modules/home-manager/base.nix`, previously only mentioned in passing from other notes."
+  },
+  {
+    "slug": "04-software-software-index",
+    "title": "Software Index",
+    "path": "04 Software/Software Index.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "reference",
+      "software",
+      "packages",
+      "index"
+    ],
+    "summary": "Installed software, package versions, and configuration notes across all managed devices."
+  },
+  {
+    "slug": "04-software-thinkpad-software",
+    "title": "ThinkPad Software",
+    "path": "04 Software/ThinkPad Software.md",
+    "folder": "04 Software",
+    "status": "active",
+    "tags": [
+      "software",
+      "devices",
+      "thinkpad",
+      "nixos"
+    ],
+    "summary": "Verified software stack for the ThinkPad T15 (`scout`): Hyprland, ThinkPad power/fan tooling, WireGuard road-warrior, and laptop desktop apps."
+  },
+  {
+    "slug": "04-software-typst",
+    "title": "Typst",
+    "path": "04 Software/Typst.md",
+    "folder": "04 Software",
+    "status": "planned",
+    "tags": [
+      "software"
+    ],
+    "summary": "Typst markup-based typesetting system and its typst.app web editor — a candidate tool, not yet declared in ThornixOS."
+  },
+  {
+    "slug": "04-software-vesktop",
     "title": "Vesktop",
-    "path": "03 Devices/04 Software/Vesktop.md",
-    "folder": "03 Devices",
+    "path": "04 Software/Vesktop.md",
+    "folder": "04 Software",
     "status": "active",
     "tags": [
       "software"
@@ -1752,10 +1803,10 @@
     "summary": "Document the Vesktop (Discord client) setup declared in `modules/home-manager/vesktop.nix`."
   },
   {
-    "slug": "03-devices-04-software-weechat",
+    "slug": "04-software-weechat",
     "title": "WeeChat",
-    "path": "03 Devices/04 Software/WeeChat.md",
-    "folder": "03 Devices",
+    "path": "04 Software/WeeChat.md",
+    "folder": "04 Software",
     "status": "active",
     "tags": [
       "software"
@@ -1763,10 +1814,10 @@
     "summary": "Track the WeeChat IRC client setup, managed by the `thorn.programs.weechat` Home Manager module (`modules/home-manager/weechat.nix` in `ThornixOS`)."
   },
   {
-    "slug": "03-devices-04-software-yazi",
+    "slug": "04-software-yazi",
     "title": "Yazi",
-    "path": "03 Devices/04 Software/Yazi.md",
-    "folder": "03 Devices",
+    "path": "04 Software/Yazi.md",
+    "folder": "04 Software",
     "status": "active",
     "tags": [
       "software"
@@ -1914,6 +1965,323 @@
       "network"
     ],
     "summary": "Document the WireGuard road-warrior setup that lets `scout` (the roaming ThinkPad) reach home from anywhere — declared in `hosts/scout/wireguard.nix`, with pfS…"
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-00-terminal-and-workspace",
+    "title": "00-terminal-and-workspace",
+    "path": "06 Reference/programming-languages/c99/lessons/00-terminal-and-workspace.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Learn the terminal, files, editor, compiler environment, and repeatable build loop before writing C."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-01-first-program",
+    "title": "01-first-program",
+    "path": "06 Reference/programming-languages/c99/lessons/01-first-program.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Write a first complete C99 program and understand each line, compilation, execution, and diagnostics."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-02-values-and-types",
+    "title": "02-values-and-types",
+    "path": "06 Reference/programming-languages/c99/lessons/02-values-and-types.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Understand variables, initialization, arithmetic, integer division, floating point, and printf formats."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-03-decisions",
+    "title": "03-decisions",
+    "path": "06 Reference/programming-languages/c99/lessons/03-decisions.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Learn comparisons, if/else, Boolean logic, interval tests, and decision boundary exercises."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-04-loops",
+    "title": "04-loops",
+    "path": "06 Reference/programming-languages/c99/lessons/04-loops.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Learn repetition, loop traces, termination, off-by-one errors, and useful loop invariants."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-05-functions",
+    "title": "05-functions",
+    "path": "06 Reference/programming-languages/c99/lessons/05-functions.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Learn function definitions, calls, parameters, return values, local scope, and pass-by-value behavior."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-06-arrays",
+    "title": "06-arrays",
+    "path": "06 Reference/programming-languages/c99/lessons/06-arrays.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Learn contiguous arrays, zero-based indexing, lengths, sizeof, and fixed-input statistics."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-07-pointers",
+    "title": "07-pointers",
+    "path": "06 Reference/programming-languages/c99/lessons/07-pointers.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Understand addresses, dereferencing, pointer parameters, array traversal, const, and lifetime."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-08-strings",
+    "title": "08-strings",
+    "path": "06 Reference/programming-languages/c99/lessons/08-strings.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Understand C string termination, buffer capacity, byte lengths, safe formatting, and character handling."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-09-records",
+    "title": "09-records",
+    "path": "06 Reference/programming-languages/c99/lessons/09-records.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Group related data using structs and enums, then understand member access, copies, and ownership."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-10-input-and-errors",
+    "title": "10-input-and-errors",
+    "path": "06 Reference/programming-languages/c99/lessons/10-input-and-errors.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Read a bounded text line, validate a numeric conversion, and separate input errors from valid values."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-11-allocation",
+    "title": "11-allocation",
+    "path": "06 Reference/programming-languages/c99/lessons/11-allocation.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Understand allocated lifetime, malloc/free, ownership, checked sizes, realloc, and a dynamic-vector project."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-12-files",
+    "title": "12-files",
+    "path": "06 Reference/programming-languages/c99/lessons/12-files.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Open and close files, distinguish EOF from errors, and understand binary bytes, argv, and buffered output."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-13-modules-and-builds",
+    "title": "13-modules-and-builds",
+    "path": "06 Reference/programming-languages/c99/lessons/13-modules-and-builds.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Move from one C file to public headers, separate objects, Make rules, and reusable libraries."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-14-tests-and-debugging",
+    "title": "14-tests-and-debugging",
+    "path": "06 Reference/programming-languages/c99/lessons/14-tests-and-debugging.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson"
+    ],
+    "summary": "Use explicit behavioral tests, debugger experiments, sanitizer reports, and a bug diary to learn C safely."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-15-library-project",
+    "title": "15-library-project",
+    "path": "06 Reference/programming-languages/c99/lessons/15-library-project.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson",
+      "libraries"
+    ],
+    "summary": "Build and understand a complete fixed-capacity ring library, its invariants, static/shared consumers, and tests."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-16-linux-shell-project",
+    "title": "16-linux-shell-project",
+    "path": "06 Reference/programming-languages/c99/lessons/16-linux-shell-project.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson",
+      "shell"
+    ],
+    "summary": "Understand and build a complete small Linux shell with parent builtins, external programs, and a two-command pipeline."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-17-bits-and-machine-model",
+    "title": "17-bits-and-machine-model",
+    "path": "06 Reference/programming-languages/c99/lessons/17-bits-and-machine-model.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson",
+      "embedded"
+    ],
+    "summary": "Bridge C to hardware with binary, hexadecimal, unsigned masks, alignment, endianness, and memory regions."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-18-assembly-and-abi",
+    "title": "18-assembly-and-abi",
+    "path": "06 Reference/programming-languages/c99/lessons/18-assembly-and-abi.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson",
+      "assembly"
+    ],
+    "summary": "Learn enough RV64 assembly and calling conventions to understand startup code and cooperative context switching."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-19-embedded-monitor-project",
+    "title": "19-embedded-monitor-project",
+    "path": "06 Reference/programming-languages/c99/lessons/19-embedded-monitor-project.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson",
+      "embedded",
+      "shell"
+    ],
+    "summary": "Understand a complete bounded command monitor and reuse the same C99 parser on host and UART transports."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-20-kernel-project",
+    "title": "20-kernel-project",
+    "path": "06 Reference/programming-languages/c99/lessons/20-kernel-project.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson",
+      "kernel",
+      "embedded"
+    ],
+    "summary": "Build, boot, inspect, and modify a complete small RV64 kernel with cooperative tasks, a UART monitor, and fatal trap diagnostics."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-lessons-21-next-systems",
+    "title": "21-next-systems",
+    "path": "06 Reference/programming-languages/c99/lessons/21-next-systems.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "lesson",
+      "systems"
+    ],
+    "summary": "Continue from the working kernel into interrupts, protection, user programs, embedded Linux, RTOS work, and larger projects."
   },
   {
     "slug": "06-reference-3d-model-creation-for-games",
@@ -2716,6 +3084,48 @@
     "summary": "Database buffer pools cache pages and mediate disk I/O; cache policy determines whether working sets stay hot or churn."
   },
   {
+    "slug": "06-reference-programming-languages-c99-builds-and-libraries",
+    "title": "builds-and-libraries",
+    "path": "06 Reference/programming-languages/c99/builds-and-libraries.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "libraries"
+    ],
+    "summary": "Design C APIs and build static and shared libraries with separate consumer programs."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-c99-index",
+    "title": "c99-index",
+    "path": "06 Reference/programming-languages/c99/c99-index.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "index"
+    ],
+    "summary": "A practical C99 course from a first Linux program to libraries, embedded firmware, shells, and a teaching kernel."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-c99-language-deeper-study",
+    "title": "c99-language-deeper-study",
+    "path": "06 Reference/programming-languages/c99/c99-language-deeper-study.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "language"
+    ],
+    "summary": "Consolidate remaining C99 language features, conversions, recursion, preprocessing, variadic APIs, and portability after the main lessons."
+  },
+  {
     "slug": "06-reference-engineering-systems-distributed-cap-pacelc-consistency",
     "title": "cap-pacelc-consistency",
     "path": "06 Reference/engineering/systems-distributed/cap-pacelc-consistency.md",
@@ -2850,6 +3260,20 @@
     "summary": "Skeletal animation, rigging, IK/FK, blend trees, and Godot 4's AnimationPlayer/AnimationTree system, including root motion and procedural animation."
   },
   {
+    "slug": "06-reference-programming-languages-c99-checkpoints-and-study-log",
+    "title": "checkpoints-and-study-log",
+    "path": "06 Reference/programming-languages/c99/checkpoints-and-study-log.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "learning"
+    ],
+    "summary": "Independent C99 assessments, an adaptable study schedule, and a reusable learning log for the course."
+  },
+  {
     "slug": "06-reference-engineering-systems-distributed-chubby-lock-service",
     "title": "chubby-lock-service",
     "path": "06 Reference/engineering/systems-distributed/chubby-lock-service.md",
@@ -2863,6 +3287,21 @@
       "locking"
     ],
     "summary": "Chubby is a coarse-grained distributed lock service built on Paxos providing reliable storage and leader election for Google systems."
+  },
+  {
+    "slug": "06-reference-electronics-hardware-dev-circuit-simulation-and-spice",
+    "title": "Circuit Simulation and SPICE",
+    "path": "06 Reference/electronics-hardware-dev/Circuit Simulation and SPICE.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "electronics",
+      "simulation",
+      "spice",
+      "hardware"
+    ],
+    "summary": "Starter track for circuit simulation using SPICE tools to validate designs before building."
   },
   {
     "slug": "06-reference-engineering-software-architecture-clean-architecture-ports-adapters",
@@ -3018,6 +3457,22 @@
       "computer-vision"
     ],
     "summary": "Computer vision models extract visual features for classification, detection, segmentation, tracking, and multimodal understanding."
+  },
+  {
+    "slug": "06-reference-programming-languages-concord-concord-index",
+    "title": "concord-index",
+    "path": "06 Reference/programming-languages/concord/concord-index.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "discord",
+      "concord",
+      "index"
+    ],
+    "summary": "Concord C99 Discord library reference, build workflow, and API reading path."
   },
   {
     "slug": "06-reference-engineering-systems-distributed-consensus-paxos",
@@ -3553,6 +4008,21 @@
     "summary": "Dynamic programming solves problems with overlapping subproblems and optimal substructure by caching or tabulating intermediate results."
   },
   {
+    "slug": "06-reference-programming-languages-c99-dynamic-vector-walkthrough",
+    "title": "dynamic-vector-walkthrough",
+    "path": "06 Reference/programming-languages/c99/dynamic-vector-walkthrough.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "memory",
+      "project"
+    ],
+    "summary": "Walk through a complete growable C99 vector with checked arithmetic and deterministic allocation-failure tests."
+  },
+  {
     "slug": "06-reference-engineering-systems-distributed-dynamo-consistent-hashing",
     "title": "dynamo-consistent-hashing",
     "path": "06 Reference/engineering/systems-distributed/dynamo-consistent-hashing.md",
@@ -3688,6 +4158,110 @@
       "kibana"
     ],
     "summary": "Log analytics stack pairing Elasticsearch storage and search with Logstash/Beats ingestion and Kibana visualization."
+  },
+  {
+    "slug": "06-reference-electronics-hardware-dev-electronics-lab-and-test-measurement",
+    "title": "Electronics Lab and Test Measurement",
+    "path": "06 Reference/electronics-hardware-dev/Electronics Lab and Test Measurement.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "electronics",
+      "lab",
+      "test-measurement",
+      "hardware"
+    ],
+    "summary": "Starter track for electronics lab equipment, test/measurement workflows, and bench practices."
+  },
+  {
+    "slug": "06-reference-electronics-hardware-dev-electronics-hardware-dev-index",
+    "title": "electronics-hardware-dev-index",
+    "path": "06 Reference/electronics-hardware-dev/electronics-hardware-dev-index.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "electronics",
+      "hardware",
+      "development",
+      "index"
+    ],
+    "summary": "Index for undocumented hardware and electronics development fields to explore and document."
+  },
+  {
+    "slug": "06-reference-electronics-hardware-dev-embedded-debugging-and-toolchains",
+    "title": "Embedded Debugging and Toolchains",
+    "path": "06 Reference/electronics-hardware-dev/Embedded Debugging and Toolchains.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "electronics",
+      "embedded",
+      "debugging",
+      "toolchains"
+    ],
+    "summary": "Starter track for embedded debugging, flashing, and firmware toolchains."
+  },
+  {
+    "slug": "06-reference-software-development-fields-embedded-linux-buildroot-and-yocto",
+    "title": "Embedded Linux Buildroot and Yocto",
+    "path": "06 Reference/software-development-fields/Embedded Linux Buildroot and Yocto.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "software",
+      "embedded-linux",
+      "buildroot",
+      "yocto"
+    ],
+    "summary": "Starter track for embedded Linux development with Buildroot, Yocto, and custom device images."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-embedded-command-shell",
+    "title": "embedded-command-shell",
+    "path": "06 Reference/programming-languages/c99/embedded-command-shell.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "embedded",
+      "shell"
+    ],
+    "summary": "Design a bounded serial command shell reusable on a host, microcontroller, RTOS, or teaching kernel."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-embedded-fundamentals",
+    "title": "embedded-fundamentals",
+    "path": "06 Reference/programming-languages/c99/embedded-fundamentals.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "embedded"
+    ],
+    "summary": "Move tested C99 modules onto embedded targets through cross compilation, startup, drivers, and interrupts."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-embedded-linux",
+    "title": "embedded-linux",
+    "path": "06 Reference/programming-languages/c99/embedded-linux.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "embedded",
+      "linux"
+    ],
+    "summary": "Build a reproducible embedded Linux image and deploy a C99 application and shell under QEMU."
   },
   {
     "slug": "06-reference-engineering-ai-ml-systems-embeddings-and-vector-search",
@@ -3943,6 +4517,36 @@
     "summary": "Amortized-optimal priority queue with O(1) insert and decrease-key, speeding up Dijkstra and Prim."
   },
   {
+    "slug": "06-reference-programming-languages-c99-files-and-parsing",
+    "title": "files-and-parsing",
+    "path": "06 Reference/programming-languages/c99/files-and-parsing.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "parsing"
+    ],
+    "summary": "Build robust C99 file utilities and parsers with bounded input and explicit error handling."
+  },
+  {
+    "slug": "06-reference-software-development-fields-firmware-and-hardware-test-ci",
+    "title": "Firmware and Hardware Test CI",
+    "path": "06 Reference/software-development-fields/Firmware and Hardware Test CI.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "software",
+      "firmware",
+      "testing",
+      "ci",
+      "hardware"
+    ],
+    "summary": "Starter track for firmware and hardware testing/CI, including unit tests, HIL, and artifact signing."
+  },
+  {
     "slug": "06-reference-engineering-linux-nix-systems-flakes-lockfiles-and-inputs",
     "title": "flakes-lockfiles-and-inputs",
     "path": "06 Reference/engineering/linux-nix-systems/flakes-lockfiles-and-inputs.md",
@@ -4065,6 +4669,21 @@
     "summary": "Google SRE guidance to monitor latency, traffic, errors, and saturation as the core signals of a user-facing system's health."
   },
   {
+    "slug": "06-reference-electronics-hardware-dev-fpga-and-digital-logic",
+    "title": "FPGA and Digital Logic",
+    "path": "06 Reference/electronics-hardware-dev/FPGA and Digital Logic.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "electronics",
+      "fpga",
+      "hdl",
+      "digital-logic"
+    ],
+    "summary": "Starter track for FPGA development, HDL, simulation, and digital logic workflows."
+  },
+  {
     "slug": "06-reference-engineering-graphics-vr-compute-frustum-occlusion-culling",
     "title": "frustum-occlusion-culling",
     "path": "06 Reference/engineering/graphics-vr-compute/frustum-occlusion-culling.md",
@@ -4178,6 +4797,34 @@
       "security"
     ],
     "summary": "Public data-source APIs for live layers on the vr-brain Earth globe — weather, radar, winds, heat, air quality, quakes, fires, WiGLE wardriving, and cyber-threat feeds. Endpoints, auth, formats, rate limits."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-glossary",
+    "title": "glossary",
+    "path": "06 Reference/programming-languages/c99/glossary.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "glossary"
+    ],
+    "summary": "Plain-language definitions for C99, build tools, operating systems, embedded hardware, and kernel lessons."
+  },
+  {
+    "slug": "06-reference-programming-languages-go-go-index",
+    "title": "go-index",
+    "path": "06 Reference/programming-languages/go/go-index.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "programming",
+      "go",
+      "languages"
+    ],
+    "summary": "Planned Go learning track for infrastructure tooling, services, and CLIs."
   },
   {
     "slug": "06-reference-godot-engine-architecture-and-patterns",
@@ -4973,6 +5620,21 @@
     "summary": "Kafka models durable ordered streams as partitioned replicated logs, decoupling producers and consumers at scale."
   },
   {
+    "slug": "06-reference-programming-languages-c99-kernel-development",
+    "title": "kernel-development",
+    "path": "06 Reference/programming-languages/c99/kernel-development.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "kernel",
+      "embedded"
+    ],
+    "summary": "A staged plan for a single-core RISC-V teaching kernel with boot, traps, scheduling, syscalls, and a shell."
+  },
+  {
     "slug": "06-reference-engineering-ai-ml-systems-knowledge-distillation",
     "title": "knowledge-distillation",
     "path": "06 Reference/engineering/ai-ml-systems/knowledge-distillation.md",
@@ -5050,6 +5712,19 @@
     "summary": "An unprivileged, stackable LSM letting a process sandbox itself by restricting filesystem and network access."
   },
   {
+    "slug": "06-reference-programming-languages-c99-language-fundamentals",
+    "title": "language-fundamentals",
+    "path": "06 Reference/programming-languages/c99/language-fundamentals.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99"
+    ],
+    "summary": "Learn C99 types, expressions, control flow, functions, structs, and preprocessing through small exercises."
+  },
+  {
     "slug": "06-reference-science-physics-laser-stimulated-emission",
     "title": "laser-stimulated-emission",
     "path": "06 Reference/science-physics/laser-stimulated-emission.md",
@@ -5095,6 +5770,20 @@
       "transformer"
     ],
     "summary": "Normalization across features within a single example, making it well-suited to sequence models and Transformers."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-learning-roadmap",
+    "title": "learning-roadmap",
+    "path": "06 Reference/programming-languages/c99/learning-roadmap.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "learning"
+    ],
+    "summary": "A staged C99 learning plan with projects and evidence-based completion gates."
   },
   {
     "slug": "06-reference-engineering-graphics-vr-compute-level-of-detail",
@@ -5261,6 +5950,20 @@
     "summary": "Linux process control centers on fork/clone, exec, wait, signals, file descriptors, and exit status."
   },
   {
+    "slug": "06-reference-programming-languages-c99-linux-project-setup",
+    "title": "linux-project-setup",
+    "path": "06 Reference/programming-languages/c99/linux-project-setup.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "linux"
+    ],
+    "summary": "Set up Linux or NixOS for C99 and build a small multi-file project with Make."
+  },
+  {
     "slug": "06-reference-engineering-linux-nix-systems-linux-scheduler-cgroups-and-priority",
     "title": "linux-scheduler-cgroups-and-priority",
     "path": "06 Reference/engineering/linux-nix-systems/linux-scheduler-cgroups-and-priority.md",
@@ -5273,6 +5976,21 @@
       "scheduler"
     ],
     "summary": "Linux scheduling uses policies, priorities, CPU affinity, cgroups, and pressure signals to allocate CPU under contention."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-linux-systems-and-shell",
+    "title": "linux-systems-and-shell",
+    "path": "06 Reference/programming-languages/c99/linux-systems-and-shell.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "linux",
+      "shell"
+    ],
+    "summary": "Learn Linux/POSIX process and descriptor APIs by implementing a staged command shell."
   },
   {
     "slug": "06-reference-llm-inference-optimization-and-compute-saving-techniques",
@@ -5558,6 +6276,20 @@
     "summary": "Maxwell's four equations unify electricity and magnetism and predict self-propagating electromagnetic waves at the speed of light."
   },
   {
+    "slug": "06-reference-programming-languages-c99-memory-and-data",
+    "title": "memory-and-data",
+    "path": "06 Reference/programming-languages/c99/memory-and-data.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "memory"
+    ],
+    "summary": "Learn pointers, object lifetime, allocation, strings, ownership, and reusable C data structures."
+  },
+  {
     "slug": "06-reference-engineering-graphics-vr-compute-mesh-shaders",
     "title": "mesh-shaders",
     "path": "06 Reference/engineering/graphics-vr-compute/mesh-shaders.md",
@@ -5585,6 +6317,21 @@
       "prometheus"
     ],
     "summary": "Prometheus collects time-series metrics through pull-based scraping, labels, PromQL, recording rules, and alerting rules."
+  },
+  {
+    "slug": "06-reference-electronics-hardware-dev-microcontroller-development",
+    "title": "Microcontroller Development",
+    "path": "06 Reference/electronics-hardware-dev/Microcontroller Development.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "electronics",
+      "microcontrollers",
+      "firmware",
+      "embedded"
+    ],
+    "summary": "Starter track for microcontroller development across ESP32, RP2040, STM32, and AVR platforms."
   },
   {
     "slug": "06-reference-engineering-software-architecture-microservices-vs-modular-monolith",
@@ -5643,6 +6390,21 @@
       "mlops"
     ],
     "summary": "MLOps coordinates datasets, features, training code, model artifacts, evaluation, deployment, monitoring, and rollback."
+  },
+  {
+    "slug": "06-reference-software-development-fields-mobile-app-development",
+    "title": "Mobile App Development",
+    "path": "06 Reference/software-development-fields/Mobile App Development.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "software",
+      "mobile",
+      "android",
+      "ios"
+    ],
+    "summary": "Starter track for mobile app development across Android, iOS, and cross-platform frameworks."
   },
   {
     "slug": "06-reference-model-context-protocol-mcp-architecture",
@@ -6232,6 +6994,36 @@
     "summary": "Physically based rendering models materials and light with energy-aware parameters such as base color, roughness, metallic, normals, and environment lighting."
   },
   {
+    "slug": "06-reference-electronics-hardware-dev-pcb-design-and-eda",
+    "title": "PCB Design and EDA",
+    "path": "06 Reference/electronics-hardware-dev/PCB Design and EDA.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "electronics",
+      "pcb",
+      "eda",
+      "hardware"
+    ],
+    "summary": "Starter track for PCB design and EDA workflows, from schematic capture to fabrication outputs."
+  },
+  {
+    "slug": "06-reference-electronics-hardware-dev-pcb-rework-and-reverse-engineering",
+    "title": "PCB Rework and Reverse Engineering",
+    "path": "06 Reference/electronics-hardware-dev/PCB Rework and Reverse Engineering.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "electronics",
+      "pcb",
+      "rework",
+      "reverse-engineering"
+    ],
+    "summary": "Starter track for PCB rework, inspection, bring-up, and reverse engineering workflows."
+  },
+  {
     "slug": "06-reference-engineering-databases-storage-postgres-mvcc-vacuum",
     "title": "postgres-mvcc-vacuum",
     "path": "06 Reference/engineering/databases-storage/postgres-mvcc-vacuum.md",
@@ -6244,6 +7036,49 @@
       "postgres"
     ],
     "summary": "PostgreSQL MVCC keeps multiple row versions so readers and writers can proceed concurrently, then vacuum cleans dead tuples."
+  },
+  {
+    "slug": "06-reference-electronics-hardware-dev-power-electronics-and-energy-systems",
+    "title": "Power Electronics and Energy Systems",
+    "path": "06 Reference/electronics-hardware-dev/Power Electronics and Energy Systems.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "electronics",
+      "power",
+      "energy",
+      "hardware"
+    ],
+    "summary": "Starter track for power electronics and energy systems, including DC-DC, BMS, charging, and protection."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-practice-and-capstones",
+    "title": "practice-and-capstones",
+    "path": "06 Reference/programming-languages/c99/practice-and-capstones.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "exercises"
+    ],
+    "summary": "C99 practice projects, capstone acceptance criteria, and a broad systems-programming study backlog."
+  },
+  {
+    "slug": "06-reference-programming-languages-programming-languages-index",
+    "title": "programming-languages-index",
+    "path": "06 Reference/programming-languages/programming-languages-index.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "languages",
+      "index"
+    ],
+    "summary": "Programming language learning paths, starting with C99 and systems programming."
   },
   {
     "slug": "06-reference-engineering-observability-sre-promql-query-language",
@@ -6260,6 +7095,20 @@
       "aggregation"
     ],
     "summary": "Prometheus query language for selecting and aggregating time series, using instant/range vectors, rate functions, and label matchers."
+  },
+  {
+    "slug": "06-reference-programming-languages-python-python-index",
+    "title": "python-index",
+    "path": "06 Reference/programming-languages/python/python-index.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "programming",
+      "python",
+      "languages"
+    ],
+    "summary": "Planned Python learning track for automation, scripting, data, and tooling."
   },
   {
     "slug": "06-reference-science-physics-qcd-asymptotic-freedom",
@@ -6394,6 +7243,20 @@
       "tool-use"
     ],
     "summary": "A prompting paradigm interleaving chain-of-thought reasoning traces with tool-use actions and observations."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-labs-readme",
+    "title": "README",
+    "path": "06 Reference/programming-languages/c99/labs/README.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "labs"
+    ],
+    "summary": "Build and verification instructions for the C99 course's runnable examples, libraries, Linux shell, monitor, and RV64 kernel."
   },
   {
     "slug": "06-reference-engineering-graphics-vr-compute-realtime-graphics-pipeline",
@@ -6601,6 +7464,21 @@
     "summary": "REST-style APIs model resources, representations, links, methods, status codes, caching, and stateless interactions over HTTP."
   },
   {
+    "slug": "06-reference-electronics-hardware-dev-rf-and-wireless-hardware-development",
+    "title": "RF and Wireless Hardware Development",
+    "path": "06 Reference/electronics-hardware-dev/RF and Wireless Hardware Development.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "electronics",
+      "rf",
+      "wireless",
+      "hardware"
+    ],
+    "summary": "Starter track for RF and wireless hardware development, from modules and antennas to testing."
+  },
+  {
     "slug": "06-reference-engineering-ai-ml-systems-rlhf",
     "title": "rlhf",
     "path": "06 Reference/engineering/ai-ml-systems/rlhf.md",
@@ -6614,6 +7492,21 @@
       "reward-model"
     ],
     "summary": "Aligning language models to human preferences by training a reward model and optimizing the policy with PPO."
+  },
+  {
+    "slug": "06-reference-electronics-hardware-dev-robotics-and-mechatronics",
+    "title": "Robotics and Mechatronics",
+    "path": "06 Reference/electronics-hardware-dev/Robotics and Mechatronics.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "electronics",
+      "robotics",
+      "mechatronics",
+      "hardware"
+    ],
+    "summary": "Starter track for robotics and mechatronics, covering actuators, sensors, control, and ROS2 basics."
   },
   {
     "slug": "06-reference-engineering-ai-ml-systems-rotary-position-embeddings",
@@ -6643,6 +7536,20 @@
       "runbooks"
     ],
     "summary": "Runbooks turn operational knowledge into executable diagnosis and mitigation steps for humans under time pressure."
+  },
+  {
+    "slug": "06-reference-programming-languages-rust-rust-index",
+    "title": "rust-index",
+    "path": "06 Reference/programming-languages/rust/rust-index.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "programming",
+      "rust",
+      "languages"
+    ],
+    "summary": "Planned Rust learning track for systems, CLI, and embedded development."
   },
   {
     "slug": "06-reference-engineering-systems-distributed-sagas-and-workflow-orchestration",
@@ -6898,6 +7805,34 @@
       "index"
     ],
     "summary": "Architecture patterns, API design, DDD, event-driven systems, testing strategy, ADRs, and legacy-system evolution notes."
+  },
+  {
+    "slug": "06-reference-software-development-fields-software-development-fields-index",
+    "title": "software-development-fields-index",
+    "path": "06 Reference/software-development-fields/software-development-fields-index.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "software",
+      "development",
+      "index"
+    ],
+    "summary": "Index for undocumented software development fields to explore and document."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-solutions",
+    "title": "solutions",
+    "path": "06 Reference/programming-languages/c99/solutions.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "solutions"
+    ],
+    "summary": "Hints, reference answers, and explanations for all 44 numbered C99 course exercises."
   },
   {
     "slug": "06-reference-engineering-algorithms-cs-sorting-algorithms",
@@ -7332,6 +8267,20 @@
     "summary": "Terrain rendering uses level-of-detail, tiling, clipmaps, streaming, and crack prevention to keep large worlds interactive."
   },
   {
+    "slug": "06-reference-programming-languages-c99-testing-and-debugging",
+    "title": "testing-and-debugging",
+    "path": "06 Reference/programming-languages/c99/testing-and-debugging.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "debugging"
+    ],
+    "summary": "Find C defects with warnings, focused tests, GDB, sanitizers, static analysis, and profiling."
+  },
+  {
     "slug": "06-reference-engineering-software-architecture-testing-pyramid-and-contract-tests",
     "title": "testing-pyramid-and-contract-tests",
     "path": "06 Reference/engineering/software-architecture/testing-pyramid-and-contract-tests.md",
@@ -7570,6 +8519,20 @@
     "summary": "Prefix tree indexing strings by shared character paths for fast lookup, prefix, and autocomplete queries."
   },
   {
+    "slug": "06-reference-programming-languages-c99-troubleshooting",
+    "title": "troubleshooting",
+    "path": "06 Reference/programming-languages/c99/troubleshooting.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "troubleshooting"
+    ],
+    "summary": "Diagnose common beginner C, build, shell, and QEMU problems with targeted checks and recovery steps."
+  },
+  {
     "slug": "06-reference-engineering-algorithms-cs-turing-machines",
     "title": "turing-machines",
     "path": "06 Reference/engineering/algorithms-cs/turing-machines.md",
@@ -7615,6 +8578,21 @@
       "concurrency"
     ],
     "summary": "The classic locking protocol whose growing/shrinking phases guarantee conflict-serializable schedules."
+  },
+  {
+    "slug": "06-reference-programming-languages-typescript-typescript-index",
+    "title": "typescript-index",
+    "path": "06 Reference/programming-languages/typescript/typescript-index.md",
+    "folder": "06 Reference",
+    "status": "planned",
+    "tags": [
+      "reference",
+      "programming",
+      "typescript",
+      "javascript",
+      "languages"
+    ],
+    "summary": "Planned TypeScript and JavaScript learning track for web, tooling, and full-stack development."
   },
   {
     "slug": "06-reference-typst-examples",
@@ -7753,6 +8731,20 @@
       "execution"
     ],
     "summary": "Batch-at-a-time execution processing columnar vectors per operator to amortize interpretation cost and exploit SIMD."
+  },
+  {
+    "slug": "06-reference-programming-languages-c99-verification",
+    "title": "verification",
+    "path": "06 Reference/programming-languages/c99/verification.md",
+    "folder": "06 Reference",
+    "status": "active",
+    "tags": [
+      "reference",
+      "programming",
+      "c99",
+      "verification"
+    ],
+    "summary": "Verification record for the C99 course's host examples, documentation, library tests, shell, and QEMU kernel."
   },
   {
     "slug": "06-reference-engineering-systems-distributed-viewstamped-replication",
@@ -8009,6 +9001,21 @@
       "ci4k"
     ],
     "summary": "Document the architecture and purpose of the `CI4k` project."
+  },
+  {
+    "slug": "07-projects-live-sports-on-granite-deployment",
+    "title": "Deployment",
+    "path": "07 Projects/Live Sports on granite/Deployment.md",
+    "folder": "07 Projects",
+    "status": "in-progress",
+    "tags": [
+      "projects",
+      "thornixos",
+      "granite",
+      "media",
+      "deployment"
+    ],
+    "summary": "Review and activation instructions for the prepared granite Live Sports NixOS patch, including SSH identity and DNS prerequisites."
   },
   {
     "slug": "07-projects-vr-brain-earth-geo-engine-rewrite",
@@ -8473,6 +9480,33 @@
     "summary": "The in-world anchor for ThornCloud's SOC — a persistent orb you fly to instead of a floating Grafana tab."
   },
   {
+    "slug": "10-hobbies-2004-chevrolet-trailblazer-ext-lt-shopping-list",
+    "title": "2004 Chevrolet TrailBlazer EXT LT Shopping List",
+    "path": "10 Hobbies/2004 Chevrolet TrailBlazer EXT LT Shopping List.md",
+    "folder": "10 Hobbies",
+    "status": "active",
+    "tags": [
+      "hobbies",
+      "automobiles",
+      "shopping-list"
+    ],
+    "summary": "Shopping list for 2004 Chevrolet TrailBlazer EXT LT parts and upgrades."
+  },
+  {
+    "slug": "10-hobbies-2004-chevrolet-trailblazer-ext-lt-transmission-rebuild",
+    "title": "2004 Chevrolet TrailBlazer EXT LT Transmission Rebuild",
+    "path": "10 Hobbies/2004 Chevrolet TrailBlazer EXT LT Transmission Rebuild.md",
+    "folder": "10 Hobbies",
+    "status": "planned",
+    "tags": [
+      "hobbies",
+      "automobiles",
+      "project",
+      "drivetrain"
+    ],
+    "summary": "Project note for rebuilding the transmission on a 2004 Chevrolet TrailBlazer EXT LT."
+  },
+  {
     "slug": "10-hobbies-3d-printing-and-fabrication",
     "title": "3D Printing and Fabrication",
     "path": "10 Hobbies/3D Printing and Fabrication.md",
@@ -8495,6 +9529,18 @@
     "summary": "Document the SDR/radio tooling installed across the fleet."
   },
   {
+    "slug": "10-hobbies-automobiles",
+    "title": "Automobiles",
+    "path": "10 Hobbies/Automobiles.md",
+    "folder": "10 Hobbies",
+    "status": "active",
+    "tags": [
+      "hobbies",
+      "automobiles"
+    ],
+    "summary": "Track automobile maintenance, repairs, rebuilds, and vehicle project notes."
+  },
+  {
     "slug": "10-hobbies-emulation-and-retro-gaming",
     "title": "Emulation and Retro Gaming",
     "path": "10 Hobbies/Emulation and Retro Gaming.md",
@@ -8515,6 +9561,19 @@
       "hobbies"
     ],
     "summary": "Tie together the music-production and surround-sound threads scattered across the fleet and projects into one place."
+  },
+  {
+    "slug": "10-hobbies-soldering",
+    "title": "Soldering",
+    "path": "10 Hobbies/Soldering.md",
+    "folder": "10 Hobbies",
+    "status": "planned",
+    "tags": [
+      "hobbies",
+      "electronics",
+      "fabrication"
+    ],
+    "summary": "Track soldering tools, materials, safety practices, and electronics work notes."
   },
   {
     "slug": "10-hobbies-streaming-setup",
@@ -8548,6 +9607,19 @@
       "hobbies"
     ],
     "summary": "Document the VR/XR tooling enabled on the `nixos` host."
+  },
+  {
+    "slug": "10-hobbies-welding",
+    "title": "Welding",
+    "path": "10 Hobbies/Welding.md",
+    "folder": "10 Hobbies",
+    "status": "planned",
+    "tags": [
+      "hobbies",
+      "fabrication",
+      "metalwork"
+    ],
+    "summary": "Track welding processes, equipment, safety practices, and metal fabrication notes."
   },
   {
     "slug": "11-security-techniques-access-token-manipulation",
@@ -11630,6 +12702,149 @@
       "nist"
     ],
     "summary": "NIST zero trust architecture shifts access control from implicit network trust to explicit identity, device, policy, and resource-centered decisions."
+  },
+  {
+    "slug": "13-content-creation-projects-steam-frame-video-scripts-ch01-opening",
+    "title": "CH01 - Opening",
+    "path": "13 Content Creation/Projects/Steam Frame Video/Scripts/CH01 - Opening.md",
+    "folder": "13 Content Creation",
+    "status": "draft",
+    "tags": [
+      "content",
+      "steam-frame",
+      "script"
+    ],
+    "summary": "Spoken opening for the Steam Frame deep dive, introducing the central question, scope, and evidence approach."
+  },
+  {
+    "slug": "13-content-creation-content-creation-index",
+    "title": "Content Creation Index",
+    "path": "13 Content Creation/Content Creation Index.md",
+    "folder": "13 Content Creation",
+    "status": "active",
+    "tags": [
+      "content",
+      "index"
+    ],
+    "summary": "Home for producing researched videos and podcasts, from idea to release and review."
+  },
+  {
+    "slug": "13-content-creation-guides-content-production-workflow",
+    "title": "Content Production Workflow",
+    "path": "13 Content Creation/Guides/Content Production Workflow.md",
+    "folder": "13 Content Creation",
+    "status": "active",
+    "tags": [
+      "content",
+      "reference",
+      "production"
+    ],
+    "summary": "Repeatable production stages and quality gates for researched videos and podcasts."
+  },
+  {
+    "slug": "13-content-creation-templates-content-research-template",
+    "title": "Content Research Template",
+    "path": "13 Content Creation/Templates/Content Research Template.md",
+    "folder": "13 Content Creation",
+    "status": "template",
+    "tags": [
+      "content",
+      "templates",
+      "research"
+    ],
+    "summary": "Evidence ledger, source log, testing records, and media rights tracking for a production."
+  },
+  {
+    "slug": "13-content-creation-templates-podcast-episode-template",
+    "title": "Podcast Episode Template",
+    "path": "13 Content Creation/Templates/Podcast Episode Template.md",
+    "folder": "13 Content Creation",
+    "status": "template",
+    "tags": [
+      "content",
+      "templates",
+      "podcast"
+    ],
+    "summary": "Reusable podcast brief, timed rundown, guest preparation, recording checks, and show notes."
+  },
+  {
+    "slug": "13-content-creation-guides-recording-and-visual-layouts",
+    "title": "Recording and Visual Layouts",
+    "path": "13 Content Creation/Guides/Recording and Visual Layouts.md",
+    "folder": "13 Content Creation",
+    "status": "active",
+    "tags": [
+      "content",
+      "reference",
+      "recording"
+    ],
+    "summary": "Reusable scene compositions, podcast session layouts, and media organization for content production."
+  },
+  {
+    "slug": "13-content-creation-projects-steam-frame-video-steam-frame-video-brief",
+    "title": "Steam Frame Video - Brief",
+    "path": "13 Content Creation/Projects/Steam Frame Video/Steam Frame Video - Brief.md",
+    "folder": "13 Content Creation",
+    "status": "planned",
+    "tags": [
+      "content",
+      "projects",
+      "steam-frame",
+      "video"
+    ],
+    "summary": "Production brief and next actions for a comprehensive long-form Steam Frame video."
+  },
+  {
+    "slug": "13-content-creation-projects-steam-frame-video-steam-frame-video-chapter-plan",
+    "title": "Steam Frame Video - Chapter Plan",
+    "path": "13 Content Creation/Projects/Steam Frame Video/Steam Frame Video - Chapter Plan.md",
+    "folder": "13 Content Creation",
+    "status": "planned",
+    "tags": [
+      "content",
+      "steam-frame",
+      "script"
+    ],
+    "summary": "Two-hour Steam Frame chapter architecture, opening draft, script format, and visual coverage plan."
+  },
+  {
+    "slug": "13-content-creation-projects-steam-frame-video-steam-frame-video-production-board",
+    "title": "Steam Frame Video - Production Board",
+    "path": "13 Content Creation/Projects/Steam Frame Video/Steam Frame Video - Production Board.md",
+    "folder": "13 Content Creation",
+    "status": "planned",
+    "tags": [
+      "content",
+      "steam-frame",
+      "production"
+    ],
+    "summary": "Actionable Steam Frame production checklist, asset coverage, packaging ideas, and publication records."
+  },
+  {
+    "slug": "13-content-creation-projects-steam-frame-video-steam-frame-video-research",
+    "title": "Steam Frame Video - Research",
+    "path": "13 Content Creation/Projects/Steam Frame Video/Steam Frame Video - Research.md",
+    "folder": "13 Content Creation",
+    "status": "in-progress",
+    "tags": [
+      "content",
+      "steam-frame",
+      "research"
+    ],
+    "summary": "Initial official sources, bounded claims, research questions, and proposed Steam Frame test methodology."
+  },
+  {
+    "slug": "13-content-creation-templates-video-project-template",
+    "title": "Video Project Template",
+    "path": "13 Content Creation/Templates/Video Project Template.md",
+    "folder": "13 Content Creation",
+    "status": "template",
+    "tags": [
+      "content",
+      "templates",
+      "video"
+    ],
+    "summary": "Reusable brief, script layout, coverage plan, and release package for a video."
   },
   {
     "slug": "90-templates-improvement-note-template",

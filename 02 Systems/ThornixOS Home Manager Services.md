@@ -175,4 +175,4 @@ DP-4: Elgato 1080HDR 1920×1080@144 (pos 4329×3235, scale 1.0) — crt workspac
 - [[02 Systems/ThornixOS Hardware Profiles|ThornixOS Hardware Profiles]]
 - [[01 Maps/Software Map|Software Map]]
 - [[01 Maps/Devices Map|Devices Map]]
-- [[03 Devices/04 Software/Software Index|Software Index]]
+- [[Software Index|Software Index]]

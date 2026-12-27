@@ -6,11 +6,11 @@ tags: [projects, ephemeris, pulse]
 
 # vr-brain - Pulse Log
 
-## 2026-08-01 01:58 — Capture the NAS's actual dataset / snapshot / scrub config (fills the [[03 Devices/TrueNAS|TrueNAS]] stub)
+## 2026-08-01 01:58 — Capture the NAS's actual dataset / snapshot / scrub config (fills the [[TrueNAS|TrueNAS]] stub)
 
 - **Outcome:** Completed
 - **Focus:** 18 minutes (Medium energy, Balanced mode)
-- **Objective:** Capture the NAS's actual dataset / snapshot / scrub config (fills the [[03 Devices/TrueNAS|TrueNAS]] stub)
+- **Objective:** Capture the NAS's actual dataset / snapshot / scrub config (fills the [[TrueNAS|TrueNAS]] stub)
 - **Summary:** What the capture found:
 - No periodic snapshot tasks exist (pool.snapshottask.query → []) and no replication — the only snapshots anywhere are app-rollback points (gitea, seaweedfs) and boot-environment @pristine markers. The 447G media and 53.6G malware datasets have zero point-in-time protection.
 - One scrub task: platter, Sundays 00:00 with a 35-day threshold — so it really scrubs ~every 5 weeks (last: Jul 12, clean). Boot-pool scrubs separately (last: Jul 26, clean).

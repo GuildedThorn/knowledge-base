@@ -28,5 +28,5 @@ Track unfinished device and host documentation for the main workstation.
 ## Related
 
 - [[08 Improvements/Improvements Tracker|Improvements Tracker]]
-- [[03 Devices/Main PC|Main PC]]
+- [[Main PC|Main PC]]
 - [[02 Systems/NixOS - Host nixos|NixOS - Host nixos]]

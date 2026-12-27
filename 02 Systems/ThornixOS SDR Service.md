@@ -87,7 +87,7 @@ environment.systemPackages = [ pkgs.gnuradio ];
 
 ## Related
 
-- [[03 Devices/Main PC.md|Main PC]] (nixos host, HackRF One)
+- [[Main PC|Main PC]] (nixos host, HackRF One)
 - [[10 Hobbies/Amateur Radio and SDR.md|Amateur Radio & SDR]] (hobby notes)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (GNU Radio, SDR tools)
 - [[01 Maps/Hobbies Map|Hobbies Map]] (Amateur Radio & SDR)

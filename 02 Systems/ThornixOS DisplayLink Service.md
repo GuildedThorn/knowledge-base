@@ -187,8 +187,8 @@ Currently Wayland-only (Hyprland).
 
 ## Related
 
-- [[03 Devices/Main PC.md|Main PC]] (nixos host, Thunderbolt 4 docks)
-- [[03 Devices/Docks and Displays.md|Docks & Displays]] (dock matrix, monitor configs)
+- [[Main PC|Main PC]] (nixos host, Thunderbolt 4 docks)
+- [[Docks and Displays|Docks & Displays]] (dock matrix, monitor configs)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (Hyprland config)
 - [[02 Systems/ThornixOS Hardware Profiles|Hardware Profiles]] (nixos hardware module)
 - [[01 Maps/Devices Map|Devices Map]]

@@ -114,7 +114,7 @@ Other services on `granite` (jellyfin, immich, *arr) use `useACMEHost = "forgejo
 
 ## Related
 
-- [[03 Devices/TrueNAS.md|TrueNAS]] (granite host, platter dataset)
+- [[TrueNAS|TrueNAS]] (granite host, platter dataset)
 - [[02 Systems/ThornixOS Platform Services|Platform Services]]
 - [[02 Systems/ThornixOS Secrets Strategy|Secrets Strategy]] (mail password)
 - [[01 Maps/Network Map|Network Map]]

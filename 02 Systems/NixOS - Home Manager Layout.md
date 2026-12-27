@@ -12,20 +12,20 @@ Document how Home Manager is used across `ThornixOS` and what is shared versus h
 
 `modules/home-manager/` holds one file per concern rather than a single monolithic home config:
 
-- `base.nix`: core shell/CLI setup — `zsh` (Oh My Zsh, completion, syntax highlighting, a `nix-rebuild` shell alias), [[04 Software/Shell Environment|Shell Environment]] tools (`atuin`, `intelli-shell`, `zoxide`, `fastfetch`), [[04 Software/Yazi|Yazi]], `feh`, `playerctld`, GPG with scdaemon settings, and shared user packages (`arc-theme`, YubiKey tools). Corrects an earlier pass of this note, which claimed `ranger`/`newsboat`/`anki-bin`/GNOME Calculator were declared here — none of those actually appear in `base.nix`; GNOME Calculator is real but lives in `hyprland.nix`/`xfce-i3.nix` as a keybind target instead, and a `~/.newsboat` directory exists on disk with no feeds configured, suggesting vestigial/imperative setup rather than something Home Manager manages.
+- `base.nix`: core shell/CLI setup — `zsh` (Oh My Zsh, completion, syntax highlighting, a `nix-rebuild` shell alias), [[Shell Environment|Shell Environment]] tools (`atuin`, `intelli-shell`, `zoxide`, `fastfetch`), [[Yazi|Yazi]], `feh`, `playerctld`, GPG with scdaemon settings, and shared user packages (`arc-theme`, YubiKey tools). Corrects an earlier pass of this note, which claimed `ranger`/`newsboat`/`anki-bin`/GNOME Calculator were declared here — none of those actually appear in `base.nix`; GNOME Calculator is real but lives in `hyprland.nix`/`xfce-i3.nix` as a keybind target instead, and a `~/.newsboat` directory exists on disk with no feeds configured, suggesting vestigial/imperative setup rather than something Home Manager manages.
 - `hyprland/`: shared Hyprland config, split per-concern into `core.nix`, `keybinds.nix`, `animations.nix`, and `window-rules.nix` (was a single `hyprland.nix`).
 - `desktop-rice.nix`: shared desktop polish/theming layer (panel, cursor, etc. conventions shared across Hyprland hosts).
 - `wallpaper.nix`: spanning wallpaper across all monitors via the `awww` daemon (`thorn.desktop.wallpaper`).
 - `crt.nix`: the CRT SOC display on the workstation (`thorn.desktop.crt`) — a live log feed from the SIEM, see [[08 Improvements/SIEM-SOC Rollout|SIEM-SOC Rollout]].
-- `ghostty.nix`: terminal config — see [[04 Software/GhostTTY|GhostTTY]].
-- `nixvim/`: editor config, split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymaps.nix`, and `debug.nix` (was a single `nixvim.nix`) — see [[04 Software/NixVim|NixVim]].
-- `claude-code.nix`: Claude Code CLI setup, enabled on `nixos` and `scout` — see [[04 Software/AI Coding Tools|AI Coding Tools]].
-- `obsidian.nix`: this vault's Obsidian setup — see [[04 Software/Obsidian|Obsidian]].
-- `firefox.nix`: extensions and policy — see [[04 Software/Firefox|Firefox]].
-- `vesktop.nix`: Discord Canary via Vesktop — tray/minimize behavior, hardware acceleration, arRPC, Vencord plugins. Briefly dropped in favor of a new `dorion.nix` (Dorion Discord client), then brought back — `dorion.nix` still exists but nothing enables it. See [[04 Software/Vesktop|Vesktop]].
-- `matcha.nix`: the Matcha terminal email client — see [[04 Software/Matcha|Matcha]]. (Corrects an earlier pass of this note, which mis-described this as a theming module without having read it.)
+- `ghostty.nix`: terminal config — see [[GhostTTY|GhostTTY]].
+- `nixvim/`: editor config, split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymaps.nix`, and `debug.nix` (was a single `nixvim.nix`) — see [[NixVim|NixVim]].
+- `claude-code.nix`: Claude Code CLI setup, enabled on `nixos` and `scout` — see [[AI Coding Tools|AI Coding Tools]].
+- `obsidian.nix`: this vault's Obsidian setup — see [[Obsidian|Obsidian]].
+- `firefox.nix`: extensions and policy — see [[Firefox|Firefox]].
+- `vesktop.nix`: Discord Canary via Vesktop — tray/minimize behavior, hardware acceleration, arRPC, Vencord plugins. Briefly dropped in favor of a new `dorion.nix` (Dorion Discord client), then brought back — `dorion.nix` still exists but nothing enables it. See [[Vesktop|Vesktop]].
+- `matcha.nix`: the Matcha terminal email client — see [[Matcha|Matcha]]. (Corrects an earlier pass of this note, which mis-described this as a theming module without having read it.)
 - `neomutt.nix`: a second, parallel mbsync/msmtp/notmuch/neomutt email stack against the same accounts as Matcha.
-- `weechat.nix`: WeeChat IRC client, CertFP-authenticated against OFTC — see [[04 Software/WeeChat|WeeChat]].
+- `weechat.nix`: WeeChat IRC client, CertFP-authenticated against OFTC — see [[WeeChat|WeeChat]].
 - `xfce-i3.nix`: Home Manager pieces for the XFCE+i3 desktop hosts.
 
 ## Host-Specific Home Overlays

@@ -137,7 +137,7 @@ User → Nginx (TLS, Forgejo cert) → *arr service (loopback)
 
 ## Related
 
-- [[03 Devices/granite.md|granite]] (granite, platter pool)
+- [[granite|granite]] (granite, platter pool)
 - [[02 Systems/ThornixOS Jellyfin Service|Jellyfin]] (consumes media)
 - [[02 Systems/ThornixOS Forgejo Service|Forgejo]] (shared ACME cert)
 - [[02 Systems/ThornixOS Platform Services|Platform Services]]

@@ -201,7 +201,7 @@ curl -X POST http://nixos.guildedthorn.arpa:11435/api/chat \
 - [[02 Systems/ThornixOS Platform Services|Platform Services]] (Loom n8n integration)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (Obsidian, AI coding tools)
 - [[01 Maps/Devices Map|Devices Map]] (nixos workstation)
-- [[03 Devices/Main PC.md|Main PC]] (RTX 4090 hardware)
+- [[Main PC|Main PC]] (RTX 4090 hardware)
 
 ---
 

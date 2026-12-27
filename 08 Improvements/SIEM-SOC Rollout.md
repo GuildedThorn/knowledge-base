@@ -14,7 +14,7 @@ Track the rollout of the SIEM/SOC capability — built natively in the `ThornixO
 
 A dedicated headless VM (`hosts/soc/` + `modules/computers/soc.nix`), defended like the rest of the fleet (key-only SSH, CrowdSec, its own detection canary — an attacker who reaches `soc` can rewrite the record of how they got in):
 
-- **Loki** (`:3100`) — every host's journal lands here. Chunks and index live in a SeaweedFS S3 bucket on [[03 Devices/granite|granite]] (`granite.guildedthorn.arpa:30304`, bucket `loki`, HTTPS with the ThornCloud CA), so the VM is rebuildable without log loss. 90-day retention.
+- **Loki** (`:3100`) — every host's journal lands here. Chunks and index live in a SeaweedFS S3 bucket on [[granite|granite]] (`granite.guildedthorn.arpa:30304`, bucket `loki`, HTTPS with the ThornCloud CA), so the VM is rebuildable without log loss. 90-day retention.
 - **Prometheus** (`:9090`) — 90-day retention on the VM disk, with a daily restic backup of the TSDB to a `prometheus-backup` bucket on the NAS (keep 7 daily / 4 weekly / 3 monthly). Remote-write receiver enabled for roaming hosts. Scrape jobs: `node` (always-on hosts: `nixos`, `soc`, `websites`), `firewall` (node_exporter on `172.16.25.1:9100`), `loki` (self-monitoring, so the SIEM going blind is itself alertable), and `comin` (`:4243` — deploy state, so a host silently running a stale config is a query, not an SSH session).
 - **Syslog ingest for appliances** — rsyslog on UDP 5514 fronts firewall's non-standard FreeBSD syslog (no hostname field, which Alloy's strict parser rejects), writes one file per source under `/var/log/remote`, and Alloy tails those into Loki as `job="syslog"`.
 - **Grafana** (`https://soc.guildedthorn.arpa:3000`) — TLS via a ThornCloud_CA-signed cert (key in sops), provisioned entirely from the repo: Loki + Prometheus datasources and five dashboards in a SIEM folder (`hosts/soc/dashboards/`): SOC Overview, Fleet Health, Fleet Deploys, Endpoint Activity, Pipeline Health. Repo JSON is the source of truth; UI edits survive only until the next deploy.
@@ -93,5 +93,5 @@ Heavyweight SIEM appliances (Elastic, Wazuh, TheHive/Cortex, Arkime) were not ad
 - [[08 Improvements/Improvements Tracker|Improvements Tracker]]
 - [[08 Improvements/Network Improvements|Network Improvements]]
 - [[05 Network/VLANs|VLANs]]
-- [[03 Devices/granite|granite]]
+- [[granite|granite]]
 - [[03 Devices/NixOS Edge Firewall|NixOS Edge Firewall]]

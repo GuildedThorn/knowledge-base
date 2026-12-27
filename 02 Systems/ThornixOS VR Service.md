@@ -136,7 +136,7 @@ Enables NVENC hardware encoding for SteamVR streaming.
 
 ## Related
 
-- [[03 Devices/Main PC.md|Main PC]] (nixos host, RTX 4090 / AMD GPU)
+- [[Main PC|Main PC]] (nixos host, RTX 4090 / AMD GPU)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (Steam, gamescope)
 - [[02 Systems/ThornixOS Hardware Profiles|Hardware Profiles]] (AMD graphics module)
 - [[01 Maps/Devices Map|Devices Map]]

@@ -66,5 +66,5 @@ flowchart TD
 - [[05 Network/Routing|Routing]]
 - [[05 Network/VLANs|VLANs]]
 - [[03 Devices/NixOS Edge Firewall|NixOS Edge Firewall]]
-- [[03 Devices/Mac Pro 5,1|Mac Pro 5,1]]
+- [[Mac Pro 5,1|Mac Pro 5,1]]
 

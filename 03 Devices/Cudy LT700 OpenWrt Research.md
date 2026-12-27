@@ -197,5 +197,5 @@ If UART or non-destructive RAM boot is unavailable, stop. A proper 3.3 V SPI pro
 
 - [[01 Maps/Devices Map|Devices Map]]
 - [[05 Network/Serial Console Setup|Serial Console Setup]]
-- [[03 Devices/USB Serial Adapters|USB Serial Adapters]]
-- [[03 Devices/Arris BGW210-700 Root and OpenWrt Research|Arris BGW210-700 Root and OpenWrt Research]]
+- [[USB Serial Adapters|USB Serial Adapters]]
+- [[Arris BGW210-700 Root and OpenWrt Research|Arris BGW210-700 Root and OpenWrt Research]]

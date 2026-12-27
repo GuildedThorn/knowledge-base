@@ -77,7 +77,7 @@ Shared with *arr stack via `media` group (GID 2770 on platter datasets).
 
 ## Related
 
-- [[03 Devices/granite.md|granite]] (granite host, platter pool)
+- [[granite|granite]] (granite host, platter pool)
 - [[02 Systems/ThornixOS Forgejo Service|Forgejo]] (shared ACME cert)
 - [[02 Systems/ThornixOS Media Arr Stack|Media Arr Stack]] (shared media group)
 - [[02 Systems/ThornixOS Platform Services|Platform Services]]

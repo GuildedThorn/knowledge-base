@@ -37,7 +37,7 @@ Two recipient classes, per file:
 
 ## Known Secrets in Use
 
-- `nixos`: `wakatime_api_key` (templated into `~/.wakatime.cfg` for [[04 Software/AI Coding Tools|Wakapi]]), three Gmail app passwords (`gmail_guildedthorn_app_password`, `gmail_opticalpvpx_app_password`, `gmail_jamieduddleston2_app_password` — consumed by both [[04 Software/Matcha|Matcha]] and the parallel Neomutt/mbsync/msmtp stack), and `oftc_client_cert` (the [[04 Software/WeeChat|WeeChat]] CertFP client certificate).
+- `nixos`: `wakatime_api_key` (templated into `~/.wakatime.cfg` for [[AI Coding Tools|Wakapi]]), three Gmail app passwords (`gmail_guildedthorn_app_password`, `gmail_opticalpvpx_app_password`, `gmail_jamieduddleston2_app_password` — consumed by both [[Matcha|Matcha]] and the parallel Neomutt/mbsync/msmtp stack), and `oftc_client_cert` (the [[WeeChat|WeeChat]] CertFP client certificate).
 - `websites`: `guildedthorn_env` (the entire [[GuildedThorn.com - Overview|GuildedThorn.com]] dotenv — JWT/MongoDB/RabbitMQ/Spotify secrets bundled as one opaque blob rather than declared individually) and `cloudflared_tunnel_token` (templated into a `cloudflared.env` sops template for the Cloudflare Tunnel).
 - `soc`: Loki S3 credentials for the `granite` host's SeaweedFS bucket (`loki_s3_access_key_id`/`loki_s3_secret_access_key`, currently reused for the restic Prometheus backup too), `restic_password` (not recoverable from the host — also kept in a password manager), `grafana_admin_password`, `grafana_secret_key`, `grafana_discord_webhook`, and the Grafana TLS private key — see [[02 Systems/NixOS - Host soc|Host soc]].
 - `scout`: `wg_private_key` and `wg_preshared_key` for the [[05 Network/WireGuard - Road Warrior|WireGuard road-warrior]] tunnel.

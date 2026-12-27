@@ -17,7 +17,7 @@ Kali Purple is a Kali Linux variant aimed at purple-team work: it bundles the st
 
 ## Proposed Placement
 
-The physical [[03 Devices/Mac Pro 5,1|Mac Pro 5,1]] was the strongest fit to host it: the box already running the `proxmox` hypervisor underneath `websites`, `proxmox-guest`, and `proxmox-mitm`, with 128 GB RAM / dual Xeon X5690 for the memory- and disk-hungry Elastic + Suricata + Arkime. Proposed: a new Kali Purple VM alongside the existing Proxmox guests, ~8–16 GB RAM / 4 vCPU / 200+ GB disk to start.
+The physical [[Mac Pro 5,1|Mac Pro 5,1]] was the strongest fit to host it: the box already running the `proxmox` hypervisor underneath `websites`, `proxmox-guest`, and `proxmox-mitm`, with 128 GB RAM / dual Xeon X5690 for the memory- and disk-hungry Elastic + Suricata + Arkime. Proposed: a new Kali Purple VM alongside the existing Proxmox guests, ~8–16 GB RAM / 4 vCPU / 200+ GB disk to start.
 
 ## The Two Options Considered
 

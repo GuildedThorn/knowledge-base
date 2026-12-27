@@ -17,8 +17,20 @@ Use this note as the index for personal hobby projects, research, and references
 - [[10 Hobbies/Streaming Setup.md|Streaming Setup]] — OBS scenes, NDI, Stream Deck, Elgato, Restream, overlay design.
 - [[10 Hobbies/VR Setup.md|VR Setup]] — Valve Index, Quest 3, OpenXR runtime, ALVR, Virtual Desktop, body tracking.
 - [[10 Hobbies/Vehicle Diagnostics - FORScan on NixOS.md|Vehicle Diagnostics - FORScan]] — Ford OBD-II, FORScan, ELM327, NixOS USB passthrough.
+- [[10 Hobbies/Soldering.md|Soldering]] — Soldering stations, rework tools, fume extraction, ESD, and electronics project notes.
+- [[10 Hobbies/Welding.md|Welding]] — Welding processes, equipment, PPE, ventilation, and metal fabrication project notes.
+
+## Automobiles
+
+- [[10 Hobbies/Automobiles|Automobiles]] — Maintenance, repairs, rebuilds, and vehicle project notes.
+- [[10 Hobbies/2004 Chevrolet TrailBlazer EXT LT Transmission Rebuild|2004 Chevrolet TrailBlazer EXT LT Transmission Rebuild]] — Transmission rebuild project for a 2004 Chevrolet TrailBlazer EXT LT.
+- [[10 Hobbies/2004 Chevrolet TrailBlazer EXT LT Shopping List|2004 Chevrolet TrailBlazer EXT LT Shopping List]] — Parts and supplies to buy for the 2004 Chevrolet TrailBlazer EXT LT.
 
 ## Related
+
+- [[01 Maps/Content Creation Map|Content Creation Map]] — dedicated video and podcast production section.
+- [[06 Reference/electronics-hardware-dev/electronics-hardware-dev-index|Electronics & Hardware Development - Index]] — PCB/EDA, MCUs, FPGA, RF, robotics, power electronics, and lab workflows.
+- [[06 Reference/software-development-fields/software-development-fields-index|Software Development Fields - Index]] — embedded Linux, mobile, firmware CI, and new language tracks.
 
 - [[01 Maps/Projects Map|Projects Map]]
 - [[01 Maps/Devices Map|Devices Map]]

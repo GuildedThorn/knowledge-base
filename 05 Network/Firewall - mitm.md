@@ -14,7 +14,7 @@ This note applies to [[HP Mini PC]] at `mitm.guildedthorn.arpa`.
 
 ## Current Interface Inventory
 
-- `LAN`: sits in internal network on [[NixOS Edge Firewall]] at `172.16.25.2`
+- `LAN`: sits in internal network on [[05 Network/NixOS Edge Firewall]] at `172.16.25.2`
 
 ## Firewall Intent
 

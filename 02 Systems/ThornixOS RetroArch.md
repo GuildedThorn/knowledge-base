@@ -86,7 +86,7 @@ ls /etc/retroarch/cores/
 
 ## Related
 
-- [[03 Devices/Main PC.md|Main PC]] (nixos host, gaming)
+- [[Main PC|Main PC]] (nixos host, gaming)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (Steam, gamescope)
 - [[01 Maps/Hobbies Map|Hobbies Map]] (Emulation & Retro Gaming)
 - [[01 Maps/Devices Map|Devices Map]]

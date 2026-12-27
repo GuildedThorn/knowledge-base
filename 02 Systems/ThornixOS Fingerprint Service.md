@@ -120,7 +120,7 @@ auth include system-auth
 
 ## Related
 
-- [[03 Devices/ThinkPad T15.md|ThinkPad T15]] (scout laptop hardware)
+- [[ThinkPad T15|ThinkPad T15]] (scout laptop hardware)
 - [[02 Systems/ThornixOS Hardware Profiles|Hardware Profiles]] (scout hardware module)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (user SSH agent, gpg-agent)
 - [[01 Maps/Devices Map|Devices Map]]

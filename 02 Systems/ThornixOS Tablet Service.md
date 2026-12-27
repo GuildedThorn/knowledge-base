@@ -127,7 +127,7 @@ sudo modprobe uinput
 
 ## Related
 
-- [[03 Devices/Main PC.md|Main PC]] (nixos host, drawing tablets)
+- [[Main PC|Main PC]] (nixos host, drawing tablets)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (other hardware)
 - [[01 Maps/Devices Map|Devices Map]]
 - [[10 Hobbies/3D Printing and Fabrication.md|3D Printing]] (tablet for CAD)

@@ -20,7 +20,7 @@ The vault currently documents a lot of *built* things (GuildedThorn.com, SkyDest
 ## Infrastructure
 
 - [[08 Improvements/Homelab Roadmap|Homelab Roadmap]] — Home Assistant, VPN, backup/DR, alerting, SearXNG
-- A dedicated [[03 Devices/granite|granite]] deep-dive once its actual dataset/snapshot/replication config is known (this note is currently just what's inferable from other hosts referencing it)
+- A dedicated [[granite|granite]] deep-dive once its actual dataset/snapshot/replication config is known (this note is currently just what's inferable from other hosts referencing it)
 - Formal documentation of the `proxmox` hypervisor's own guest inventory — right now individual guests (`websites`, `soc`, `proxmox-guest`) are documented from the `ThornixOS` side, but there's no single "what's actually running on this box" view from the Proxmox side itself
 
 ## Hobbies and Maker Work
@@ -33,7 +33,7 @@ The vault currently documents a lot of *built* things (GuildedThorn.com, SkyDest
 Installed and clearly in active use, but with no config declared anywhere beyond the package reference — so no real note exists yet without inventing content:
 
 - MongoDB Compass — installed but has no dedicated note; low priority unless it gets real configuration worth documenting
-- `Neomutt` — already flagged in [[04 Software/Matcha|Matcha]] as the second, parallel email stack with no note of its own yet
+- `Neomutt` — already flagged in [[Matcha|Matcha]] as the second, parallel email stack with no note of its own yet
 
 ## Meta
 

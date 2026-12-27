@@ -60,5 +60,5 @@ Sub-1B embedding models are small enough that CPU inference is typically fast en
 - [[00 Inbox/vr-brain Improvement Areas]]
 - [[07 Projects/vr-brain/vr-brain - Architecture|vr-brain - Architecture]]
 - [[06 Reference/Data Structures and Algorithms|Data Structures and Algorithms]] — bloom filters/consistent hashing, adjacent data-structure reasoning
-- [[03 Devices/04 Software/AI Coding Tools|AI Coding Tools]]
+- [[AI Coding Tools|AI Coding Tools]]
 - [[01 Maps/Reference Map]]

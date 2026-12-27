@@ -10,8 +10,8 @@ Architecture of ThornCloud's SIEM/SOC. The whole capability runs **natively in t
 
 ## Placement
 
-- A dedicated headless **`soc` VM** (`hosts/soc/` + `modules/computers/soc.nix`) on the `proxmox` hypervisor ([[03 Devices/Mac Pro 5,1|Mac Pro 5,1]]), defended like the rest of the fleet (key-only SSH, CrowdSec, its own detection canary).
-- Evidence lives off-box: Loki chunks/index and Prometheus backups land in SeaweedFS S3 buckets on [[03 Devices/granite|granite]], so the VM is rebuildable without log loss.
+- A dedicated headless **`soc` VM** (`hosts/soc/` + `modules/computers/soc.nix`) on the `proxmox` hypervisor ([[Mac Pro 5,1|Mac Pro 5,1]]), defended like the rest of the fleet (key-only SSH, CrowdSec, its own detection canary).
+- Evidence lives off-box: Loki chunks/index and Prometheus backups land in SeaweedFS S3 buckets on [[granite|granite]], so the VM is rebuildable without log loss.
 
 ## Data flow
 
@@ -41,5 +41,5 @@ Every piece is a `modules/services/*.nix` in the dendritic pattern: reproducible
 - [[09 Observability/Grafana|Grafana]]
 - [[02 Systems/NixOS - Secrets Strategy|Secrets Strategy]]
 - [[05 Network/VLANs|VLANs]]
-- [[03 Devices/Mac Pro 5,1|Mac Pro 5,1]]
+- [[Mac Pro 5,1|Mac Pro 5,1]]
 - [[03 Devices/NixOS Edge Firewall|NixOS Edge Firewall]]

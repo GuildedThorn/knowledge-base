@@ -43,4 +43,4 @@ Daily-driver ThinkPad laptop for remote network management, development, media, 
 ## Related
 
 - [[01 Maps/NixOS Map|NixOS Map]]
-- [[03 Devices/ThinkPad T15|ThinkPad T15]]
+- [[ThinkPad T15|ThinkPad T15]]

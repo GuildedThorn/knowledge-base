@@ -27,3 +27,4 @@ Document the VR/XR tooling enabled on the `nixos` host.
 - [[02 Systems/NixOS - Shared Modules|Shared Modules]]
 - [[01 Maps/Hobbies Map|Hobbies Map]]
 - [[07 Projects/vr-brain/vr-brain - Overview|vr-brain - Overview]]
+[[Amateur Radio and SDR]]

@@ -33,6 +33,6 @@ Intel CPU / AMD graphics machine running NixOS, a Hyprland desktop, and Proxmox 
 
 - [[01 Maps/NixOS Map|NixOS Map]]
 - [[02 Systems/NixOS - Shared Modules|Shared Modules]]
-- [[03 Devices/Mac Pro 5,1|Mac Pro 5,1]]
+- [[Mac Pro 5,1|Mac Pro 5,1]]
 - [[05 Network/Host & IP Inventory|Host & IP Inventory]]
 - [[05 Network/Physical Topology|Physical Topology]]

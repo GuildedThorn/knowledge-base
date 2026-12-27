@@ -82,7 +82,7 @@ Container runs as user 568 (mongodb), rootless podman.
 
 ## Related
 
-- [[03 Devices/granite.md|granite]] (granite host, ZFS datasets)
+- [[granite|granite]] (granite host, ZFS datasets)
 - [[02 Systems/ThornixOS Platform Services|Platform Services]]
 - [[01 Maps/Devices Map|Devices Map]]
 

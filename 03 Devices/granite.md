@@ -101,6 +101,8 @@ services.nfs.server = {
 
 ## Deployment
 
+Planned addition: [[02 Systems/ThornixOS Live Sports Service|Live Sports]] as a separate service alongside Jellyfin. See [[07 Projects/Live Sports on granite/Deployment|deployment preparation]] for its review patch and current activation blockers; it is not listed as running.
+
 - **Validation host**: `deploy = false`, `production = false` in inventory
 - **GitOps**: `comin` pulls from `production` branch (but this host doesn't auto-deploy)
 - **Manual rebuild**: `nixos-rebuild switch --flake .#granite`

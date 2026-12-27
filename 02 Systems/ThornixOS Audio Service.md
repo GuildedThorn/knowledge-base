@@ -61,7 +61,7 @@ journalctl -u pipewire --user -f
 ## Related
 
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (pipewire user config)
-- [[03 Devices/Main PC.md|Main PC]] (RTX 4090 HDMI audio)
+- [[Main PC|Main PC]] (RTX 4090 HDMI audio)
 - [[02 Systems/ThornixOS Platform Services|Platform Services]]
 
 ---

@@ -1,0 +1,163 @@
+diff --git a/modules/computers/granite.nix b/modules/computers/granite.nix
+index bf6384e..f3f1f53 100644
+--- a/modules/computers/granite.nix
++++ b/modules/computers/granite.nix
+@@ -11,6 +11,7 @@ in
+       config.nixos.modules.services-forgejo
+       config.nixos.modules.services-reposilite
+       config.nixos.modules.services-jellyfin
++      config.nixos.modules.services-live-sports
+       config.nixos.modules.services-seaweedfs
+       config.nixos.modules.services-mongodb
+       config.nixos.modules.services-immich
+diff --git a/modules/services/live-sports.nix b/modules/services/live-sports.nix
+new file mode 100644
+index 0000000..057f1fc
+--- /dev/null
++++ b/modules/services/live-sports.nix
+@@ -0,0 +1,145 @@
++{ ... }:
++{
++  nixos.modules.services-live-sports =
++    {
++      config,
++      lib,
++      pkgs,
++      ...
++    }:
++    let
++      hostname = "sports.guildedthorn.arpa";
++      revision = "08366cfc530b80256aceb6452bff000bf809e0d7";
++      image = "localhost/live-sports:${revision}";
++      stateDirectory = "/var/lib/live-sports";
++      source = pkgs.fetchFromGitHub {
++        owner = "rajhodedara";
++        repo = "live-sport-plugin";
++        rev = revision;
++        hash = "sha256-0KhpcYwQKjNxUWy7rjcW8/6hefYm8Qn9CKVbTJWv5Cw=";
++      };
++    in
++    {
++      assertions = [
++        {
++          assertion = config.networking.hostName == "granite";
++          message = "services-live-sports is intended for granite alongside Jellyfin";
++        }
++      ];
++
++      virtualisation.podman.enable = true;
++      virtualisation.oci-containers.backend = "podman";
++
++      # Build before starting the container. Upstream publishes a Dockerfile,
++      # not an image in its Compose file. Never guess a registry image name.
++      # The source is fixed; upstream's base tag/npm downloads are not locked
++      # by this Nix derivation and require network access at image-build time.
++      systemd.services.live-sports-image = {
++        description = "Build the pinned Nuvio Live Sports container image";
++        wants = [ "network-online.target" ];
++        after = [ "network-online.target" ];
++        serviceConfig = {
++          Type = "oneshot";
++          RemainAfterExit = true;
++          TimeoutStartSec = "45min";
++          Nice = 10;
++          CPUQuota = "200%";
++          MemoryMax = "3G";
++        };
++        script = ''
++          if ! ${lib.getExe pkgs.podman} image exists ${lib.escapeShellArg image}; then
++            ${lib.getExe pkgs.podman} build \
++              --tag ${lib.escapeShellArg image} \
++              ${source}
++          fi
++        '';
++      };
++
++      # Keep random secrets out of the Nix store and stable over restarts.
++      systemd.services.live-sports-secrets = {
++        description = "Initialize persistent Live Sports runtime secrets";
++        serviceConfig = {
++          Type = "oneshot";
++          RemainAfterExit = true;
++          StateDirectory = "live-sports";
++          StateDirectoryMode = "0700";
++          UMask = "0077";
++        };
++        script = ''
++          if [ ! -s ${stateDirectory}/environment ]; then
++            umask 077
++            app_secret=$(${lib.getExe pkgs.openssl} rand -hex 32)
++            budget_token=$(${lib.getExe pkgs.openssl} rand -hex 32)
++            printf 'APP_SECRET=%s\nWORKER_BUDGET_TOKEN=%s\n' \
++              "$app_secret" "$budget_token" > ${stateDirectory}/environment.new
++            ${pkgs.coreutils}/bin/mv ${stateDirectory}/environment.new ${stateDirectory}/environment
++          fi
++          ${pkgs.coreutils}/bin/mkdir -p ${stateDirectory}/cache
++        '';
++      };
++
++      virtualisation.oci-containers.containers.live-sports = {
++        inherit image;
++        ports = [ "127.0.0.1:7000:7000" ];
++        environment = {
++          NODE_ENV = "production";
++          HOST = "0.0.0.0";
++          PORT = "7000";
++          ADDON_URL = "https://${hostname}";
++          STREAM_URL = "https://${hostname}";
++          TZ = "America/Chicago";
++          MATCHES_CACHE_PATH = "/state/matches_cache.json";
++          TEAM_LOGOS_CACHE_FILE = "/state/team_logos_cache.json";
++          LIVE_OVERLAY_FILE = "/state/live_overlay.json";
++          # Only this app and its child resolver share this network namespace.
++          # Port 7003 is never published and host networking is not used.
++          RESOLVER_TRUST_LEGACY_TCP = "true";
++          WORKER_INSTANCE_COUNT = "1";
++        };
++        environmentFiles = [ "${stateDirectory}/environment" ];
++        volumes = [ "${stateDirectory}/cache:/state" ];
++        extraOptions = [
++          "--pull=never"
++          "--cap-drop=ALL"
++          "--security-opt=no-new-privileges"
++          "--memory=1536m"
++          "--cpus=2"
++          "--pids-limit=256"
++        ];
++      };
++
++      systemd.services.podman-live-sports = {
++        requires = [
++          "live-sports-image.service"
++          "live-sports-secrets.service"
++        ];
++        after = [
++          "live-sports-image.service"
++          "live-sports-secrets.service"
++        ];
++      };
++
++      # Merge into the certificate already used by granite's media services.
++      thorn.acme.extraDomainNames = [ hostname ];
++      networking.hosts."172.16.25.4" = [ hostname ];
++
++      services.nginx = {
++        enable = true;
++        virtualHosts.${hostname} = {
++          serverName = hostname;
++          forceSSL = true;
++          useACMEHost = "forgejo.guildedthorn.arpa";
++          locations."/" = {
++            proxyPass = "http://127.0.0.1:7000";
++            proxyWebsockets = true;
++            extraConfig = ''
++              proxy_buffering off;
++              proxy_read_timeout 300s;
++              proxy_send_timeout 300s;
++            '';
++          };
++        };
++      };
++      # Existing granite HTTP(S) access is sufficient. Do not open 7000/7003.
++    };
++}

@@ -18,6 +18,8 @@ Use this note as the index for reusable references, commands, and templates.
 
 ## Engineering
 
+- [[01 Maps/Programming Languages Map|Programming Languages Map]] — language courses, beginning with C99 from Linux setup through embedded shells and kernels.
+- [[06 Reference/programming-languages/programming-languages-index|Programming Languages - Index]] — C99 learning guide and existing language references.
 - [[06 Reference/Engineering Research Library|Engineering Research Library]] - parent hub for all engineering collections below.
 - [[06 Reference/engineering/ai-ml-systems/ai-ml-systems-index|AI, ML, and Agent Systems - Index]] - ML foundations, transformers, embeddings, RAG, inference, evaluation, MLOps, speech, vision, and agent-system notes.
 - [[06 Reference/engineering/algorithms-cs/algorithms-cs-index|Algorithms and CS - Index]] - algorithmic foundations, data structures, complexity, graph algorithms, dynamic programming, and computability notes.
@@ -33,6 +35,31 @@ Use this note as the index for reusable references, commands, and templates.
 ## Science & Physics
 
 - [[06 Reference/science-physics/science-physics-index|Science and Physics - Index]] - physics and science research notes distilled from primary papers, laboratory publications, and technical explainers.
+
+## Electronics & Hardware Development
+
+- [[06 Reference/electronics-hardware-dev/electronics-hardware-dev-index|Electronics & Hardware Development - Index]] — PCB/EDA, MCUs, embedded debugging, FPGA, lab/test, RF, robotics, power electronics, rework, SPICE.
+- [[06 Reference/electronics-hardware-dev/PCB Design and EDA|PCB Design and EDA]]
+- [[06 Reference/electronics-hardware-dev/Microcontroller Development|Microcontroller Development]]
+- [[06 Reference/electronics-hardware-dev/Embedded Debugging and Toolchains|Embedded Debugging and Toolchains]]
+- [[06 Reference/electronics-hardware-dev/FPGA and Digital Logic|FPGA and Digital Logic]]
+- [[06 Reference/electronics-hardware-dev/Electronics Lab and Test Measurement|Electronics Lab and Test Measurement]]
+- [[06 Reference/electronics-hardware-dev/RF and Wireless Hardware Development|RF and Wireless Hardware Development]]
+- [[06 Reference/electronics-hardware-dev/Robotics and Mechatronics|Robotics and Mechatronics]]
+- [[06 Reference/electronics-hardware-dev/Power Electronics and Energy Systems|Power Electronics and Energy Systems]]
+- [[06 Reference/electronics-hardware-dev/PCB Rework and Reverse Engineering|PCB Rework and Reverse Engineering]]
+- [[06 Reference/electronics-hardware-dev/Circuit Simulation and SPICE|Circuit Simulation and SPICE]]
+
+## Software Development Fields
+
+- [[06 Reference/software-development-fields/software-development-fields-index|Software Development Fields - Index]] — embedded Linux/Buildroot/Yocto, mobile app dev, firmware/hardware test-CI.
+- [[06 Reference/software-development-fields/Embedded Linux Buildroot and Yocto|Embedded Linux, Buildroot, and Yocto]]
+- [[06 Reference/software-development-fields/Mobile App Development|Mobile App Development]]
+- [[06 Reference/software-development-fields/Firmware and Hardware Test CI|Firmware and Hardware Test/CI]]
+- [[06 Reference/programming-languages/rust/rust-index|Rust - Learning Track]]
+- [[06 Reference/programming-languages/python/python-index|Python - Learning Track]]
+- [[06 Reference/programming-languages/go/go-index|Go - Learning Track]]
+- [[06 Reference/programming-languages/typescript/typescript-index|TypeScript / JavaScript - Learning Track]]
 
 ## 3D / Geospatial
 

@@ -16,7 +16,7 @@ Track unfinished work across applications and websites documented in the vault.
 
 ## Tasks
 
-- [x] Create `04 Software/VS Code.md` or remove the placeholder link from `Software Map` — resolved: editor is neovim ([[04 Software/NixVim|NixVim]]), VS Code not in use, placeholder removed
+- [x] Create `04 Software/VS Code.md` or remove the placeholder link from `Software Map` — resolved: editor is neovim ([[NixVim|NixVim]]), VS Code not in use, placeholder removed
 - [x] Create `04 Software/Syncthing.md` or remove the placeholder link from `Software Map` — resolved: Syncthing is not in use, placeholder removed
 - [x] Set the real network identity for the `mac` NixOS host — resolved: Mac is deployed as the OPT1 Proxmox hypervisor; see [[05 Network/Host & IP Inventory|Host & IP Inventory]]
 - [ ] Decide whether `Tribes-Website` stays a generic starter template or gets built out with the staged `wwwroot/tribes-assets` into an actual Tribes community site

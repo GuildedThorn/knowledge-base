@@ -10,7 +10,7 @@ Keep reusable Typst examples: a single self-contained document that
 exercises most of Typst's built-in typesetting, and the version-specific
 gotchas worth remembering. Verified against Typst 0.15.1. The source also
 lives at `~/Documents/typst-showcase.typ` and renders in VR Brain's
-Documents surface (see [[04 Software/Typst|Typst]]).
+Documents surface (see [[Typst|Typst]]).
 
 ## Full showcase
 
@@ -269,6 +269,6 @@ typst watch showcase.typ
 
 ## Related
 
-- [[04 Software/Typst|Typst]]
+- [[Typst|Typst]]
 - [[01 Maps/Reference Map|Reference Map]]
 - [[06 Reference/Godot UI Architecture and Control Nodes|Godot UI Architecture and Control Nodes]]

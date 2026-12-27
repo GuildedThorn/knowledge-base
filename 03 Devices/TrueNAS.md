@@ -46,7 +46,7 @@ private: false
 
 ## Related
 
-- [[03 Devices/granite.md|granite host (NixOS)]]
+- [[granite|granite host (NixOS)]]
 - [[02 Systems/ThornixOS Fleet Architecture|ThornixOS Fleet Architecture]]
 - [[02 Systems/ThornixOS Platform Services|Platform Services]]
 - [[08 Improvements/Backup and DR Strategy|Backup and DR Strategy]] (SPOF discussion)

@@ -12,6 +12,7 @@ This vault uses a **Map → Index → Notes** hierarchy. Start at a Map, drill i
 
 | Map | Purpose | Entry Points |
 |---|---|---|
+| [[01 Maps/Programming Languages Map|Programming Languages Map]] | Language learning, C99, libraries, Linux, embedded systems, shells, kernels | Programming Languages Index, C99 Learning Guide |
 | [[01 Maps/Security Map|Security Map]] | Pentest methodology, HTB campaigns, malware analysis, blue team, tools, payloads | Playbooks, Campaigns, Research Library |
 | [[01 Maps/Reference Map|Reference Map]] | Engineering library (C#, algorithms, systems, DBs, Linux, networking, arch, SRE, graphics, AI/ML), science, 3D/geo, commands, templates | Engineering Research Library, Science Index, Commands |
 | [[01 Maps/NixOS Map|NixOS Map]] | 28-host fleet: flake structure, hosts, modules, secrets, GitOps deployment | Systems Index, Hosts Overview, Shared Modules |
@@ -23,6 +24,7 @@ This vault uses a **Map → Index → Notes** hierarchy. Start at a Map, drill i
 | [[01 Maps/Improvements Map|Improvements Map]] | Tracker, SIEM rollout, NixOS refactors, network, backup, roadmap | Improvements Index, Tracker, SIEM-SOC Rollout |
 | [[01 Maps/Datasets Map|Datasets Map]] | Curated datasets: AI Agent Cybersec 2026, Zero Trust NIST, `granite` storage capture | Datasets Index, AI Agent Dataset, Zero Trust |
 | [[01 Maps/Intelligence Map|Intelligence Map]] | Daily briefings, threat actor dossiers, threat intel index | Briefings, Dossiers, Threat Intel Index |
+| [[01 Maps/Content Creation Map|Content Creation Map]] | Videos, podcasts, research, scripts, recording layouts, editing, and release | Content Creation Index, Steam Frame Video |
 | [[01 Maps/Hobbies Map|Hobbies Map]] | 3D printing, SDR, emulation, music, streaming, VR, vehicle diagnostics | — |
 
 ## Navigation Conventions

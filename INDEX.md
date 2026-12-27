@@ -5,11 +5,12 @@
 
 A one-file catalog of every note. **Read this first** to see the whole vault, then `read_note` the `slug` of only what you need — no folder scans.
 
-- **815 notes** · active: 780 · archived: 1 · in-progress: 15 · inbox: 3 · log: 4 · owned: 1 · planned: 2 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 3 · unactive: 1
+- **901 notes** · active: 836 · archived: 1 · draft: 1 · in-progress: 17 · inbox: 3 · log: 4 · owned: 1 · planned: 26 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 6 · unactive: 1
 - Status: `active` (current) · `in-progress` (open work) · `log` · `inbox` · `template` · `superseded`/`archived` (history — usually skip).
 
 ## (root)
 
+- `2026-11-19` · **2026-11-19** · active _#(root)_
 - `agent` · **AGENT** · active _#root_ — Short operating contract for generating and updating notes in this vault.
 - `readme` · **README** · active _#root_ — Front door to the ThornCloud Obsidian knowledge base — start at INDEX.md or Welcome.
 - `soc` · **SOC** · active _#security_ — Assessment of ThornCloud SOC gaps, priorities, and implementation order.
@@ -24,6 +25,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 
 ## 01 Maps
 
+- `01-maps-content-creation-map` · **Content Creation Map** · active _#content_ — Dedicated navigation for videos, podcasts, production guides, templates, and content projects.
 - `01-maps-datasets-map` · **Datasets Map** · active _#datasets_ — Index for curated dataset notes, provenance, and data dictionaries.
 - `01-maps-devices-map` · **Devices Map** · active _#devices_ — Index for hardware/device inventory and device-specific notes.
 - `01-maps-hobbies-map` · **Hobbies Map** · active _#hobbies_ — Index for hobby and maker projects (3D printing, SDR, emulation, music, VR, vehicles).
@@ -32,6 +34,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `01-maps-network-map` · **Network Map** · active _#network_ — Index for network topology, segmentation, routing, DNS, VPN, and access notes.
 - `01-maps-nixos-map` · **NixOS Map** · active _#nixos_ — Index for the ThornixOS/NixOS fleet, hosts, modules, secrets, and deployment notes.
 - `01-maps-observability-map` · **Observability Map** · active _#observability_ — Index for SIEM/SOC, monitoring, dashboards, logging, and alerting notes.
+- `01-maps-programming-languages-map` · **Programming Languages Map** · active _#maps_ — Entry point for programming language courses and practical systems programming.
 - `01-maps-projects-map` · **Projects Map** · active _#projects_ — Index for active and archived projects and their implementation notes.
 - `01-maps-reference-map` · **Reference Map** · active _#reference_ — Index for reusable references, commands, templates, and research libraries.
 - `01-maps-security-map` · **Security Map** · active _#security_ — Index for offensive/defensive security methodology, campaigns, tooling, and ThornixOS security services.
@@ -82,6 +85,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `02-systems-thornixos-jellyfin-service` · **ThornixOS Jellyfin Service** · active _#reference_ — Jellyfin media server on granite: NixOS module, platter dataset, legacy path symlinks for TrueNAS migration, Forgejo ACME cert, nginx reverse proxy.
 - `02-systems-thornixos-keybase-service` · **ThornixOS Keybase Service** · active _#reference_ — Keybase on nixos: KBFS via services.kbfs.enable, systemd user services with keybase.slice, git-remote-keybase, GUI client, per-device provisioning.
 - `02-systems-thornixos-ksm-service` · **ThornixOS KSM Service** · active _#reference_ — KSM (Kernel Same-page Merging) on mac (Proxmox host): adaptive scan-time advisor, CPU quota, smart scan, per-VM memory deduplication.
+- `02-systems-thornixos-live-sports-service` · **ThornixOS Live Sports Service** · planned _#systems_ — Prepared Live Sports deployment beside Jellyfin on granite; activation awaits SSH identity verification and DNS readiness.
 - `02-systems-thornixos-lure-opencanary` · **ThornixOS Lure OpenCanary** · active _#reference_ — Lure (OpenCanary) deception sensor on lure host: Docker container (thinkst/opencanary:0.9.8), host network, read-only rootfs, comprehensive service emulation (FTP, HTTP, SSH, MySQL, RDP, etc.), self-signed TLS, health API on port 9101.
 - `02-systems-thornixos-media-arr-stack` · **ThornixOS Media Arr Stack** · active _#reference_ — Media automation stack on granite: qBittorrent, Prowlarr, Sonarr, Radarr, Seerr, FlareSolverr (native), Byparr (container), shared platter storage, media group, Forgejo ACME cert.
 - `02-systems-thornixos-mongodb-service` · **ThornixOS MongoDB Service** · active _#reference_ — MongoDB on granite: Podman container (MongoDB 8.3.9), `platter` ZFS dataset for data, host networking on 172.16.25.4:27017, auth enabled.
@@ -113,37 +117,40 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 
 ## 03 Devices
 
-- `03-devices-04-software-ai-coding-tools` · **AI Coding Tools** · active _#software_ — Document which AI coding tools are actually in use across the fleet, since they show up scattered as package references with no home of their own.
 - `03-devices-arris-bgw210-700-root-and-openwrt-research` · **Arris BGW210-700 Root and OpenWrt Research** · active _#devices_ — Assessment of BGW210-700 root access, certificate extraction, and why the exploit does not provide an OpenWrt installation path.
 - `03-devices-cudy-lt700-openwrt-research` · **Cudy LT700 OpenWrt Research** · in-progress _#devices_ — Indoor Cudy LT700 R32 OpenWrt support assessment, stock-firmware forensics, unsafe image findings, and safe port-development plan.
 - `03-devices-devices-index` · **Devices Index** · active _#reference_ — Hardware inventory, device-specific research, and software stacks across the homelab and workstations.
 - `03-devices-docks-and-displays` · **Docks and Displays** · active _#devices_ — Document DisplayLink dock/monitor handling across the fleet.
-- `03-devices-04-software-firefox` · **Firefox** · active _#software_ — Document the Firefox setup declared in `modules/home-manager/firefox.nix`.
-- `03-devices-04-software-firewall-software` · **firewall Software** · active _#software_ — Verified software stack for the NixOS edge firewall (`firewall`): nftables, Suricata, WireGuard, Unbound/Kea exporters, sshguard, health watchdogs.
-- `03-devices-04-software-ghosttty` · **GhostTTY** · active _#software_ — Document the Ghostty terminal setup declared in `modules/home-manager/ghostty.nix`.
-- `03-devices-04-software-glance` · **Glance** · active _#software_ — Document the Glance dashboard setup, managed by `modules/users/thorn-glance.nix` in `ThornixOS`.
 - `03-devices-granite` · **granite** · active _#devices_ — `granite` host (172.16.25.4): NixOS storage host running `platter` ZFS pool, NFS exports. Services: Jellyfin, MongoDB, Immich, SeaweedFS, Media Arr stack as Podman containers. No TrueNAS.
-- `03-devices-04-software-granite-software` · **granite Software** · active _#software_ — Verified software stack for `granite` (172.16.25.4): ZFS `platter`, NFS, Forgejo, Jellyfin, Immich, SeaweedFS, MongoDB, Media *arr, Harmonia Nix cache, Kiwix wiki.
 - `03-devices-hp-mini-pc` · **HP Mini PC** · active _#devices_ — Service host for NGINX reverse proxying, internal web services, DNS, and supporting network infrastructure workloads.
-- `03-devices-04-software-hp-mini-pc-software` · **HP Mini PC Software** · active _#software_ — Software inventory for the HP Mini PC (`mitm`): NGINX reverse proxy, disabled SearXNG, shared SSH/ClamAV/Bluetooth modules; note on missing host in current ThornixOS inventory.
 - `03-devices-mac-pro-5-1` · **Mac Pro 5,1** · active _#devices_ — Mac Pro 5,1 NixOS and Proxmox hypervisor hosting the websites and SOC virtual machines on ThornCloud OPT1.
-- `03-devices-04-software-mac-pro-software` · **Mac Pro Software** · active _#software_ — Verified software stack for the Mac Pro / Proxmox hypervisor (`mac`): Proxmox VE, Zeek, KSM, ClamAV, canary, and XFCE+i3 user profile.
 - `03-devices-main-pc` · **Main PC** · active _#devices_ — Primary workstation for software development, VMware-based development VMs, finance, gaming, and general desktop use.
-- `03-devices-04-software-main-pc-software` · **Main PC Software** · active _#software_ — Verified software stack for the Main PC (`nixos`): desktop apps, dev/AI tooling, gaming/VR/SDR, security modules, and Home Manager programs.
-- `03-devices-04-software-matcha` · **Matcha** · active _#software_ — Track the Matcha terminal email client setup, managed by the `thorn.programs.matcha` Home Manager module (`modules/home-manager/matcha.nix` in `ThornixOS`).
 - `03-devices-nixos-edge-firewall` · **NixOS Edge Firewall** · active _#devices_ — ThornixOS edge firewall host: NixOS server at 172.16.25.1 running thorn-headless with Suricata IDS, manual nftables firewall, WireGuard/OpenVPN, and hardware monitoring.
-- `03-devices-04-software-nixvim` · **NixVim** · active _#software_ — Track the NixVim setup managed by `modules/home-manager/nixvim/` in `ThornixOS` — since split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymap…
-- `03-devices-04-software-obsidian` · **Obsidian** · active _#software_ — Track plugins, sync decisions, workflow habits, and vault conventions for this knowledge base itself.
-- `03-devices-04-software-shell-environment` · **Shell Environment** · active _#software_ — Document the shared shell/CLI tooling declared in `modules/home-manager/base.nix`, previously only mentioned in passing from other notes.
-- `03-devices-04-software-software-index` · **Software Index** · active _#reference_ — Installed software, package versions, and configuration notes across all managed devices.
-- `03-devices-04-software-thinkpad-software` · **ThinkPad Software** · active _#software_ — Verified software stack for the ThinkPad T15 (`scout`): Hyprland, ThinkPad power/fan tooling, WireGuard road-warrior, and laptop desktop apps.
 - `03-devices-thinkpad-t15` · **ThinkPad T15** · active _#devices_ — Remote network management, software development, and personal finance.
 - `03-devices-truenas` · **TrueNAS** · active _#devices_ — TrueNAS has been completely removed. The `granite` host (172.16.25.4) now runs NixOS directly managing the `platter` ZFS pool, NFS exports, and all services as Podman containers.
-- `03-devices-04-software-typst` · **Typst** · planned _#software_ — Typst markup-based typesetting system and its typst.app web editor — a candidate tool, not yet declared in ThornixOS.
 - `03-devices-usb-serial-adapters` · **USB Serial Adapters** · active _#devices_ — Track chipsets, cable types, pinouts, and adapter-specific quirks.
-- `03-devices-04-software-vesktop` · **Vesktop** · active _#software_ — Document the Vesktop (Discord client) setup declared in `modules/home-manager/vesktop.nix`.
-- `03-devices-04-software-weechat` · **WeeChat** · active _#software_ — Track the WeeChat IRC client setup, managed by the `thorn.programs.weechat` Home Manager module (`modules/home-manager/weechat.nix` in `ThornixOS`).
-- `03-devices-04-software-yazi` · **Yazi** · active _#software_ — Document the Yazi (terminal file manager) setup declared in `modules/home-manager/base.nix`.
+
+## 04 Software
+
+- `04-software-ai-coding-tools` · **AI Coding Tools** · active _#software_ — Document which AI coding tools are actually in use across the fleet, since they show up scattered as package references with no home of their own.
+- `04-software-firefox` · **Firefox** · active _#software_ — Document the Firefox setup declared in `modules/home-manager/firefox.nix`.
+- `04-software-firewall-software` · **firewall Software** · active _#software_ — Verified software stack for the NixOS edge firewall (`firewall`): nftables, Suricata, WireGuard, Unbound/Kea exporters, sshguard, health watchdogs.
+- `04-software-ghosttty` · **GhostTTY** · active _#software_ — Document the Ghostty terminal setup declared in `modules/home-manager/ghostty.nix`.
+- `04-software-glance` · **Glance** · active _#software_ — Document the Glance dashboard setup, managed by `modules/users/thorn-glance.nix` in `ThornixOS`.
+- `04-software-granite-software` · **granite Software** · active _#software_ — Verified software stack for `granite` (172.16.25.4): ZFS `platter`, NFS, Forgejo, Jellyfin, Immich, SeaweedFS, MongoDB, Media *arr, Harmonia Nix cache, Kiwix wiki.
+- `04-software-hp-mini-pc-software` · **HP Mini PC Software** · active _#software_ — Software inventory for the HP Mini PC (`mitm`): NGINX reverse proxy, disabled SearXNG, shared SSH/ClamAV/Bluetooth modules; note on missing host in current ThornixOS inventory.
+- `04-software-mac-pro-software` · **Mac Pro Software** · active _#software_ — Verified software stack for the Mac Pro / Proxmox hypervisor (`mac`): Proxmox VE, Zeek, KSM, ClamAV, canary, and XFCE+i3 user profile.
+- `04-software-main-pc-software` · **Main PC Software** · active _#software_ — Verified software stack for the Main PC (`nixos`): desktop apps, dev/AI tooling, gaming/VR/SDR, security modules, and Home Manager programs.
+- `04-software-matcha` · **Matcha** · active _#software_ — Track the Matcha terminal email client setup, managed by the `thorn.programs.matcha` Home Manager module (`modules/home-manager/matcha.nix` in `ThornixOS`).
+- `04-software-nixvim` · **NixVim** · active _#software_ — Track the NixVim setup managed by `modules/home-manager/nixvim/` in `ThornixOS` — since split per-concern into `core.nix`, `lsp.nix`, `completion.nix`, `keymap…
+- `04-software-obsidian` · **Obsidian** · active _#software_ — Track plugins, sync decisions, workflow habits, and vault conventions for this knowledge base itself.
+- `04-software-shell-environment` · **Shell Environment** · active _#software_ — Document the shared shell/CLI tooling declared in `modules/home-manager/base.nix`, previously only mentioned in passing from other notes.
+- `04-software-software-index` · **Software Index** · active _#reference_ — Installed software, package versions, and configuration notes across all managed devices.
+- `04-software-thinkpad-software` · **ThinkPad Software** · active _#software_ — Verified software stack for the ThinkPad T15 (`scout`): Hyprland, ThinkPad power/fan tooling, WireGuard road-warrior, and laptop desktop apps.
+- `04-software-typst` · **Typst** · planned _#software_ — Typst markup-based typesetting system and its typst.app web editor — a candidate tool, not yet declared in ThornixOS.
+- `04-software-vesktop` · **Vesktop** · active _#software_ — Document the Vesktop (Discord client) setup declared in `modules/home-manager/vesktop.nix`.
+- `04-software-weechat` · **WeeChat** · active _#software_ — Track the WeeChat IRC client setup, managed by the `thorn.programs.weechat` Home Manager module (`modules/home-manager/weechat.nix` in `ThornixOS`).
+- `04-software-yazi` · **Yazi** · active _#software_ — Document the Yazi (terminal file manager) setup declared in `modules/home-manager/base.nix`.
 
 ## 05 Network
 
@@ -162,6 +169,28 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 
 ## 06 Reference
 
+- `06-reference-programming-languages-c99-lessons-00-terminal-and-workspace` · **00-terminal-and-workspace** · active _#reference_ — Learn the terminal, files, editor, compiler environment, and repeatable build loop before writing C.
+- `06-reference-programming-languages-c99-lessons-01-first-program` · **01-first-program** · active _#reference_ — Write a first complete C99 program and understand each line, compilation, execution, and diagnostics.
+- `06-reference-programming-languages-c99-lessons-02-values-and-types` · **02-values-and-types** · active _#reference_ — Understand variables, initialization, arithmetic, integer division, floating point, and printf formats.
+- `06-reference-programming-languages-c99-lessons-03-decisions` · **03-decisions** · active _#reference_ — Learn comparisons, if/else, Boolean logic, interval tests, and decision boundary exercises.
+- `06-reference-programming-languages-c99-lessons-04-loops` · **04-loops** · active _#reference_ — Learn repetition, loop traces, termination, off-by-one errors, and useful loop invariants.
+- `06-reference-programming-languages-c99-lessons-05-functions` · **05-functions** · active _#reference_ — Learn function definitions, calls, parameters, return values, local scope, and pass-by-value behavior.
+- `06-reference-programming-languages-c99-lessons-06-arrays` · **06-arrays** · active _#reference_ — Learn contiguous arrays, zero-based indexing, lengths, sizeof, and fixed-input statistics.
+- `06-reference-programming-languages-c99-lessons-07-pointers` · **07-pointers** · active _#reference_ — Understand addresses, dereferencing, pointer parameters, array traversal, const, and lifetime.
+- `06-reference-programming-languages-c99-lessons-08-strings` · **08-strings** · active _#reference_ — Understand C string termination, buffer capacity, byte lengths, safe formatting, and character handling.
+- `06-reference-programming-languages-c99-lessons-09-records` · **09-records** · active _#reference_ — Group related data using structs and enums, then understand member access, copies, and ownership.
+- `06-reference-programming-languages-c99-lessons-10-input-and-errors` · **10-input-and-errors** · active _#reference_ — Read a bounded text line, validate a numeric conversion, and separate input errors from valid values.
+- `06-reference-programming-languages-c99-lessons-11-allocation` · **11-allocation** · active _#reference_ — Understand allocated lifetime, malloc/free, ownership, checked sizes, realloc, and a dynamic-vector project.
+- `06-reference-programming-languages-c99-lessons-12-files` · **12-files** · active _#reference_ — Open and close files, distinguish EOF from errors, and understand binary bytes, argv, and buffered output.
+- `06-reference-programming-languages-c99-lessons-13-modules-and-builds` · **13-modules-and-builds** · active _#reference_ — Move from one C file to public headers, separate objects, Make rules, and reusable libraries.
+- `06-reference-programming-languages-c99-lessons-14-tests-and-debugging` · **14-tests-and-debugging** · active _#reference_ — Use explicit behavioral tests, debugger experiments, sanitizer reports, and a bug diary to learn C safely.
+- `06-reference-programming-languages-c99-lessons-15-library-project` · **15-library-project** · active _#reference_ — Build and understand a complete fixed-capacity ring library, its invariants, static/shared consumers, and tests.
+- `06-reference-programming-languages-c99-lessons-16-linux-shell-project` · **16-linux-shell-project** · active _#reference_ — Understand and build a complete small Linux shell with parent builtins, external programs, and a two-command pipeline.
+- `06-reference-programming-languages-c99-lessons-17-bits-and-machine-model` · **17-bits-and-machine-model** · active _#reference_ — Bridge C to hardware with binary, hexadecimal, unsigned masks, alignment, endianness, and memory regions.
+- `06-reference-programming-languages-c99-lessons-18-assembly-and-abi` · **18-assembly-and-abi** · active _#reference_ — Learn enough RV64 assembly and calling conventions to understand startup code and cooperative context switching.
+- `06-reference-programming-languages-c99-lessons-19-embedded-monitor-project` · **19-embedded-monitor-project** · active _#reference_ — Understand a complete bounded command monitor and reuse the same C99 parser on host and UART transports.
+- `06-reference-programming-languages-c99-lessons-20-kernel-project` · **20-kernel-project** · active _#reference_ — Build, boot, inspect, and modify a complete small RV64 kernel with cooperative tasks, a UART monitor, and fatal trap diagnostics.
+- `06-reference-programming-languages-c99-lessons-21-next-systems` · **21-next-systems** · active _#reference_ — Continue from the working kernel into interrupts, protection, user programs, embedded Linux, RTOS work, and larger projects.
 - `06-reference-3d-model-creation-for-games` · **3D Model Creation for Games** · active _#reference_ — Blender-to-Godot 4 game asset pipeline — topology, UV unwrapping, PBR texturing/channel packing, LOD generation, glTF export.
 - `06-reference-3d-mapping-platforms-3d-mapping-platform-selection-matrix` · **3d-mapping-platform-selection-matrix** · active _#reference_ — Selection matrix for ArcGIS Pro, Google Photorealistic 3D Tiles, Mapbox GL JS, and CesiumJS.
 - `06-reference-3d-mapping-platforms-3d-mapping-platforms-index` · **3d-mapping-platforms-index** · active _#reference_ — Comparison hub for ArcGIS Pro, Google Maps Platform Photorealistic 3D Tiles, Mapbox GL JS, and CesiumJS as 3D mapping platforms.
@@ -215,6 +244,9 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-linux-nix-systems-btrfs` · **btrfs** · active _#reference_ — A copy-on-write Linux filesystem providing snapshots, subvolumes, checksums, and integrated multi-device support.
 - `06-reference-engineering-databases-storage-buffer-pool-lru-k` · **buffer-pool-lru-k** · active _#reference_ — The in-memory cache of disk pages and its replacement policies that decide which pages to evict under pressure.
 - `06-reference-engineering-databases-storage-buffer-pools-and-caches` · **buffer-pools-and-caches** · active _#reference_ — Database buffer pools cache pages and mediate disk I/O; cache policy determines whether working sets stay hot or churn.
+- `06-reference-programming-languages-c99-builds-and-libraries` · **builds-and-libraries** · active _#reference_ — Design C APIs and build static and shared libraries with separate consumer programs.
+- `06-reference-programming-languages-c99-c99-index` · **c99-index** · active _#reference_ — A practical C99 course from a first Linux program to libraries, embedded firmware, shells, and a teaching kernel.
+- `06-reference-programming-languages-c99-c99-language-deeper-study` · **c99-language-deeper-study** · active _#reference_ — Consolidate remaining C99 language features, conversions, recursion, preprocessing, variadic APIs, and portability after the main lessons.
 - `06-reference-engineering-systems-distributed-cap-pacelc-consistency` · **cap-pacelc-consistency** · active _#reference_ — CAP and PACELC describe tradeoffs between consistency, availability, latency, and partition tolerance in replicated systems.
 - `06-reference-engineering-observability-sre-capacity-planning-and-load-testing` · **capacity-planning-and-load-testing** · active _#reference_ — Capacity planning estimates resource headroom and scaling limits; load testing verifies them under controlled workload models.
 - `06-reference-engineering-graphics-vr-compute-cascaded-shadow-maps` · **cascaded-shadow-maps** · active _#reference_ — Splitting the view frustum into depth ranges with per-cascade shadow maps for uniform directional-light shadow quality.
@@ -224,7 +256,9 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-systems-distributed-chandy-lamport-snapshot` · **chandy-lamport-snapshot** · active _#reference_ — The Chandy-Lamport algorithm records a consistent global snapshot of a distributed system using marker messages over channels.
 - `06-reference-engineering-observability-sre-chaos-engineering` · **chaos-engineering** · active _#reference_ — Chaos engineering tests system resilience by injecting controlled failure and validating that expected protections actually work.
 - `06-reference-character-and-object-animation-development` · **Character and Object Animation Development** · active _#reference_ — Skeletal animation, rigging, IK/FK, blend trees, and Godot 4's AnimationPlayer/AnimationTree system, including root motion and procedural animation.
+- `06-reference-programming-languages-c99-checkpoints-and-study-log` · **checkpoints-and-study-log** · active _#reference_ — Independent C99 assessments, an adaptable study schedule, and a reusable learning log for the course.
 - `06-reference-engineering-systems-distributed-chubby-lock-service` · **chubby-lock-service** · active _#reference_ — Chubby is a coarse-grained distributed lock service built on Paxos providing reliable storage and leader election for Google systems.
+- `06-reference-electronics-hardware-dev-circuit-simulation-and-spice` · **Circuit Simulation and SPICE** · planned _#reference_ — Starter track for circuit simulation using SPICE tools to validate designs before building.
 - `06-reference-engineering-software-architecture-clean-architecture-ports-adapters` · **clean-architecture-ports-adapters** · active _#reference_ — Ports-and-adapters architectures isolate domain/application logic from delivery and infrastructure details through explicit boundaries.
 - `06-reference-engineering-databases-storage-clickhouse-mergetree` · **clickhouse-mergetree** · active _#reference_ — ClickHouse's columnar table engine using sorted, sparsely-indexed data parts merged in the background for fast analytics.
 - `06-reference-engineering-ai-ml-systems-clip-contrastive-pretraining` · **clip-contrastive-pretraining** · active _#reference_ — Joint image-text embedding learned by contrastive matching over web-scale pairs enabling zero-shot classification.
@@ -236,6 +270,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-algorithms-cs-complexity-analysis-and-asymptotics` · **complexity-analysis-and-asymptotics** · active _#reference_ — Complexity analysis estimates how resource use scales with input size so engineers can compare algorithms independent of one machine.
 - `06-reference-engineering-graphics-vr-compute-compute-shaders-and-gpgpu` · **compute-shaders-and-gpgpu** · active _#reference_ — Compute shaders run general-purpose parallel work on the GPU, useful for simulation, culling, image processing, particles, and data transforms.
 - `06-reference-engineering-ai-ml-systems-computer-vision-cnns-and-vision-transformers` · **computer-vision-cnns-and-vision-transformers** · active _#reference_ — Computer vision models extract visual features for classification, detection, segmentation, tracking, and multimodal understanding.
+- `06-reference-programming-languages-concord-concord-index` · **concord-index** · active _#reference_ — Concord C99 Discord library reference, build workflow, and API reading path.
 - `06-reference-engineering-systems-distributed-consensus-paxos` · **consensus-paxos** · active _#reference_ — Paxos is a family of consensus algorithms for agreeing on a value despite crash failures and asynchronous communication.
 - `06-reference-engineering-systems-distributed-consensus-raft` · **consensus-raft** · active _#reference_ — Raft is a consensus algorithm designed for understandability, using leader election, log replication, and safety rules.
 - `06-reference-engineering-systems-distributed-consistency-models` · **consistency-models** · active _#reference_ — Distributed consistency models range from linearizable to eventual, trading real-time guarantees for availability and performance.
@@ -272,6 +307,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-csharp-dotnet-dotnet-testing-benchmarking-diagnostics` · **dotnet-testing-benchmarking-diagnostics** · active _#reference_ — .NET ships test frameworks, BenchmarkDotNet ecosystem support, and diagnostics tools for traces, counters, dumps, and managed profiling.
 - `06-reference-engineering-databases-storage-duckdb-architecture` · **duckdb-architecture** · active _#reference_ — An in-process analytical database with vectorized execution, columnar storage, and MVCC designed for embedded OLAP.
 - `06-reference-engineering-algorithms-cs-dynamic-programming-patterns` · **dynamic-programming-patterns** · active _#reference_ — Dynamic programming solves problems with overlapping subproblems and optimal substructure by caching or tabulating intermediate results.
+- `06-reference-programming-languages-c99-dynamic-vector-walkthrough` · **dynamic-vector-walkthrough** · active _#reference_ — Walk through a complete growable C99 vector with checked arithmetic and deterministic allocation-failure tests.
 - `06-reference-engineering-systems-distributed-dynamo-consistent-hashing` · **dynamo-consistent-hashing** · active _#reference_ — Amazon Dynamo partitions and replicates data across a consistent-hashing ring with quorum reads and vector-clock reconciliation.
 - `06-reference-engineering-systems-distributed-dynamo-eventual-consistency` · **dynamo-eventual-consistency** · active _#reference_ — Dynamo is Amazon's highly available key-value design using consistent hashing, quorums, vector clocks, sloppy quorum, and hinted handoff.
 - `06-reference-3d-mapping-platforms-eagleview-aerial-imagery-and-property-intelligence` · **eagleview-aerial-imagery-and-property-intelligence** · active _#reference_ — Eagleview provides high-resolution aerial imagery, property measurements, AI-derived attributes, reports, APIs, and 3D/property intelligence workflows.
@@ -281,6 +317,13 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-csharp-dotnet-ef-core-querying-and-change-tracking` · **ef-core-querying-and-change-tracking** · active _#reference_ — EF Core maps object graphs to relational data, translating LINQ where possible and tracking entity changes for persistence.
 - `06-reference-science-physics-eht-black-hole-imaging` · **eht-black-hole-imaging** · active _#reference_ — The Event Horizon Telescope used global VLBI to image the shadow of the supermassive black holes M87* and Sgr A*.
 - `06-reference-engineering-observability-sre-elastic-stack-elk` · **elastic-stack-elk** · active _#reference_ — Log analytics stack pairing Elasticsearch storage and search with Logstash/Beats ingestion and Kibana visualization.
+- `06-reference-electronics-hardware-dev-electronics-lab-and-test-measurement` · **Electronics Lab and Test Measurement** · planned _#reference_ — Starter track for electronics lab equipment, test/measurement workflows, and bench practices.
+- `06-reference-electronics-hardware-dev-electronics-hardware-dev-index` · **electronics-hardware-dev-index** · active _#reference_ — Index for undocumented hardware and electronics development fields to explore and document.
+- `06-reference-electronics-hardware-dev-embedded-debugging-and-toolchains` · **Embedded Debugging and Toolchains** · planned _#reference_ — Starter track for embedded debugging, flashing, and firmware toolchains.
+- `06-reference-software-development-fields-embedded-linux-buildroot-and-yocto` · **Embedded Linux Buildroot and Yocto** · planned _#reference_ — Starter track for embedded Linux development with Buildroot, Yocto, and custom device images.
+- `06-reference-programming-languages-c99-embedded-command-shell` · **embedded-command-shell** · active _#reference_ — Design a bounded serial command shell reusable on a host, microcontroller, RTOS, or teaching kernel.
+- `06-reference-programming-languages-c99-embedded-fundamentals` · **embedded-fundamentals** · active _#reference_ — Move tested C99 modules onto embedded targets through cross compilation, startup, drivers, and interrupts.
+- `06-reference-programming-languages-c99-embedded-linux` · **embedded-linux** · active _#reference_ — Build a reproducible embedded Linux image and deploy a C99 application and shell under QEMU.
 - `06-reference-engineering-ai-ml-systems-embeddings-and-vector-search` · **embeddings-and-vector-search** · active _#reference_ — Embeddings map items into vector space so semantic similarity can be searched with approximate nearest-neighbor indexes.
 - `06-reference-engineering-research-library` · **Engineering Research Library** · active _#reference_ — Hub for the broad engineering research library: C#/.NET, algorithms, systems, databases, Linux/Nix, networking, architecture, SRE, graphics, and AI/ML.
 - `06-reference-engineering-engineering-source-corpus` · **engineering-source-corpus** · active _#reference_ — Bibliography for the broad engineering research library: official docs, standards, papers, books, and implementation writeups.
@@ -298,6 +341,8 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-software-architecture-feature-flags-progressive-delivery` · **feature-flags-progressive-delivery** · active _#reference_ — Feature flags decouple deployment from release, enabling gradual rollout, experiments, kill switches, and operational control.
 - `06-reference-engineering-algorithms-cs-fenwick-tree` · **fenwick-tree** · active _#reference_ — Structure computing prefix sums and point updates in O(log n) using low-bit index arithmetic.
 - `06-reference-engineering-algorithms-cs-fibonacci-heaps` · **fibonacci-heaps** · active _#reference_ — Amortized-optimal priority queue with O(1) insert and decrease-key, speeding up Dijkstra and Prim.
+- `06-reference-programming-languages-c99-files-and-parsing` · **files-and-parsing** · active _#reference_ — Build robust C99 file utilities and parsers with bounded input and explicit error handling.
+- `06-reference-software-development-fields-firmware-and-hardware-test-ci` · **Firmware and Hardware Test CI** · planned _#reference_ — Starter track for firmware and hardware testing/CI, including unit tests, HIL, and artifact signing.
 - `06-reference-engineering-linux-nix-systems-flakes-lockfiles-and-inputs` · **flakes-lockfiles-and-inputs** · active _#reference_ — Nix flakes package inputs, outputs, and lockfiles into a reproducible interface for packages, apps, dev shells, and NixOS systems.
 - `06-reference-engineering-observability-sre-flame-graphs` · **flame-graphs** · active _#reference_ — Brendan Gregg's visualization that aggregates sampled stack traces into a hierarchical view of where CPU time is spent.
 - `06-reference-engineering-ai-ml-systems-flashattention` · **flashattention** · active _#reference_ — An IO-aware exact attention algorithm that tiles computation to reduce memory reads/writes and enable longer contexts.
@@ -306,6 +351,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-observability-sre-fluentd-fluent-bit` · **fluentd-fluent-bit** · active _#reference_ — CNCF log processors that collect, parse, buffer, and route logs and metrics through a unified pluggable pipeline.
 - `06-reference-engineering-databases-storage-foundationdb-unbundled-transactional-kv` · **foundationdb-unbundled-transactional-kv** · active _#reference_ — FoundationDB is a distributed transactional key-value store with a disaggregated transaction, log, and storage architecture.
 - `06-reference-engineering-observability-sre-four-golden-signals` · **four-golden-signals** · active _#reference_ — Google SRE guidance to monitor latency, traffic, errors, and saturation as the core signals of a user-facing system's health.
+- `06-reference-electronics-hardware-dev-fpga-and-digital-logic` · **FPGA and Digital Logic** · planned _#reference_ — Starter track for FPGA development, HDL, simulation, and digital logic workflows.
 - `06-reference-engineering-graphics-vr-compute-frustum-occlusion-culling` · **frustum-occlusion-culling** · active _#reference_ — Rejecting geometry outside the view frustum or hidden behind other objects before it reaches the rasterizer.
 - `06-reference-game-ai-compute-optimization-and-bot-performance` · **Game AI Compute Optimization and Bot Performance** · active _#reference_ — Notes on game AI compute optimization and bot performance techniques.
 - `06-reference-game-cpu-performance-and-profiling` · **Game CPU Performance and Profiling** · active _#reference_ — CPU-side game performance — profiling methodology, Godot's built-in tools, C#/.NET GC behavior, marshalling overhead, multithreading, physics tuning.
@@ -314,6 +360,8 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-science-physics-general-relativity-field-equations` · **general-relativity-field-equations** · active _#reference_ — General relativity models gravity as spacetime curvature sourced by energy and momentum through the Einstein field equations.
 - `06-reference-engineering-csharp-dotnet-generics-variance-and-constraints` · **generics-variance-and-constraints** · active _#reference_ — C# generics provide type-safe reusable code; constraints and variance define what generic APIs can promise and safely substitute.
 - `06-reference-globe-data-source-apis` · **Globe Data Source APIs** · active _#reference_ — Public data-source APIs for live layers on the vr-brain Earth globe — weather, radar, winds, heat, air quality, quakes, fires, WiGLE wardriving, and cyber-threat feeds. Endpoints, auth, formats, rate limits.
+- `06-reference-programming-languages-c99-glossary` · **glossary** · active _#reference_ — Plain-language definitions for C99, build tools, operating systems, embedded hardware, and kernel lessons.
+- `06-reference-programming-languages-go-go-index` · **go-index** · planned _#reference_ — Planned Go learning track for infrastructure tooling, services, and CLIs.
 - `06-reference-godot-engine-architecture-and-patterns` · **Godot Engine Architecture and Patterns** · active _#reference_ — General Godot 4 engine architecture — scene tree vs ECS, signals, autoloads, Resources, GDScript vs C#, groups, performance patterns, gameplay state machines.
 - `06-reference-godot-input-handling-and-keybind-design` · **Godot Input Handling and Keybind Design** · active _#reference_ — Godot's InputMap/Action system vs raw keycode checks, retrofit path, and keybind UX conventions for UI-heavy spatial tools like vr-brain.
 - `06-reference-godot-ui-architecture-and-control-nodes` · **Godot UI Architecture and Control Nodes** · active _#reference_ — Professional Godot 4 UI development — Control layout/anchors/containers, the Theme/StyleBox system, focus navigation, and MVVM-style decoupling from game state.
@@ -367,14 +415,17 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-science-physics-iter-tokamak-fusion-physics-basis` · **iter-tokamak-fusion-physics-basis** · active _#reference_ — ITER extrapolates tokamak plasma behavior from confinement, stability, edge/divertor, energetic-particle, and control physics.
 - `06-reference-engineering-observability-sre-jaeger` · **jaeger** · active _#reference_ — CNCF distributed tracing backend for collecting, storing, and visualizing spans to analyze latency and service dependencies.
 - `06-reference-engineering-systems-distributed-kafka-distributed-log` · **kafka-distributed-log** · active _#reference_ — Kafka models durable ordered streams as partitioned replicated logs, decoupling producers and consumers at scale.
+- `06-reference-programming-languages-c99-kernel-development` · **kernel-development** · active _#reference_ — A staged plan for a single-core RISC-V teaching kernel with boot, traps, scheduling, syscalls, and a shell.
 - `06-reference-engineering-ai-ml-systems-knowledge-distillation` · **knowledge-distillation** · active _#reference_ — Training a compact student model to mimic the soft output distribution of a larger teacher network.
 - `06-reference-engineering-algorithms-cs-knuth-morris-pratt` · **knuth-morris-pratt** · active _#reference_ — Linear-time string matching using a failure function to avoid re-examining text characters.
 - `06-reference-engineering-linux-nix-systems-kubernetes-pod-security-standards` · **kubernetes-pod-security-standards** · active _#reference_ — Kubernetes Pod Security Standards define Privileged, Baseline, and Restricted profiles for controlling pod-level privilege and isolation.
 - `06-reference-science-physics-lambda-cdm-cosmology` · **lambda-cdm-cosmology** · active _#reference_ — The Lambda-CDM model fits cosmological data with a flat expanding universe dominated by cold dark matter and dark energy.
 - `06-reference-engineering-linux-nix-systems-landlock` · **landlock** · active _#reference_ — An unprivileged, stackable LSM letting a process sandbox itself by restricting filesystem and network access.
+- `06-reference-programming-languages-c99-language-fundamentals` · **language-fundamentals** · active _#reference_ — Learn C99 types, expressions, control flow, functions, structs, and preprocessing through small exercises.
 - `06-reference-science-physics-laser-stimulated-emission` · **laser-stimulated-emission** · active _#reference_ — Lasers produce coherent light by stimulated emission amplified in an optical resonator with a population-inverted gain medium.
 - `06-reference-engineering-observability-sre-latency-percentiles-hdrhistogram` · **latency-percentiles-hdrhistogram** · active _#reference_ — Techniques for recording latency distributions and tail percentiles accurately using high-dynamic-range histograms, not averages.
 - `06-reference-engineering-ai-ml-systems-layer-normalization` · **layer-normalization** · active _#reference_ — Normalization across features within a single example, making it well-suited to sequence models and Transformers.
+- `06-reference-programming-languages-c99-learning-roadmap` · **learning-roadmap** · active _#reference_ — A staged C99 learning plan with projects and evidence-based completion gates.
 - `06-reference-engineering-graphics-vr-compute-level-of-detail` · **level-of-detail** · active _#reference_ — Selecting mesh, shading, or texture detail based on distance and screen coverage to bound rendering cost.
 - `06-reference-engineering-systems-distributed-linearizability` · **linearizability** · active _#reference_ — Linearizability is a strong consistency model requiring operations to appear atomic at some point between invocation and response.
 - `06-reference-engineering-csharp-dotnet-linq-query-model` · **linq-query-model** · active _#reference_ — LINQ unifies query syntax over in-memory objects, expression trees, and provider-backed data sources, but execution semantics vary by provider.
@@ -386,7 +437,9 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-linux-nix-systems-linux-nix-systems-index` · **linux-nix-systems-index** · active _#reference_ — Linux operating-system concepts, systemd, containers, Nix language, NixOS modules, flakes, and reproducibility notes.
 - `06-reference-engineering-linux-nix-systems-linux-process-scheduler` · **linux-process-scheduler** · active _#reference_ — How the Linux kernel picks which runnable task runs next, from CFS virtual runtime to the EEVDF replacement scheduler.
 - `06-reference-engineering-linux-nix-systems-linux-processes-signals-and-exec` · **linux-processes-signals-and-exec** · active _#reference_ — Linux process control centers on fork/clone, exec, wait, signals, file descriptors, and exit status.
+- `06-reference-programming-languages-c99-linux-project-setup` · **linux-project-setup** · active _#reference_ — Set up Linux or NixOS for C99 and build a small multi-file project with Make.
 - `06-reference-engineering-linux-nix-systems-linux-scheduler-cgroups-and-priority` · **linux-scheduler-cgroups-and-priority** · active _#reference_ — Linux scheduling uses policies, priorities, CPU affinity, cgroups, and pressure signals to allocate CPU under contention.
+- `06-reference-programming-languages-c99-linux-systems-and-shell` · **linux-systems-and-shell** · active _#reference_ — Learn Linux/POSIX process and descriptor APIs by implementing a staged command shell.
 - `06-reference-llm-inference-optimization-and-compute-saving-techniques` · **LLM Inference Optimization and Compute-Saving Techniques** · active _#reference_ — Reference on LLM inference optimization and compute-saving techniques.
 - `06-reference-engineering-ai-ml-systems-llm-inference-kv-cache-and-quantization` · **llm-inference-kv-cache-and-quantization** · active _#reference_ — LLM inference performance is dominated by prefill/decode phases, KV cache memory, batching, quantization, and memory bandwidth.
 - `06-reference-engineering-ai-ml-systems-llm-serving-pagedattention-flashattention-tensorrt` · **llm-serving-pagedattention-flashattention-tensorrt** · active _#reference_ — Modern LLM serving improves throughput and latency with KV-cache management, IO-aware attention kernels, batching, quantization, and GPU-specific runtimes.
@@ -406,12 +459,15 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-systems-distributed-mapreduce-dataflow-model` · **mapreduce-dataflow-model** · active _#reference_ — MapReduce popularized large-scale batch processing by decomposing jobs into map, shuffle/sort, and reduce phases over distributed storage.
 - `06-reference-engineering-algorithms-cs-max-flow-min-cut` · **max-flow-min-cut** · active _#reference_ — Network flow theory equating maximum flow with minimum cut, solved by augmenting-path algorithms.
 - `06-reference-science-physics-maxwell-equations-electromagnetism` · **maxwell-equations-electromagnetism** · active _#reference_ — Maxwell's four equations unify electricity and magnetism and predict self-propagating electromagnetic waves at the speed of light.
+- `06-reference-programming-languages-c99-memory-and-data` · **memory-and-data** · active _#reference_ — Learn pointers, object lifetime, allocation, strings, ownership, and reusable C data structures.
 - `06-reference-engineering-graphics-vr-compute-mesh-shaders` · **mesh-shaders** · active _#reference_ — A compute-style geometry pipeline of task and mesh shaders that replaces fixed vertex/geometry stages for GPU-driven rendering.
 - `06-reference-engineering-observability-sre-metrics-prometheus` · **metrics-prometheus** · active _#reference_ — Prometheus collects time-series metrics through pull-based scraping, labels, PromQL, recording rules, and alerting rules.
+- `06-reference-electronics-hardware-dev-microcontroller-development` · **Microcontroller Development** · planned _#reference_ — Starter track for microcontroller development across ESP32, RP2040, STM32, and AVR platforms.
 - `06-reference-engineering-software-architecture-microservices-vs-modular-monolith` · **microservices-vs-modular-monolith** · active _#reference_ — Microservices optimize independent deployment and ownership at the cost of distributed-systems complexity; modular monoliths optimize local simplicity with internal boundaries.
 - `06-reference-engineering-algorithms-cs-minimum-spanning-tree` · **minimum-spanning-tree** · active _#reference_ — Lowest-total-weight tree connecting all graph vertices, built greedily by Kruskal's or Prim's algorithm.
 - `06-reference-engineering-ai-ml-systems-mixture-of-experts` · **mixture-of-experts** · active _#reference_ — Sparsely-activated expert layers with a learned router that scale parameter count without proportional compute per token.
 - `06-reference-engineering-ai-ml-systems-mlops-data-versioning` · **mlops-data-versioning** · active _#reference_ — MLOps coordinates datasets, features, training code, model artifacts, evaluation, deployment, monitoring, and rollback.
+- `06-reference-software-development-fields-mobile-app-development` · **Mobile App Development** · planned _#reference_ — Starter track for mobile app development across Android, iOS, and cross-platform frameworks.
 - `06-reference-model-context-protocol-mcp-architecture` · **Model Context Protocol (MCP) Architecture** · active _#reference_ — Reference notes on Model Context Protocol architecture and integration patterns.
 - `06-reference-engineering-ai-ml-systems-model-serving-patterns` · **model-serving-patterns** · active _#reference_ — Model serving turns trained artifacts into reliable APIs with batching, autoscaling, versioning, monitoring, and rollback.
 - `06-reference-engineering-graphics-vr-compute-monte-carlo-path-tracing` · **monte-carlo-path-tracing** · active _#reference_ — Solving the rendering equation by stochastically sampling light-transport paths with importance sampling.
@@ -451,8 +507,14 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-systems-distributed-pbft-byzantine` · **pbft-byzantine** · active _#reference_ — Practical Byzantine Fault Tolerance tolerates arbitrary faults among 3f+1 replicas using a three-phase agreement protocol.
 - `06-reference-engineering-graphics-vr-compute-pbr-cook-torrance-brdf` · **pbr-cook-torrance-brdf** · active _#reference_ — The microfacet reflectance model with normal distribution, geometry, and Fresnel terms underlying modern PBR shading.
 - `06-reference-engineering-graphics-vr-compute-pbr-materials-and-lighting` · **pbr-materials-and-lighting** · active _#reference_ — Physically based rendering models materials and light with energy-aware parameters such as base color, roughness, metallic, normals, and environment lighting.
+- `06-reference-electronics-hardware-dev-pcb-design-and-eda` · **PCB Design and EDA** · planned _#reference_ — Starter track for PCB design and EDA workflows, from schematic capture to fabrication outputs.
+- `06-reference-electronics-hardware-dev-pcb-rework-and-reverse-engineering` · **PCB Rework and Reverse Engineering** · planned _#reference_ — Starter track for PCB rework, inspection, bring-up, and reverse engineering workflows.
 - `06-reference-engineering-databases-storage-postgres-mvcc-vacuum` · **postgres-mvcc-vacuum** · active _#reference_ — PostgreSQL MVCC keeps multiple row versions so readers and writers can proceed concurrently, then vacuum cleans dead tuples.
+- `06-reference-electronics-hardware-dev-power-electronics-and-energy-systems` · **Power Electronics and Energy Systems** · planned _#reference_ — Starter track for power electronics and energy systems, including DC-DC, BMS, charging, and protection.
+- `06-reference-programming-languages-c99-practice-and-capstones` · **practice-and-capstones** · active _#reference_ — C99 practice projects, capstone acceptance criteria, and a broad systems-programming study backlog.
+- `06-reference-programming-languages-programming-languages-index` · **programming-languages-index** · active _#reference_ — Programming language learning paths, starting with C99 and systems programming.
 - `06-reference-engineering-observability-sre-promql-query-language` · **promql-query-language** · active _#reference_ — Prometheus query language for selecting and aggregating time series, using instant/range vectors, rate functions, and label matchers.
+- `06-reference-programming-languages-python-python-index` · **python-index** · planned _#reference_ — Planned Python learning track for automation, scripting, data, and tooling.
 - `06-reference-science-physics-qcd-asymptotic-freedom` · **qcd-asymptotic-freedom** · active _#reference_ — QCD describes the strong force via colored quarks and gluons whose coupling weakens at short distance and confines at long distance.
 - `06-reference-science-physics-quantum-hall-effect` · **quantum-hall-effect** · active _#reference_ — In strong magnetic fields the Hall conductance of a 2D electron gas is quantized in exact universal units.
 - `06-reference-engineering-databases-storage-query-planning-and-optimization` · **query-planning-and-optimization** · active _#reference_ — A database optimizer estimates costs and chooses physical plans; wrong statistics or query shape can dominate performance.
@@ -462,6 +524,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-databases-storage-ramp-tao-read-atomic-transactions` · **ramp-tao-read-atomic-transactions** · active _#reference_ — RAMP-TAO layers read-atomic transaction semantics onto TAO while preserving the performance profile of a read-optimized eventually consistent graph store.
 - `06-reference-engineering-algorithms-cs-randomized-and-online-algorithms` · **randomized-and-online-algorithms** · active _#reference_ — Randomized and online algorithms handle uncertainty by using probability, competitive analysis, or decisions without full future knowledge.
 - `06-reference-engineering-ai-ml-systems-react-agents` · **react-agents** · active _#reference_ — A prompting paradigm interleaving chain-of-thought reasoning traces with tool-use actions and observations.
+- `06-reference-programming-languages-c99-labs-readme` · **README** · active _#reference_ — Build and verification instructions for the C99 course's runnable examples, libraries, Linux shell, monitor, and RV64 kernel.
 - `06-reference-engineering-graphics-vr-compute-realtime-graphics-pipeline` · **realtime-graphics-pipeline** · active _#reference_ — The application, geometry, rasterization, and pixel stages that turn a 3D scene into a frame on GPU hardware.
 - `06-reference-engineering-ai-ml-systems-recommendation-systems` · **recommendation-systems** · active _#reference_ — Recommendation systems rank items for users using signals, candidate generation, scoring, exploration, and feedback loops.
 - `06-reference-engineering-algorithms-cs-red-black-trees` · **red-black-trees** · active _#reference_ — Self-balancing binary search tree using node colors and rotations to guarantee O(log n) search, insert, and delete.
@@ -476,9 +539,12 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-linux-nix-systems-reproducible-builds-and-binary-caches` · **reproducible-builds-and-binary-caches** · active _#reference_ — Reproducible builds and binary caches let teams verify, share, and deploy build outputs with stronger supply-chain confidence.
 - `06-reference-engineering-ai-ml-systems-residual-networks` · **residual-networks** · active _#reference_ — Deep convolutional networks using identity skip connections that enable training of very deep architectures.
 - `06-reference-engineering-software-architecture-rest-api-design` · **rest-api-design** · active _#reference_ — REST-style APIs model resources, representations, links, methods, status codes, caching, and stateless interactions over HTTP.
+- `06-reference-electronics-hardware-dev-rf-and-wireless-hardware-development` · **RF and Wireless Hardware Development** · planned _#reference_ — Starter track for RF and wireless hardware development, from modules and antennas to testing.
 - `06-reference-engineering-ai-ml-systems-rlhf` · **rlhf** · active _#reference_ — Aligning language models to human preferences by training a reward model and optimizing the policy with PPO.
+- `06-reference-electronics-hardware-dev-robotics-and-mechatronics` · **Robotics and Mechatronics** · planned _#reference_ — Starter track for robotics and mechatronics, covering actuators, sensors, control, and ROS2 basics.
 - `06-reference-engineering-ai-ml-systems-rotary-position-embeddings` · **rotary-position-embeddings** · active _#reference_ — A method encoding token positions by rotating query and key vectors, giving relative-position awareness that extrapolates.
 - `06-reference-engineering-observability-sre-runbooks-and-oncall` · **runbooks-and-oncall** · active _#reference_ — Runbooks turn operational knowledge into executable diagnosis and mitigation steps for humans under time pressure.
+- `06-reference-programming-languages-rust-rust-index` · **rust-index** · planned _#reference_ — Planned Rust learning track for systems, CLI, and embedded development.
 - `06-reference-engineering-systems-distributed-sagas-and-workflow-orchestration` · **sagas-and-workflow-orchestration** · active _#reference_ — Sagas coordinate long-running distributed business transactions through local commits and compensating actions.
 - `06-reference-engineering-databases-storage-schema-migrations-and-evolution` · **schema-migrations-and-evolution** · active _#reference_ — Schema evolution coordinates application deployments, data backfills, compatibility, and rollback paths.
 - `06-reference-science-physics-science-physics-index` · **science-physics-index** · active _#reference_ — Physics and science research notes: primary papers, experimental systems, and reusable conceptual models.
@@ -496,6 +562,8 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-algorithms-cs-skip-lists` · **skip-lists** · active _#reference_ — Probabilistic layered linked list giving expected O(log n) search without explicit rebalancing.
 - `06-reference-engineering-observability-sre-sli-slo-error-budgets` · **sli-slo-error-budgets** · active _#reference_ — SRE uses service level indicators, objectives, and error budgets to connect reliability work to user-visible outcomes.
 - `06-reference-engineering-software-architecture-software-architecture-index` · **software-architecture-index** · active _#reference_ — Architecture patterns, API design, DDD, event-driven systems, testing strategy, ADRs, and legacy-system evolution notes.
+- `06-reference-software-development-fields-software-development-fields-index` · **software-development-fields-index** · active _#reference_ — Index for undocumented software development fields to explore and document.
+- `06-reference-programming-languages-c99-solutions` · **solutions** · active _#reference_ — Hints, reference answers, and explanations for all 44 numbered C99 course exercises.
 - `06-reference-engineering-algorithms-cs-sorting-algorithms` · **sorting-algorithms** · active _#reference_ — Sorting is the foundation for searching, joins, deduplication, ranking, external processing, and many data-processing pipelines.
 - `06-reference-engineering-csharp-dotnet-source-generators-and-roslyn-analyzers` · **source-generators-and-roslyn-analyzers** · active _#reference_ — Roslyn analyzers inspect C# at compile time, while source generators add code to the compilation based on syntax and semantic models.
 - `06-reference-engineering-csharp-dotnet-span-memory-and-buffers` · **span-memory-and-buffers** · active _#reference_ — Span<T>, Memory<T>, and pooled buffers let .NET code process contiguous memory with fewer allocations and clearer ownership boundaries.
@@ -525,6 +593,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-graphics-vr-compute-temporal-anti-aliasing` · **temporal-anti-aliasing** · active _#reference_ — Jittering samples across frames and reprojecting history to accumulate supersampling over time.
 - `06-reference-terrain-rendering-optimization` · **Terrain Rendering Optimization** · active _#reference_ — How Google Earth, Cesium/quantized-mesh, and ArcGIS/Esri solve crack-free multi-LOD terrain, DEM tile edge seams, and fast streaming — the techniques behind the vr-brain globe optimization.
 - `06-reference-engineering-graphics-vr-compute-terrain-lod-and-clipmaps` · **terrain-lod-and-clipmaps** · active _#reference_ — Terrain rendering uses level-of-detail, tiling, clipmaps, streaming, and crack prevention to keep large worlds interactive.
+- `06-reference-programming-languages-c99-testing-and-debugging` · **testing-and-debugging** · active _#reference_ — Find C defects with warnings, focused tests, GDB, sanitizers, static analysis, and profiling.
 - `06-reference-engineering-software-architecture-testing-pyramid-and-contract-tests` · **testing-pyramid-and-contract-tests** · active _#reference_ — A healthy test strategy layers fast unit tests, focused integration tests, contract tests, and a smaller number of end-to-end workflows.
 - `06-reference-engineering-observability-sre-thanos` · **thanos** · active _#reference_ — Adds global query, HA deduplication, and unlimited object-storage retention on top of vanilla Prometheus instances.
 - `06-reference-the-book-of-secret-knowledge-resource-index` · **the-book-of-secret-knowledge-resource-index** · active _#reference_ — trimstray/the-book-of-secret-knowledge is a large curated index of sysadmin, DevOps, security, CLI, networking, and web-ops references.
@@ -541,9 +610,11 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-databases-storage-transactions-isolation-and-acid` · **transactions-isolation-and-acid** · active _#reference_ — Transactions group reads and writes under atomicity, consistency, isolation, and durability, with isolation levels defining concurrency anomalies.
 - `06-reference-engineering-ai-ml-systems-transformers-and-attention` · **transformers-and-attention** · active _#reference_ — Transformers use attention over token sequences to build contextual representations and power modern language, vision, and multimodal models.
 - `06-reference-engineering-algorithms-cs-tries` · **tries** · active _#reference_ — Prefix tree indexing strings by shared character paths for fast lookup, prefix, and autocomplete queries.
+- `06-reference-programming-languages-c99-troubleshooting` · **troubleshooting** · active _#reference_ — Diagnose common beginner C, build, shell, and QEMU problems with targeted checks and recovery steps.
 - `06-reference-engineering-algorithms-cs-turing-machines` · **turing-machines** · active _#reference_ — Abstract model of computation defining computability and grounding the Church-Turing thesis.
 - `06-reference-engineering-databases-storage-two-phase-commit` · **two-phase-commit** · active _#reference_ — The atomic commitment protocol coordinating prepare and commit across participants in a distributed transaction.
 - `06-reference-engineering-databases-storage-two-phase-locking` · **two-phase-locking** · active _#reference_ — The classic locking protocol whose growing/shrinking phases guarantee conflict-serializable schedules.
+- `06-reference-programming-languages-typescript-typescript-index` · **typescript-index** · planned _#reference_ — Planned TypeScript and JavaScript learning track for web, tooling, and full-stack development.
 - `06-reference-typst-examples` · **Typst Examples** · active _#reference_ — Worked Typst examples and version gotchas — a self-contained showcase plus the built-in features it exercises.
 - `06-reference-engineering-linux-nix-systems-udev` · **udev** · active _#reference_ — The userspace device manager that populates /dev and applies rules as kernel devices appear and disappear.
 - `06-reference-engineering-networking-protocols-udp-user-datagram-protocol` · **udp-user-datagram-protocol** · active _#reference_ — The connectionless, unreliable datagram transport adding only ports and a checksum atop IP, forming the base for DNS, QUIC, and real-time media.
@@ -553,6 +624,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `06-reference-engineering-linux-nix-systems-user-namespaces` · **user-namespaces** · active _#reference_ — How user namespaces remap UIDs/GIDs so unprivileged processes hold capabilities inside an isolated namespace.
 - `06-reference-geospatial-usgs-earthexplorer-and-national-map-data` · **usgs-earthexplorer-and-national-map-data** · active _#reference_ — USGS EarthExplorer and The National Map provide search, visualization, web services, and downloads for imagery, elevation, lidar, hydrography, topo maps, and national geospatial base layers.
 - `06-reference-engineering-databases-storage-vectorized-query-execution` · **vectorized-query-execution** · active _#reference_ — Batch-at-a-time execution processing columnar vectors per operator to amortize interpretation cost and exploit SIMD.
+- `06-reference-programming-languages-c99-verification` · **verification** · active _#reference_ — Verification record for the C99 course's host examples, documentation, library tests, shell, and QEMU kernel.
 - `06-reference-engineering-systems-distributed-viewstamped-replication` · **viewstamped-replication** · active _#reference_ — Viewstamped Replication provides state machine replication with primary-backup and view changes to tolerate crash failures.
 - `06-reference-engineering-ai-ml-systems-vision-transformer` · **vision-transformer** · active _#reference_ — An image classifier that treats fixed-size image patches as tokens fed to a standard Transformer encoder.
 - `06-reference-engineering-databases-storage-volcano-iterator-model` · **volcano-iterator-model** · active _#reference_ — The pull-based open/next/close operator interface that composes query plans into pipelines of tuple-at-a-time operators.
@@ -573,6 +645,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 ## 07 Projects
 
 - `07-projects-ci4k-ci4k-overview` · **CI4k - Overview** · active _#projects_ — Document the architecture and purpose of the `CI4k` project.
+- `07-projects-live-sports-on-granite-deployment` · **Deployment** · in-progress _#projects_ — Review and activation instructions for the prepared granite Live Sports NixOS patch, including SSH identity and DNS prerequisites.
 - `07-projects-vr-brain-earth-geo-engine-rewrite` · **Earth - Geo Engine Rewrite** · active _#projects_ — Design/notes for the Earth geo engine rewrite in the vr-brain/Celestial project.
 - `07-projects-vr-brain-earth-national-map-viewer-target` · **Earth - National Map Viewer Target** · active _#project_ — Design target for making vr-brain Earth behave like an immersive National Map-style viewer: searchable layers, elevation inspection, measurement, terrain profiles, and official USGS data sources.
 - `07-projects-guildedthorn-com-guildedthorn-com-api-and-services` · **GuildedThorn.com - API and Services** · active _#projects_ — Provide a compact API and integration reference for GuildedThorn.com.
@@ -619,13 +692,18 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 
 ## 10 Hobbies
 
+- `10-hobbies-2004-chevrolet-trailblazer-ext-lt-shopping-list` · **2004 Chevrolet TrailBlazer EXT LT Shopping List** · active _#hobbies_ — Shopping list for 2004 Chevrolet TrailBlazer EXT LT parts and upgrades.
+- `10-hobbies-2004-chevrolet-trailblazer-ext-lt-transmission-rebuild` · **2004 Chevrolet TrailBlazer EXT LT Transmission Rebuild** · planned _#hobbies_ — Project note for rebuilding the transmission on a 2004 Chevrolet TrailBlazer EXT LT.
 - `10-hobbies-3d-printing-and-fabrication` · **3D Printing and Fabrication** · active _#hobbies_ — Document the maker/fabrication tooling installed across the fleet.
 - `10-hobbies-amateur-radio-and-sdr` · **Amateur Radio and SDR** · active _#hobbies_ — Document the SDR/radio tooling installed across the fleet.
+- `10-hobbies-automobiles` · **Automobiles** · active _#hobbies_ — Track automobile maintenance, repairs, rebuilds, and vehicle project notes.
 - `10-hobbies-emulation-and-retro-gaming` · **Emulation and Retro Gaming** · active _#hobbies_ — Document emulation and retro-gaming tooling across the fleet, including its overlap with SkyDestroyer.
 - `10-hobbies-music-production-and-surround-sound` · **Music Production and Surround Sound** · active _#hobbies_ — Tie together the music-production and surround-sound threads scattered across the fleet and projects into one place.
+- `10-hobbies-soldering` · **Soldering** · planned _#hobbies_ — Track soldering tools, materials, safety practices, and electronics work notes.
 - `10-hobbies-streaming-setup` · **Streaming Setup** · active _#hobbies_ — Tie together the streaming-related pieces that already exist on both the infrastructure and client side.
 - `10-hobbies-vehicle-diagnostics-forscan-on-nixos` · **Vehicle Diagnostics - FORScan on NixOS** · active _#hobbies_ — Capture the FORScan-on-NixOS setup notes from `~/Downloads/forscan-linux-nixos.md`, which had real, detailed setup work but no vault note.
 - `10-hobbies-vr-setup` · **VR Setup** · active _#hobbies_ — Document the VR/XR tooling enabled on the `nixos` host.
+- `10-hobbies-welding` · **Welding** · planned _#hobbies_ — Track welding processes, equipment, safety practices, and metal fabrication notes.
 
 ## 11 Security
 
@@ -850,6 +928,20 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 - `12-datasets-truenas-storage-capture-2026-08-01` · **TrueNAS Storage Capture 2026-08-01** · active _#datasets_ — Raw capture of the TrueNAS box's pool / dataset / snapshot / scrub / replication state, taken 2026-08-01 over SSH. Evidence behind the TrueNAS device note's Storage section.
 - `12-datasets-ai-agent-cybersecurity-2026-vulnerability-feeds` · **Vulnerability Feeds** · active _#datasets_ — Data dictionary for the vulnerability feeds (CISA KEV, NVD AI CVEs, and the enriched NVD variant) in the AI Agent Cybersecurity 2026 dataset.
 - `12-datasets-zero-trust-architecture-nist` · **zero-trust-architecture-nist** · active _#reference_ — NIST zero trust architecture shifts access control from implicit network trust to explicit identity, device, policy, and resource-centered decisions.
+
+## 13 Content Creation
+
+- `13-content-creation-projects-steam-frame-video-scripts-ch01-opening` · **CH01 - Opening** · draft _#content_ — Spoken opening for the Steam Frame deep dive, introducing the central question, scope, and evidence approach.
+- `13-content-creation-content-creation-index` · **Content Creation Index** · active _#content_ — Home for producing researched videos and podcasts, from idea to release and review.
+- `13-content-creation-guides-content-production-workflow` · **Content Production Workflow** · active _#content_ — Repeatable production stages and quality gates for researched videos and podcasts.
+- `13-content-creation-templates-content-research-template` · **Content Research Template** · template _#content_ — Evidence ledger, source log, testing records, and media rights tracking for a production.
+- `13-content-creation-templates-podcast-episode-template` · **Podcast Episode Template** · template _#content_ — Reusable podcast brief, timed rundown, guest preparation, recording checks, and show notes.
+- `13-content-creation-guides-recording-and-visual-layouts` · **Recording and Visual Layouts** · active _#content_ — Reusable scene compositions, podcast session layouts, and media organization for content production.
+- `13-content-creation-projects-steam-frame-video-steam-frame-video-brief` · **Steam Frame Video - Brief** · planned _#content_ — Production brief and next actions for a comprehensive long-form Steam Frame video.
+- `13-content-creation-projects-steam-frame-video-steam-frame-video-chapter-plan` · **Steam Frame Video - Chapter Plan** · planned _#content_ — Two-hour Steam Frame chapter architecture, opening draft, script format, and visual coverage plan.
+- `13-content-creation-projects-steam-frame-video-steam-frame-video-production-board` · **Steam Frame Video - Production Board** · planned _#content_ — Actionable Steam Frame production checklist, asset coverage, packaging ideas, and publication records.
+- `13-content-creation-projects-steam-frame-video-steam-frame-video-research` · **Steam Frame Video - Research** · in-progress _#content_ — Initial official sources, bounded claims, research questions, and proposed Steam Frame test methodology.
+- `13-content-creation-templates-video-project-template` · **Video Project Template** · template _#content_ — Reusable brief, script layout, coverage plan, and release package for a video.
 
 ## 90 Templates
 

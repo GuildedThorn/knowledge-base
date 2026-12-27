@@ -172,7 +172,7 @@ keybase chat attach <username> /path/to/file
 
 ## Related
 
-- [[03 Devices/Main PC.md|Main PC]] (nixos host)
+- [[Main PC|Main PC]] (nixos host)
 - [[02 Systems/ThornixOS Home Manager Services|Home Manager Services]] (other user-space tools)
 - [[01 Maps/Software Map|Software Map]]
 - [[01 Maps/Devices Map|Devices Map]]

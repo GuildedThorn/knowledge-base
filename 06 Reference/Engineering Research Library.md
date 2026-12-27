@@ -13,6 +13,7 @@ Broad source-cited engineering corpus for turning the vault into a working techn
 
 ## Collections
 
+- [[06 Reference/programming-languages/programming-languages-index|Programming Languages - Index]] - Practical language courses, starting with C99, libraries, Linux, and embedded systems.
 - [[06 Reference/engineering/csharp-dotnet/csharp-dotnet-index|C# and .NET - Index]] - C#/.NET language, runtime, libraries, diagnostics, web, data, and deployment reference notes.
 - [[06 Reference/engineering/algorithms-cs/algorithms-cs-index|Algorithms and CS - Index]] - Algorithmic foundations, data structures, complexity, graph algorithms, dynamic programming, and computability notes.
 - [[06 Reference/engineering/systems-distributed/systems-distributed-index|Systems and Distributed Computing - Index]] - Distributed systems papers and design notes: consensus, clocks, replication, logs, storage systems, and failure handling.

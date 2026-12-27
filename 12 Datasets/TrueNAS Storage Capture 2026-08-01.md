@@ -6,7 +6,7 @@ tags: [datasets, devices, evidence]
 
 ## Purpose
 
-Raw command output captured from `truenas.guildedthorn.arpa` (172.16.25.4) on 2026-08-01, run as `thorn` over SSH. This is the evidence behind the `## Storage` section of [[03 Devices/TrueNAS|TrueNAS]] and closes the "capture the NAS's actual dataset / snapshot / scrub config" task in [[08 Improvements/Backup and DR Strategy|Backup and DR Strategy]]. Read-only session — nothing on the NAS was changed.
+Raw command output captured from `truenas.guildedthorn.arpa` (172.16.25.4) on 2026-08-01, run as `thorn` over SSH. This is the evidence behind the `## Storage` section of [[TrueNAS|TrueNAS]] and closes the "capture the NAS's actual dataset / snapshot / scrub config" task in [[08 Improvements/Backup and DR Strategy|Backup and DR Strategy]]. Read-only session — nothing on the NAS was changed.
 
 ## Headline findings
 
@@ -144,6 +144,6 @@ All snapshots on the system are app-upgrade rollback points or boot-environment 
 
 ## Related
 
-- [[03 Devices/TrueNAS|TrueNAS]]
+- [[TrueNAS|TrueNAS]]
 - [[08 Improvements/Backup and DR Strategy|Backup and DR Strategy]]
 - [[01 Maps/Datasets Map|Datasets Map]]

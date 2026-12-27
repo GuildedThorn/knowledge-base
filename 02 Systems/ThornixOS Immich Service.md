@@ -103,7 +103,7 @@ All containers use `--network=host`, `shm-size=128m` (PostgreSQL).
 
 ## Related
 
-- [[03 Devices/granite.md|granite]] (granite host, platter pool)
+- [[granite|granite]] (granite host, platter pool)
 - [[02 Systems/ThornixOS Forgejo Service|Forgejo]] (shared ACME cert)
 - [[02 Systems/ThornixOS Platform Services|Platform Services]]
 - [[01 Maps/Devices Map|Devices Map]]

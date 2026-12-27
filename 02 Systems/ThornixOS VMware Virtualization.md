@@ -103,7 +103,7 @@ VMware Workstation Pro requires a license key. The `enableMacOSGuests` override 
 
 ## Related
 
-- [[03 Devices/Main PC.md|Main PC]] (nixos host, VMware Workstation)
+- [[Main PC|Main PC]] (nixos host, VMware Workstation)
 - [[02 Systems/ThornixOS Hardware Profiles|Hardware Profiles]] (vmware-guest/qemu-guest hardware modules)
 - [[02 Systems/ThornixOS Platform Services|Platform Services]] (Proxmox for VMs)
 - [[01 Maps/Devices Map|Devices Map]]

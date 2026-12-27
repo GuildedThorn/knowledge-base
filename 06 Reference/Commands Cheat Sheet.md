@@ -106,7 +106,7 @@ zpool scrub <pool>
 zfs get compressratio <dataset>
 ```
 
-See [[03 Devices/granite|granite]].
+See [[granite|granite]].
 
 ## RTL-SDR / radio
 

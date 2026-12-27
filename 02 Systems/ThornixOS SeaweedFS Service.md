@@ -143,7 +143,7 @@ thorn.backup = {
 ## Related
 
 - [[02 Systems/ThornixOS Platform Services|Platform Services]] (backup, restic)
-- [[03 Devices/granite.md|granite]] (granite host, platter pool)
+- [[granite|granite]] (granite host, platter pool)
 - [[02 Systems/ThornixOS Fleet Architecture|Fleet Architecture]] (backup catalog)
 - [[02 Systems/ThornixOS Secrets Strategy|Secrets Strategy]] (S3 credentials in backup-secrets.yaml)
 - [[01 Maps/Devices Map|Devices Map]]

@@ -10,6 +10,7 @@ Use this note as the index for active and archived projects with links to their 
 
 ## Projects
 
+- [[13 Content Creation/Projects/Steam Frame Video/Steam Frame Video - Brief|Steam Frame Video]] — comprehensive long-form video: chapter plan, research, testing, production, and release.
 - [[07 Projects/Projects Index|Projects Index]] — parent hub for all project notes.
 - [[07 Projects/vr-brain/vr-brain - Architecture.md|VR Brain Architecture]] — Godot 4 spatial computing, XR, knowledge graph, MCP server.
 - [[07 Projects/GuildedThorn.com/GuildedThorn.com - Overview.md|GuildedThorn.com Architecture]] — Astro + React + Tailwind, MDX content, static generation.

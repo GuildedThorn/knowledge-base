@@ -10,19 +10,19 @@ Use this note as the index for software tools, configurations, and package manag
 
 ## Software Tools
 
-- [[03 Devices/04 Software/Software Index|Software Index]] — parent hub for software inventory.
-- [[03 Devices/04 Software/AI Coding Tools.md|AI Coding Tools]] — Cursor, Copilot, Codeium, Continue, local LLMs.
-- [[03 Devices/04 Software/Firefox.md|Firefox]] — hardening, containers, extensions, policies.
-- [[03 Devices/04 Software/GhostTTY.md|GhostTTY]] — terminal emulator, GPU rendering, ligatures.
-- [[03 Devices/04 Software/Glance.md|Glance]] — self-hosted dashboard, Docker, NixOS service.
-- [[03 Devices/04 Software/Matcha.md|Matcha]] — GTK theme, libadwaita, custom CSS.
-- [[03 Devices/04 Software/NixVim.md|NixVim]] — Neovim config via Nix, LSP, treesitter, plugins.
-- [[03 Devices/04 Software/Obsidian.md|Obsidian]] — vault setup, plugins, sync, canvas.
-- [[03 Devices/04 Software/Shell Environment.md|Shell Environment]] — zsh, starship, fzf, direnv, completions.
-- [[03 Devices/04 Software/Typst.md|Typst]] — markup language, templates, PDF export, Nix flake.
-- [[03 Devices/04 Software/Vesktop.md|Vesktop]] — Discord client, Wayland, plugins, hardware acceleration.
-- [[03 Devices/04 Software/WeeChat.md|WeeChat]] — IRC/Slack/Discord relay, scripts, relay.
-- [[03 Devices/04 Software/Yazi.md|Yazi]] — terminal file manager, plugins, image preview.
+- [[Software Index|Software Index]] — parent hub for software inventory.
+- [[AI Coding Tools|AI Coding Tools]] — Cursor, Copilot, Codeium, Continue, local LLMs.
+- [[Firefox|Firefox]] — hardening, containers, extensions, policies.
+- [[GhostTTY|GhostTTY]] — terminal emulator, GPU rendering, ligatures.
+- [[Glance|Glance]] — self-hosted dashboard, Docker, NixOS service.
+- [[Matcha|Matcha]] — GTK theme, libadwaita, custom CSS.
+- [[NixVim|NixVim]] — Neovim config via Nix, LSP, treesitter, plugins.
+- [[Obsidian|Obsidian]] — vault setup, plugins, sync, canvas.
+- [[Shell Environment|Shell Environment]] — zsh, starship, fzf, direnv, completions.
+- [[Typst|Typst]] — markup language, templates, PDF export, Nix flake.
+- [[Vesktop|Vesktop]] — Discord client, Wayland, plugins, hardware acceleration.
+- [[WeeChat|WeeChat]] — IRC/Slack/Discord relay, scripts, relay.
+- [[Yazi|Yazi]] — terminal file manager, plugins, image preview.
 
 ## ThornixOS Infrastructure & Apps
 
@@ -36,6 +36,7 @@ Use this note as the index for software tools, configurations, and package manag
 
 ## Media & Streaming
 
+- [[02 Systems/ThornixOS Live Sports Service|Live Sports on granite]] — prepared Nuvio/Stremio service beside Jellyfin; activation pending SSH identity verification
 - [[02 Systems/ThornixOS Jellyfin Service|Jellyfin]] — media server
 - [[02 Systems/ThornixOS Immich Service|Immich]] — photo management
 - [[02 Systems/ThornixOS OBS Service|OBS Studio]] — streaming/recording
