@@ -5,7 +5,7 @@
 
 A one-file catalog of every note. **Read this first** to see the whole vault, then `read_note` the `slug` of only what you need — no folder scans.
 
-- **901 notes** · active: 836 · archived: 1 · draft: 1 · in-progress: 17 · inbox: 3 · log: 4 · owned: 1 · planned: 26 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 6 · unactive: 1
+- **906 notes** · active: 841 · archived: 1 · draft: 1 · in-progress: 17 · inbox: 3 · log: 4 · owned: 1 · planned: 26 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 6 · unactive: 1
 - Status: `active` (current) · `in-progress` (open work) · `log` · `inbox` · `template` · `superseded`/`archived` (history — usually skip).
 
 ## (root)
@@ -643,7 +643,12 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 
 ## 07 Projects
 
-- `07-projects-aethralis-aethralis-overview` · **Aethralis - Overview** · active _#projects_ — Document the architecture and Gitops deployment shape of the Aethralis Minecraft network.
+- `07-projects-aethralis-aethralis-gitops-and-dev-server` · **Aethralis - Gitops and Dev Server** · active _#projects_ — The aethralis-mc Gitops split, apply pipeline, image-tag rewrite, and the standalone dev server.
+- `07-projects-aethralis-aethralis-hcf` · **Aethralis - HCF** · active _#projects_ — HCF subproject of Aethralis: plugin features, generated world, persistence, deployment, and E2E coverage.
+- `07-projects-aethralis-aethralis-lobby-and-velocity` · **Aethralis - Lobby and Velocity** · active _#projects_ — Proxy, lobby pool, and Agones autoscaling loop that route Aethralis players to game servers.
+- `07-projects-aethralis-aethralis-overview` · **Aethralis - Overview** · active _#projects_ — Current architecture, repositories, subprojects, Gitops deployment, and operational constraints of the Aethralis Minecraft network.
+- `07-projects-aethralis-aethralis-shared-libraries` · **Aethralis - Shared Libraries** · active _#projects_ — Kotlin/Gradle library modules, Hydra CI, and Reposilite snapshot publishing behind the Aethralis plugins.
+- `07-projects-aethralis-aethralis-tnt-run` · **Aethralis - TNT Run** · active _#projects_ — TNT Run subproject of Aethralis: collapsing-void arena gameplay, plugin rules, and production deployment.
 - `07-projects-ci4k-ci4k-overview` · **CI4k - Overview** · active _#projects_ — Document the architecture and purpose of the `CI4k` project.
 - `07-projects-live-sports-on-granite-deployment` · **Deployment** · in-progress _#projects_ — Review and activation instructions for the prepared granite Live Sports NixOS patch, including SSH identity and DNS prerequisites.
 - `07-projects-vr-brain-earth-geo-engine-rewrite` · **Earth - Geo Engine Rewrite** · active _#projects_ — Design/notes for the Earth geo engine rewrite in the vr-brain/Celestial project.

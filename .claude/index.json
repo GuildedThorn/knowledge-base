@@ -8980,6 +8980,49 @@
     "summary": "ZooKeeper provides wait-free coordination primitives via a replicated hierarchical namespace with ordered atomic broadcast."
   },
   {
+    "slug": "07-projects-aethralis-aethralis-gitops-and-dev-server",
+    "title": "Aethralis - Gitops and Dev Server",
+    "path": "07 Projects/Aethralis/Aethralis - Gitops and Dev Server.md",
+    "folder": "07 Projects",
+    "status": "active",
+    "tags": [
+      "projects",
+      "aethralis",
+      "minecraft",
+      "gitops"
+    ],
+    "summary": "The aethralis-mc Gitops split, apply pipeline, image-tag rewrite, and the standalone dev server."
+  },
+  {
+    "slug": "07-projects-aethralis-aethralis-hcf",
+    "title": "Aethralis - HCF",
+    "path": "07 Projects/Aethralis/Aethralis - HCF.md",
+    "folder": "07 Projects",
+    "status": "active",
+    "tags": [
+      "projects",
+      "aethralis",
+      "minecraft",
+      "hcf"
+    ],
+    "summary": "HCF subproject of Aethralis: plugin features, generated world, persistence, deployment, and E2E coverage."
+  },
+  {
+    "slug": "07-projects-aethralis-aethralis-lobby-and-velocity",
+    "title": "Aethralis - Lobby and Velocity",
+    "path": "07 Projects/Aethralis/Aethralis - Lobby and Velocity.md",
+    "folder": "07 Projects",
+    "status": "active",
+    "tags": [
+      "projects",
+      "aethralis",
+      "minecraft",
+      "velocity",
+      "agones"
+    ],
+    "summary": "Proxy, lobby pool, and Agones autoscaling loop that route Aethralis players to game servers."
+  },
+  {
     "slug": "07-projects-aethralis-aethralis-overview",
     "title": "Aethralis - Overview",
     "path": "07 Projects/Aethralis/Aethralis - Overview.md",
@@ -8990,7 +9033,35 @@
       "aethralis",
       "minecraft"
     ],
-    "summary": "Document the architecture and Gitops deployment shape of the Aethralis Minecraft network."
+    "summary": "Current architecture, repositories, subprojects, Gitops deployment, and operational constraints of the Aethralis Minecraft network."
+  },
+  {
+    "slug": "07-projects-aethralis-aethralis-shared-libraries",
+    "title": "Aethralis - Shared Libraries",
+    "path": "07 Projects/Aethralis/Aethralis - Shared Libraries.md",
+    "folder": "07 Projects",
+    "status": "active",
+    "tags": [
+      "projects",
+      "aethralis",
+      "minecraft",
+      "kotlin"
+    ],
+    "summary": "Kotlin/Gradle library modules, Hydra CI, and Reposilite snapshot publishing behind the Aethralis plugins."
+  },
+  {
+    "slug": "07-projects-aethralis-aethralis-tnt-run",
+    "title": "Aethralis - TNT Run",
+    "path": "07 Projects/Aethralis/Aethralis - TNT Run.md",
+    "folder": "07 Projects",
+    "status": "active",
+    "tags": [
+      "projects",
+      "aethralis",
+      "minecraft",
+      "tntrun"
+    ],
+    "summary": "TNT Run subproject of Aethralis: collapsing-void arena gameplay, plugin rules, and production deployment."
   },
   {
     "slug": "07-projects-ci4k-ci4k-overview",
