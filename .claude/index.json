@@ -8980,6 +8980,19 @@
     "summary": "ZooKeeper provides wait-free coordination primitives via a replicated hierarchical namespace with ordered atomic broadcast."
   },
   {
+    "slug": "07-projects-aethralis-aethralis-overview",
+    "title": "Aethralis - Overview",
+    "path": "07 Projects/Aethralis/Aethralis - Overview.md",
+    "folder": "07 Projects",
+    "status": "active",
+    "tags": [
+      "projects",
+      "aethralis",
+      "minecraft"
+    ],
+    "summary": "Document the architecture and Gitops deployment shape of the Aethralis Minecraft network."
+  },
+  {
     "slug": "07-projects-ci4k-ci4k-overview",
     "title": "CI4k - Overview",
     "path": "07 Projects/CI4k/CI4k - Overview.md",

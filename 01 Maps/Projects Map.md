@@ -10,6 +10,7 @@ Use this note as the index for active and archived projects with links to their 
 
 ## Projects
 
+- [[07 Projects/Aethralis/Aethralis - Overview|Aethralis]] — Minecraft network on k3s + Agones, Forgejo Gitops manifests and runtime config.
 - [[13 Content Creation/Projects/Steam Frame Video/Steam Frame Video - Brief|Steam Frame Video]] — comprehensive long-form video: chapter plan, research, testing, production, and release.
 - [[07 Projects/Projects Index|Projects Index]] — parent hub for all project notes.
 - [[07 Projects/vr-brain/vr-brain - Architecture.md|VR Brain Architecture]] — Godot 4 spatial computing, XR, knowledge graph, MCP server.

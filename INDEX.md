@@ -5,7 +5,7 @@
 
 A one-file catalog of every note. **Read this first** to see the whole vault, then `read_note` the `slug` of only what you need — no folder scans.
 
-- **900 notes** · active: 835 · archived: 1 · draft: 1 · in-progress: 17 · inbox: 3 · log: 4 · owned: 1 · planned: 26 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 6 · unactive: 1
+- **901 notes** · active: 836 · archived: 1 · draft: 1 · in-progress: 17 · inbox: 3 · log: 4 · owned: 1 · planned: 26 · proposed: 2 · reference: 1 · rooted: 1 · superseded: 1 · template: 6 · unactive: 1
 - Status: `active` (current) · `in-progress` (open work) · `log` · `inbox` · `template` · `superseded`/`archived` (history — usually skip).
 
 ## (root)
@@ -643,6 +643,7 @@ A one-file catalog of every note. **Read this first** to see the whole vault, th
 
 ## 07 Projects
 
+- `07-projects-aethralis-aethralis-overview` · **Aethralis - Overview** · active _#projects_ — Document the architecture and Gitops deployment shape of the Aethralis Minecraft network.
 - `07-projects-ci4k-ci4k-overview` · **CI4k - Overview** · active _#projects_ — Document the architecture and purpose of the `CI4k` project.
 - `07-projects-live-sports-on-granite-deployment` · **Deployment** · in-progress _#projects_ — Review and activation instructions for the prepared granite Live Sports NixOS patch, including SSH identity and DNS prerequisites.
 - `07-projects-vr-brain-earth-geo-engine-rewrite` · **Earth - Geo Engine Rewrite** · active _#projects_ — Design/notes for the Earth geo engine rewrite in the vr-brain/Celestial project.
